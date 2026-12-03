@@ -7,7 +7,7 @@
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 
@@ -18,17 +18,29 @@
             <ul>
                 <li><a href="#home">Home</a></li>
                 <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
         </div>
     </nav>
 
     <header id="home" class="hero">
-        <div class="container">
-            <h1>Chayanon Boonthanom</h1>
-            <p class="subtitle">Data Analyst</p>
-            <p class="description">Transforming data into actionable insights with precision and clarity.</p>
-            <a href="#projects" class="btn">View My Work</a>
+        <div class="container hero-grid">
+            <div>
+                <p class="eyebrow">&#9679; DATA ANALYST</p>
+                <h1>From raw data<br>to <span>clear action.</span></h1>
+                <p class="subtitle">I'm Chayanon Boonthanom.</p>
+                <p class="description">Transforming data into actionable insights with precision and clarity.</p>
+                <a href="#projects" class="btn primary">View My Work</a>
+                <a href="https://github.com/Chayanonboo" class="btn" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </div>
+            <!-- To add a photo: <img src="profile.jpg" alt="Chayanon Boonthanom" class="photo"> as the first item in this card -->
+            <aside class="highlight">
+                <p class="eyebrow">PROJECT HIGHLIGHT</p>
+                <p class="big">74</p>
+                <p>product categories assessed for segment health</p>
+                <p class="muted">Brazilian E-Commerce &middot; BigQuery &middot; Looker Studio</p>
+            </aside>
         </div>
     </header>
 
@@ -37,14 +49,15 @@
             <h2>Featured Projects</h2>
             <div class="project-grid">
                 
-                <div class="project-card">
-                    <span class="project-badge" style="background: #34a853; color: white; padding: 2px 8px; font-size: 0.75rem; border-radius: 4px; font-weight: bold; display: inline-block; margin-bottom: 8px;">Featured</span>
+                <div class="project-card featured">
+                    <span class="project-badge">Featured</span>
                     <h3>Brazilian E-Commerce Product Health & Performance Analytics By SQL & Looker Studio</h3>
                     <p>
                         An end-to-end analytics pipeline shifting traditional <strong>RFM Analysis</strong> from customer behavior to <strong>Product Segment Health</strong> across 74 categories. 
                         Engineered in <strong>Google Cloud BigQuery</strong> using advanced SQL, including <strong>CTEs</strong>, <strong>Aggregate Functions</strong>, and <strong>Window Functions (NTILE)</strong> for score stratification. 
                         Developed an interactive, cost-optimized <strong>Looker Studio Dashboard</strong> via a Google Sheets caching layer, delivering actionable insights on revenue drivers and inventory red flags (Dead Stock).
                     </p>
+                    <ul class="tags"><li>SQL</li><li>BigQuery</li><li>Looker Studio</li><li>Google Sheets</li></ul>
                     <a href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" 
                        class="project-link" target="_blank" rel="noopener noreferrer">
                         Read Case Study & View Dashboard &rarr;
@@ -59,6 +72,7 @@
                         to segment customers by behavior. Using <strong>Tidyverse</strong>, I transformed raw data 
                         into insights to optimize marketing and purchasing patterns.
                     </p>
+                    <ul class="tags"><li>R</li><li>Tidyverse</li><li>RFM</li></ul>
                     <a href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" 
                        class="project-link" target="_blank" rel="noopener noreferrer">
                         Read Case Study &rarr;
@@ -73,6 +87,7 @@
                         Provided data-driven recommendations to optimize supply chain logistics and enhance 
                         regional sales strategies for business profitability.
                     </p>
+                    <ul class="tags"><li>Python</li><li>Profitability</li></ul>
                     <a href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" 
                        class="project-link" target="_blank" rel="noopener noreferrer">
                         Read Case Study &rarr;
@@ -87,12 +102,25 @@
                         The project showcases advanced SQL techniques like <strong>CTEs</strong> and <strong>Aggregate Functions</strong>
                         to analyze customer behavior and sales performance across four primary tables. 
                     </p>
+                    <ul class="tags"><li>SQL</li><li>SQLite</li><li>Pandas</li></ul>
                     <a href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" 
                        class="project-link" target="_blank" rel="noopener noreferrer">
                         View Code on GitHub &rarr;
                     </a>
                 </div>
 
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2>Skills</h2>
+            <div class="skill-grid">
+                <div class="skill"><h3>Query &amp; Database</h3><p>SQL, Google Cloud BigQuery, SQLite</p></div>
+                <div class="skill"><h3>Programming</h3><p>Python (Pandas), R (Tidyverse)</p></div>
+                <div class="skill"><h3>Visualization &amp; BI</h3><p>Looker Studio, Google Sheets</p></div>
+                <div class="skill"><h3>Analysis</h3><p>RFM Segmentation, EDA, Profit Margin Analysis</p></div>
             </div>
         </div>
     </section>
@@ -109,6 +137,10 @@
             <p class="copyright">&copy; 2026 Chayanon Boonthanom. All rights reserved.</p>
         </div>
     </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
 
     <script src="script.js"></script>
 </body>
