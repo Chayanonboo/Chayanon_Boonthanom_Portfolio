@@ -1,26 +1,18 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Console log for verification
-    console.log("Portfolio loaded: Chayanon Boonthanom - Data Analyst");
-
-    // Smooth reveal effect for project cards
-    const cards = document.querySelectorAll('.project-card');
-    const observerOptions = {
-        threshold: 0.1
-    };
+    // Smooth reveal effect for project cards (class-based, so hover effects keep working)
+    if (!('IntersectionObserver' in window)) return;
 
     const observer = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
             if (entry.isIntersecting) {
-                entry.target.style.opacity = '1';
-                entry.target.style.transform = 'translateY(0)';
+                entry.target.classList.remove('reveal');
+                observer.unobserve(entry.target);
             }
         });
-    }, observerOptions);
+    }, { threshold: 0.1 });
 
-    cards.forEach(card => {
-        card.style.opacity = '0';
-        card.style.transform = 'translateY(20px)';
-        card.style.transition = 'all 0.6s ease-out';
+    document.querySelectorAll('.project-card').forEach(card => {
+        card.classList.add('reveal');
         observer.observe(card);
     });
 });
