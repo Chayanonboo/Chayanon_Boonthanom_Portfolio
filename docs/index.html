@@ -1,117 +1,548 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Chayanon Boonthanom | Data Analyst Portfolio</title>
-    
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chayanon Boonthanom | Data Analyst Portfolio – SQL, BigQuery, Python, R</title>
+<meta name="description" content="Data Analyst portfolio of Chayanon Boonthanom, 3+ years experience, B.Sc. Statistics (Thammasat). Case studies in SQL, BigQuery, Looker Studio, Python/Pandas and R/Tidyverse: RFM segmentation, profitability analysis and BI dashboards.">
+<meta name="keywords" content="Data Analyst, Chayanon Boonthanom, SQL, BigQuery, Looker Studio, Python, Pandas, R, Tidyverse, RFM, Portfolio, Thailand">
+<meta name="author" content="Chayanon Boonthanom">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#eaf6fd" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0a1122" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chayanon Boonthanom | Data Analyst Portfolio">
+<meta property="og:description" content="Turning data into decisions with SQL, BigQuery, Looker Studio, Python and R. Four end-to-end case studies with measurable results.">
+<meta property="og:url" content="https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231f6f8b'/%3E%3Ctext x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Arial' font-weight='700' font-size='28' fill='white'%3ECB%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Chayanon Boonthanom",
+  "jobTitle": "Data Analyst",
+  "url": "https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/",
+  "email": "mailto:bcc3110@gmail.com",
+  "sameAs": [
+    "https://www.linkedin.com/in/chayanon-boonthanom/",
+    "https://github.com/Chayanonboo",
+    "https://chayanonboo.com/"
+  ],
+  "alumniOf": {"@type": "CollegeOrUniversity", "name": "Thammasat University"},
+  "worksFor": {"@type": "Organization", "name": "Real Smart"},
+  "knowsAbout": ["SQL", "Google BigQuery", "Looker Studio", "Python", "Pandas", "R", "Tidyverse", "RFM Segmentation", "Data Visualization", "Power BI", "Statistics"]
+}
+</script>
+<script>
+  // Apply saved theme before paint to avoid flash
+  (function(){var t='auto';try{t=localStorage.getItem('theme')||'auto'}catch(e){}var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.dataset.theme=d?'dark':'light';document.documentElement.dataset.pref=t;})();
+</script>
+<style>
+:root{
+  --bg:#eaf6fd; --sky1:#9edaff; --sky2:#cdefff; --sky3:#f5fbea;
+  --surface:rgba(255,255,255,.72); --surface-solid:#fff; --surface2:#f1f8fc;
+  --text:#132238; --muted:#52627a; --accent:#1f6f8b; --accent2:#2f9e8f; --soft:#c5d9e6;
+  --line:rgba(31,111,139,.16); --chip:#f3f9fc; --shadow:0 10px 40px rgba(81,135,165,.16);
+  --btn:#1f6f8b; --btn-text:#fff; --radius:22px;
+}
+[data-theme="dark"]{
+  --bg:#0a1122; --sky1:#0b1430; --sky2:#111d3e; --sky3:#152a3a;
+  --surface:rgba(20,31,58,.72); --surface-solid:#141f3a; --surface2:#18264a;
+  --text:#eef2ff; --muted:#a3b0cc; --accent:#7cc8e6; --accent2:#7fdcc4; --soft:#3a4a70;
+  --line:rgba(160,190,255,.14); --chip:#1a2850; --shadow:0 10px 40px rgba(2,7,24,.45);
+  --btn:#7cc8e6; --btn-text:#08121f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .4s,color .4s}
+a{color:inherit}
+img{max-width:100%;display:block}
+.sky{position:fixed;inset:0;z-index:-1;background:linear-gradient(155deg,var(--sky1),var(--sky2) 48%,var(--sky3));transition:background .6s}
+.sky::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 8%,rgba(255,250,220,.55),transparent 22%)}
+[data-theme="dark"] .sky::after{background:radial-gradient(1px 1px at 20% 30%,#fff8,transparent),radial-gradient(1px 1px at 70% 20%,#fff8,transparent),radial-gradient(1.5px 1.5px at 40% 70%,#fff6,transparent),radial-gradient(1px 1px at 85% 55%,#fff7,transparent),radial-gradient(1px 1px at 10% 80%,#fff5,transparent),radial-gradient(circle at 85% 8%,rgba(200,215,255,.18),transparent 14%)}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+
+/* Header */
+.header{position:sticky;top:12px;z-index:50;width:min(1160px,100% - 24px);margin:12px auto 0;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px 10px 20px;border-radius:999px;background:var(--surface);backdrop-filter:blur(16px) saturate(1.3);-webkit-backdrop-filter:blur(16px) saturate(1.3);border:1px solid var(--line);box-shadow:var(--shadow)}
+.brand{font-weight:800;text-decoration:none;letter-spacing:-.01em;font-size:1.05rem}
+.brand span{color:var(--accent)}
+.nav{display:flex;gap:4px;list-style:none}
+.nav a{display:block;padding:8px 14px;border-radius:999px;text-decoration:none;font-size:.92rem;font-weight:500;color:var(--muted);transition:.2s}
+.nav a:hover,.nav a.active{color:var(--text);background:var(--chip)}
+.tools{display:flex;align-items:center;gap:8px}
+.theme{display:flex;border:1px solid var(--line);border-radius:999px;padding:3px;background:var(--surface2)}
+.theme button{border:0;background:none;color:var(--muted);font:inherit;font-size:.78rem;padding:5px 9px;border-radius:999px;cursor:pointer}
+.theme button[aria-pressed="true"]{background:var(--surface-solid);color:var(--text);box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.menu-btn{display:none;border:1px solid var(--line);background:var(--surface2);color:var(--text);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:1.1rem}
+.progress{position:absolute;left:24px;right:24px;bottom:0;height:2px;border-radius:2px;overflow:hidden}
+.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1.25fr .9fr;gap:48px;align-items:center;padding:72px 0 40px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.eyebrow::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 4px rgba(47,158,143,.18)}
+.hero h1{font-size:clamp(2.6rem,6vw,4.4rem);line-height:1.02;letter-spacing:-.035em;margin:18px 0 20px;font-weight:800}
+.hero h1 .dim{color:var(--soft)}
+.hero h1 .hl{color:var(--accent)}
+.hero h2{font-size:1.35rem;font-weight:700;margin-bottom:10px}
+.lead{color:var(--muted);max-width:540px;font-size:1.02rem}
+.ctas{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 22px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:12px;font-weight:600;font-size:.93rem;text-decoration:none;transition:transform .2s,box-shadow .2s,background .2s;border:1px solid transparent}
+.btn-primary{background:var(--btn);color:var(--btn-text);box-shadow:0 8px 22px rgba(31,111,139,.28)}
+.btn-ghost{background:var(--surface);border-color:var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.socials{display:flex;flex-wrap:wrap;gap:18px;font-size:.9rem;color:var(--muted)}
+.socials a{text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.socials a:hover{color:var(--accent)}
+.socials svg,.contact-item svg{width:17px;height:17px;flex:none}
+
+.profile{position:relative;justify-self:center;width:100%;max-width:360px}
+.profile-card{background:var(--surface);border:1px solid var(--line);border-radius:28px;padding:14px;box-shadow:var(--shadow);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
+.avatar{aspect-ratio:4/4.4;border-radius:20px;background:linear-gradient(145deg,#1f6f8b,#2f9e8f 60%,#9be3cf);display:grid;place-items:center;overflow:hidden;position:relative}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.avatar .initials{font-size:5.2rem;font-weight:800;color:rgba(255,255,255,.92);letter-spacing:-.04em}
+.avatar svg.bars{position:absolute;bottom:0;left:0;right:0;opacity:.25}
+.profile-meta{padding:14px 6px 6px}
+.profile-meta strong{display:block;font-size:1.05rem}
+.profile-meta span{color:var(--muted);font-size:.85rem}
+.badge{position:absolute;right:-22px;bottom:34px;background:var(--surface-solid);border:1px solid var(--line);border-radius:16px;padding:12px 16px;box-shadow:var(--shadow);min-width:170px}
+.badge small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+.badge b{display:block;font-size:1.7rem;color:var(--accent2);letter-spacing:-.02em;line-height:1.2}
+.badge span{font-size:.75rem;color:var(--muted)}
+
+.pillars{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);margin:28px 0 20px}
+.pillar{padding:22px 26px}
+.pillar+.pillar{border-left:1px solid var(--line)}
+.pillar small{font-size:.72rem;font-weight:700;letter-spacing:.1em;color:var(--accent);text-transform:uppercase}
+.pillar strong{display:block;margin:6px 0 2px;font-size:1.02rem}
+.pillar p{color:var(--muted);font-size:.88rem}
+.scroll-hint{display:block;text-align:center;color:var(--muted);font-size:.85rem;text-decoration:none;margin-top:14px}
+
+/* Sections */
+section.section{padding:90px 0 20px}
+.sec-head{margin-bottom:36px}
+.sec-head h2{font-size:clamp(1.9rem,4vw,2.6rem);letter-spacing:-.03em;line-height:1.15;margin:10px 0 8px}
+.sec-head p{color:var(--muted)}
+.sec-head::after{content:"";display:block;width:56px;height:3px;border-radius:3px;margin-top:18px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);transition:transform .25s,box-shadow .25s}
+.label{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:.78rem;padding:5px 11px;border-radius:8px;background:var(--chip);border:1px solid var(--line);color:var(--text)}
+
+/* About */
+.about{display:grid;grid-template-columns:1.3fr 1fr;gap:24px}
+.about .card{padding:30px}
+.about p{color:var(--muted);margin-bottom:14px}
+.about p strong{color:var(--text)}
+.facts{display:grid;gap:14px}
+.fact{display:flex;gap:14px;align-items:flex-start}
+.fact b{font-size:1.6rem;color:var(--accent);line-height:1;min-width:84px;letter-spacing:-.02em}
+.fact span{color:var(--muted);font-size:.9rem}
+
+/* Featured project */
+.featured{display:grid;grid-template-columns:1.35fr 1fr;gap:28px;padding:34px}
+.featured h3{font-size:1.5rem;letter-spacing:-.02em;margin:10px 0 12px;line-height:1.25}
+.featured > div > p{color:var(--muted);margin-bottom:20px}
+.steps{display:grid;gap:14px;margin-bottom:22px}
+.steps div b{display:block;font-size:.9rem}
+.steps div span{color:var(--muted);font-size:.92rem}
+.steps div b em{font-style:normal;color:var(--accent);margin-right:6px}
+.stat-panel{background:var(--surface2);border:1px solid var(--line);border-radius:18px;padding:24px}
+.big{font-size:3.2rem;font-weight:800;letter-spacing:-.04em;color:var(--accent2);line-height:1;margin:12px 0 6px}
+.big sup{font-size:1.3rem}
+.stat-panel > strong{display:block}
+.stat-panel > p{color:var(--muted);font-size:.88rem;margin:8px 0 18px}
+.seg{display:grid;gap:8px}
+.seg-row{display:grid;grid-template-columns:130px 1fr 28px;align-items:center;gap:10px;font-size:.8rem}
+.seg-row .bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden}
+.seg-row .bar i{display:block;height:100%;border-radius:8px;background:linear-gradient(90deg,var(--accent),var(--accent2));width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.seg-row b{text-align:right}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+
+.sub-head{display:flex;align-items:baseline;justify-content:space-between;margin:48px 0 18px}
+.sub-head h3{font-size:1.25rem}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.proj{padding:26px;display:flex;flex-direction:column}
+.proj:hover,.skill-card:hover{transform:translateY(-4px)}
+.proj h4{font-size:1.1rem;line-height:1.35;margin:10px 0 10px}
+.proj p{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+.kpis{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 16px}
+.kpi{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font-size:1.15rem;color:var(--accent);letter-spacing:-.02em}
+.kpi span{font-size:.72rem;color:var(--muted);line-height:1.3;display:block}
+.proj ul{list-style:none;display:grid;gap:6px;margin-bottom:16px}
+.proj li{font-size:.86rem;color:var(--muted);padding-left:18px;position:relative}
+.proj li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--accent2)}
+.proj .chips{margin-top:auto;margin-bottom:16px}
+.open{font-weight:600;font-size:.9rem;color:var(--accent);text-decoration:none}
+.open:hover{text-decoration:underline}
+
+/* Skills */
+.flow{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:0;margin-bottom:30px}
+.flow span{font-size:.8rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
+.flow i{width:34px;height:1px;background:var(--line)}
+.skill-card{padding:26px}
+.skill-card h3{font-size:1.15rem;margin:8px 0 6px}
+.skill-card > p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
+.meter{display:grid;gap:12px;margin-bottom:16px}
+.meter div{font-size:.84rem}
+.meter div span{display:flex;justify-content:space-between;margin-bottom:5px}
+.meter div span em{font-style:normal;color:var(--muted);font-size:.76rem}
+.meter .track{height:6px;border-radius:6px;background:var(--line);overflow:hidden}
+.meter .track i{display:block;height:100%;width:0;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent2));transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.competencies{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:20px 26px;margin-top:20px}
+.competencies strong{font-size:.95rem;margin-right:6px}
+
+/* Experience */
+.timeline{position:relative;display:grid;gap:18px;padding-left:34px}
+.timeline::before{content:"";position:absolute;left:9px;top:10px;bottom:10px;width:2px;background:linear-gradient(var(--accent),var(--accent2),transparent)}
+.tl{position:relative;padding:22px 26px}
+.tl::before{content:"";position:absolute;left:-31px;top:28px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 5px var(--bg)}
+.tl.edu::before{background:var(--accent2)}
+.tl .label{font-size:.7rem}
+.tl h3{font-size:1.12rem;margin:6px 0 2px}
+.tl h4{font-size:.92rem;font-weight:600;color:var(--muted);margin-bottom:8px}
+.tl p{color:var(--muted);font-size:.92rem}
+.tl p b{color:var(--text)}
+.certs{padding:24px 26px;margin-top:20px}
+.certs h3{font-size:1.05rem;margin:6px 0 14px}
+.cert-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.cert{background:var(--surface2);border:1px solid var(--line);border-radius:14px;padding:14px 16px;font-size:.88rem}
+.cert small{display:block;color:var(--muted);font-size:.75rem;margin-top:2px}
+@media (max-width:760px){.cert-list{grid-template-columns:1fr}.timeline{padding-left:28px}.tl::before{left:-25px}.tl{padding:20px}}
+
+/* Contact */
+.contact{display:grid;grid-template-columns:1fr 1.1fr;gap:30px;padding:40px;margin-top:20px}
+.contact h2{font-size:clamp(2rem,4.5vw,3rem);letter-spacing:-.035em;line-height:1.05;margin:10px 0 14px}
+.contact p{color:var(--muted)}
+.contact-list{display:grid;gap:12px}
+.contact-item{display:flex;align-items:center;gap:14px;padding:16px 18px;border-radius:16px;background:var(--surface2);border:1px solid var(--line);text-decoration:none;transition:.2s}
+.contact-item:hover{transform:translateX(4px);border-color:var(--accent)}
+.contact-item .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:var(--surface-solid);color:var(--accent)}
+.contact-item small{display:block;font-size:.72rem;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.contact-item b{font-size:.95rem;font-weight:600;word-break:break-all}
+
+/* Footer */
+.footer-land{margin-top:90px;padding:60px 0 26px;background:linear-gradient(transparent,rgba(120,190,150,.28) 40%,rgba(90,160,120,.42))}
+[data-theme="dark"] .footer-land{background:linear-gradient(transparent,#152d32 40%,#183e38)}
+.footer{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:18px 24px;border-radius:18px;background:var(--surface);border:1px solid var(--line);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-size:.85rem;color:var(--muted)}
+.footer a{text-decoration:none;margin-left:16px}
+.footer a:hover{color:var(--accent)}
+
+/* Reveal */
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* Responsive */
+@media (max-width:960px){
+  .hero{grid-template-columns:1fr;padding-top:48px;gap:40px}
+  .profile{max-width:320px}
+  .badge{right:-8px}
+  .about,.featured,.contact{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+}
+@media (max-width:760px){
+  .menu-btn{display:block}
+  .nav{position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:10px;border-radius:20px;background:var(--surface-solid);border:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:12px 16px}
+  .pillars{grid-template-columns:1fr}
+  .pillar+.pillar{border-left:0;border-top:1px solid var(--line)}
+  .grid3{grid-template-columns:1fr}
+  .featured,.contact{padding:24px}
+  .seg-row{grid-template-columns:110px 1fr 24px}
+  .flow i{width:14px}
+  .footer{justify-content:center;text-align:center}
+  .footer a{margin:0 8px}
+}
+@media (max-width:420px){.theme button{padding:5px 7px}.brand{font-size:.95rem}}
+</style>
 </head>
-
 <body>
-    <nav>
-        <div class="container">
-            <a href="#" class="logo">Chayanonboo</a>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+<div class="sky" aria-hidden="true"></div>
+
+<header class="header" role="banner">
+  <a class="brand" href="#home">Chayanon<span>.</span></a>
+  <nav aria-label="Main">
+    <ul class="nav" id="nav">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="tools">
+    <div class="theme" role="group" aria-label="Color theme">
+      <button type="button" data-t="light" aria-label="Light theme">☀</button>
+      <button type="button" data-t="dark" aria-label="Dark theme">☾</button>
+      <button type="button" data-t="auto" aria-label="Match system theme">Auto</button>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false" aria-controls="nav">☰</button>
+  </div>
+  <div class="progress" aria-hidden="true"><i id="progress"></i></div>
+</header>
+
+<main id="home">
+  <!-- HERO -->
+  <section class="wrap hero" aria-labelledby="hero-title">
+    <div class="reveal">
+      <span class="eyebrow">Data Analyst · 3+ years · Statistics graduate</span>
+      <h1 id="hero-title"><span class="dim">Turning data</span><br><span class="dim">into</span> <span class="hl">decisions.</span></h1>
+      <h2>I'm Chayanon Boonthanom.</h2>
+      <p class="lead">A Data Analyst with 3+ years across insurance and digital businesses. I turn raw, messy data into KPIs, segments and dashboards that teams can act on, from SQL in BigQuery to storytelling in Looker Studio and Power BI.</p>
+      <div class="ctas">
+        <a class="btn btn-primary" href="#projects">Explore my work ↗</a>
+        <a class="btn btn-ghost" href="mailto:bcc3110@gmail.com">Hire me ✉</a>
+      </div>
+      <div class="socials">
+        <a href="https://github.com/Chayanonboo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>GitHub ↗</a>
+        <a href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>LinkedIn ↗</a>
+        <a href="https://chayanonboo.com/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg>Blog ↗</a>
+      </div>
+    </div>
+
+    <div class="profile reveal">
+      <div class="profile-card">
+        <div class="avatar">
+          <!-- To use a photo: replace the span below with <img src="profile.jpg" alt="Chayanon Boonthanom" width="600" height="660" loading="eager"> -->
+          <span class="initials" aria-hidden="true">CB</span>
+          <svg class="bars" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><g fill="#fff"><rect x="10" y="50" width="18" height="30"/><rect x="38" y="35" width="18" height="45"/><rect x="66" y="42" width="18" height="38"/><rect x="94" y="22" width="18" height="58"/><rect x="122" y="30" width="18" height="50"/><rect x="150" y="12" width="18" height="68"/><rect x="178" y="4" width="18" height="76"/></g></svg>
         </div>
-    </nav>
+        <div class="profile-meta"><strong>Chayanon Boonthanom</strong><span>Data Analyst · Thailand</span></div>
+      </div>
+      <div class="badge"><small>Experience</small><b>3+ years</b><span>Data Analyst · BigQuery · SQL</span></div>
+    </div>
+  </section>
 
-    <header id="home" class="hero">
-        <div class="container">
-            <h1>Chayanon Boonthanom</h1>
-            <p class="subtitle">Data Analyst</p>
-            <p class="description">Transforming data into actionable insights with precision and clarity.</p>
-            <a href="#projects" class="btn">View My Work</a>
+  <div class="wrap">
+    <div class="pillars reveal">
+      <div class="pillar"><small>01 / Foundation</small><strong>B.Sc. Statistics</strong><p>Thammasat University, plus IBM Data Analyst certification.</p></div>
+      <div class="pillar"><small>02 / Core tools</small><strong>SQL · BigQuery · Python · R</strong><p>Dashboards in Looker Studio and Power BI.</p></div>
+      <div class="pillar"><small>03 / Approach</small><strong>Data → Insight → Action</strong><p>Every analysis ends with a clear business recommendation.</p></div>
+    </div>
+    <a class="scroll-hint" href="#about">Explore below ↓</a>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="section wrap" id="about" aria-labelledby="about-title">
+    <div class="sec-head reveal"><span class="label">01 / About me</span><h2 id="about-title">Curious about the “why” behind the numbers.</h2><p>Who I am and how I work.</p></div>
+    <div class="about">
+      <div class="card reveal">
+        <p>I'm <strong>Chayanon (Non) Boonthanom</strong>, a Data Analyst with a <strong>B.Sc. in Statistics from Thammasat University</strong> and 3+ years of experience. I started in insurance underwriting, where I analysed hundreds of policies and built management reports, then moved fully into analytics at Medyceles and now Real Smart.</p>
+        <p>I enjoy turning business data into answers: which products drive revenue, which customers are slipping away, and where profit is leaking. My toolkit covers the full workflow: <strong>SQL in Google BigQuery</strong> (CTEs, window functions), <strong>Python/Pandas</strong> and <strong>R/Tidyverse</strong> for analysis and segmentation, and <strong>Looker Studio / Power BI</strong> for dashboards stakeholders actually use.</p>
+        <p>I document every project as a written case study on my blog, so you can see not only the result but how I got there.</p>
+      </div>
+      <div class="card reveal" style="padding:30px">
+        <span class="label">At a glance</span>
+        <div class="facts" style="margin-top:18px">
+          <div class="fact"><b>3+ yrs</b><span>working with data in insurance and digital businesses</span></div>
+          <div class="fact"><b>500+</b><span>property policies analysed, keeping loss ratio 5% below team average</span></div>
+          <div class="fact"><b>540K+</b><span>transaction rows cleaned and analysed in R (Online Retail dataset)</span></div>
+                    <div class="fact"><b>4</b><span>end-to-end case studies across SQL, Python and R</span></div>
+          
         </div>
-    </header>
+      </div>
+    </div>
+  </section>
 
-   <section id="projects" class="projects">
-        <div class="container">
-            <h2>Featured Projects</h2>
-            <div class="project-grid">
-                
-                <div class="project-card">
-                    <span class="project-badge" style="background: #34a853; color: white; padding: 2px 8px; font-size: 0.75rem; border-radius: 4px; font-weight: bold; display: inline-block; margin-bottom: 8px;">Featured</span>
-                    <h3>Brazilian E-Commerce Product Health & Performance Analytics By SQL & Looker Studio</h3>
-                    <p>
-                        An end-to-end analytics pipeline shifting traditional <strong>RFM Analysis</strong> from customer behavior to <strong>Product Segment Health</strong> across 74 categories. 
-                        Engineered in <strong>Google Cloud BigQuery</strong> using advanced SQL, including <strong>CTEs</strong>, <strong>Aggregate Functions</strong>, and <strong>Window Functions (NTILE)</strong> for score stratification. 
-                        Developed an interactive, cost-optimized <strong>Looker Studio Dashboard</strong> via a Google Sheets caching layer, delivering actionable insights on revenue drivers and inventory red flags (Dead Stock).
-                    </p>
-                    <a href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" 
-                       class="project-link" target="_blank" rel="noopener noreferrer">
-                        Read Case Study & View Dashboard &rarr;
-                    </a>
-                </div>
+  <!-- PROJECTS -->
+  <section class="section wrap" id="projects" aria-labelledby="projects-title">
+    <div class="sec-head reveal"><span class="label">02 / Selected work</span><h2 id="projects-title">Projects &amp; case studies</h2><p>Business questions, the method I used, and the result.</p></div>
 
-                <div class="project-card">
-                    <h3>E-commerce Customer Insights & RFM Segmentation By R</h3>
-                    <p>
-                        An in-depth EDA of the <strong>Online Retail Dataset</strong> using <strong>R</strong>. 
-                        Investigated 10 analytical dimensions and implemented <strong>RFM Feature Engineering</strong> 
-                        to segment customers by behavior. Using <strong>Tidyverse</strong>, I transformed raw data 
-                        into insights to optimize marketing and purchasing patterns.
-                    </p>
-                    <a href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" 
-                       class="project-link" target="_blank" rel="noopener noreferrer">
-                        Read Case Study &rarr;
-                    </a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Superstore Sales Performance & Profitability Analysis By Python</h3>
-                    <p>
-                        Strategic analysis of the <strong>Sample Superstore Dataset</strong> using <strong>Python</strong>. 
-                        Focused on <strong>Profit Margin analysis</strong> and operational inefficiencies. 
-                        Provided data-driven recommendations to optimize supply chain logistics and enhance 
-                        regional sales strategies for business profitability.
-                    </p>
-                    <a href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" 
-                       class="project-link" target="_blank" rel="noopener noreferrer">
-                        Read Case Study &rarr;
-                    </a>
-                </div>
-
-                <div class="project-card">
-                    <h3>Restaurant Business Intelligence & Database Analysis By SQL</h3>
-                    <p>
-                        An end-to-end database simulation developed using <strong>SQLite</strong> and <strong>Python (Pandas)</strong>. 
-                        I designed a comprehensive relational schema covering staff, menus, customers, and transactions. 
-                        The project showcases advanced SQL techniques like <strong>CTEs</strong> and <strong>Aggregate Functions</strong>
-                        to analyze customer behavior and sales performance across four primary tables. 
-                    </p>
-                    <a href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" 
-                       class="project-link" target="_blank" rel="noopener noreferrer">
-                        View Code on GitHub &rarr;
-                    </a>
-                </div>
-
-            </div>
+    <article class="card featured reveal">
+      <div>
+        <span class="label">Featured · SQL · BigQuery · Looker Studio</span>
+        <h3>Brazilian E-Commerce Product Health &amp; Performance Analytics</h3>
+        <p>RFM analysis applied to product categories instead of customers, to show which of Olist's 74 categories are growing, steady or dying.</p>
+        <div class="steps">
+          <div><b><em>01</em>Problem</b><span>With 74 categories and ~100K orders, which products deserve investment and which are dead stock?</span></div>
+          <div><b><em>02</em>Method</b><span>BigQuery SQL with CTEs, NTILE(5) scoring and CASE-based segmentation, piped into a Looker Studio dashboard.</span></div>
+          <div><b><em>03</em>Result</b><span>Classified every category into 6 segments. 20 "Star Products" vs 19 "Dead Stock". Health &amp; Beauty led revenue at R$1.26M.</span></div>
         </div>
-    </section>
-
-    <footer id="contact" class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p>I'm always open to discussing new data opportunities.</p>
-            <div class="contact-links">
-                <a href="mailto:bcc3110@gmail.com">Email</a>
-                <a href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank">LinkedIn</a>
-                <a href="https://github.com/Chayanonboo" target="_blank">GitHub</a>
-            </div>
-            <p class="copyright">&copy; 2026 Chayanon Boonthanom. All rights reserved.</p>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">BigQuery</span><span class="chip">Window functions</span><span class="chip">RFM</span><span class="chip">Looker Studio</span></div>
+        <div class="links">
+          <a class="btn btn-primary" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Read case study ↗</a>
         </div>
-    </footer>
+      </div>
+      <aside class="stat-panel" aria-label="Key result">
+        <span class="label">Total revenue analysed</span>
+        <div class="big">R$13.5<sup>M</sup></div>
+        <strong>Category segments (of 74)</strong>
+        <p>Each category scored 1–5 on recency, frequency and monetary value.</p>
+        <div class="seg" id="segs">
+          <div class="seg-row"><span>Star Products</span><div class="bar"><i data-w="100"></i></div><b>20</b></div>
+          <div class="seg-row"><span>Dead / Slow</span><div class="bar"><i data-w="95"></i></div><b>19</b></div>
+          <div class="seg-row"><span>General</span><div class="bar"><i data-w="75"></i></div><b>15</b></div>
+          <div class="seg-row"><span>Steady Sellers</span><div class="bar"><i data-w="65"></i></div><b>13</b></div>
+          <div class="seg-row"><span>Fading Giants</span><div class="bar"><i data-w="30"></i></div><b>6</b></div>
+          <div class="seg-row"><span>Trending</span><div class="bar"><i data-w="5"></i></div><b>1</b></div>
+        </div>
+      </aside>
+    </article>
 
-    <script src="script.js"></script>
+    <div class="sub-head reveal"><h3>More projects</h3></div>
+    <div class="grid3">
+      <article class="card proj reveal">
+        <span class="label">R · Tidyverse · K-Means</span>
+        <h4>E-commerce Customer Insights &amp; RFM Segmentation</h4>
+        <div class="kpis"><div class="kpi"><b>4,338</b><span>customers segmented</span></div><div class="kpi"><b>16.7%</b><span>are VIP "Champions"</span></div></div>
+        <ul>
+          <li>Cleaned 541K rows of UCI Online Retail data</li>
+          <li>Log-scaled RFM features, K-Means (K=4, elbow method)</li>
+          <li>Found 36% "Lost" customers and proposed a campaign per segment</li>
+        </ul>
+        <div class="chips"><span class="chip">R</span><span class="chip">dplyr</span><span class="chip">ggplot2</span><span class="chip">Clustering</span></div>
+        <a class="open" href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" target="_blank" rel="noopener">Open case study ↗</a>
+      </article>
+      <article class="card proj reveal">
+        <span class="label">Python · Pandas</span>
+        <h4>Superstore Sales Performance &amp; Profitability Analysis</h4>
+        <div class="kpis"><div class="kpi"><b>$2.3M</b><span>sales · 12.5% margin</span></div><div class="kpi"><b>-$17.7K</b><span>loss from Tables sub-category</span></div></div>
+        <ul>
+          <li>Analysed 9,994 orders by segment, region and product</li>
+          <li>West leads at 15% margin; Central lags at 7.9%</li>
+          <li>Flagged loss-making states, led by Texas (-$25.7K)</li>
+        </ul>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Jupyter</span><span class="chip">EDA</span></div>
+        <a class="open" href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" target="_blank" rel="noopener">Open case study ↗</a>
+      </article>
+      <article class="card proj reveal">
+        <span class="label">SQL · SQLite · Pandas</span>
+        <h4>Restaurant Business Intelligence &amp; Database Analysis</h4>
+        <div class="kpis"><div class="kpi"><b>4</b><span>linked tables designed</span></div><div class="kpi"><b>SQL</b><span>joins, aggregates, BI queries</span></div></div>
+        <ul>
+          <li>Built a relational database for staff, menu, customers and transactions</li>
+          <li>Wrote SQL queries answering sales and menu performance questions</li>
+          <li>Loaded results into Pandas for reporting</li>
+        </ul>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">Data modelling</span><span class="chip">Pandas</span></div>
+        <a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">View code on GitHub ↗</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="section wrap" id="skills" aria-labelledby="skills-title">
+    <div class="sec-head reveal"><span class="label">03 / Toolkit</span><h2 id="skills-title">Technical skills</h2><p>From querying raw data to communicating insights.</p></div>
+    <div class="flow reveal" aria-label="Workflow"><span>Extract</span><i></i><span>Clean</span><i></i><span>Analyse</span><i></i><span>Visualise</span><i></i><span>Recommend</span></div>
+    <div class="grid3">
+      <article class="card skill-card reveal">
+        <span class="label">Data &amp; SQL</span>
+        <h3>Querying &amp; modelling</h3>
+        <p>Pulling and shaping data at scale.</p>
+        <div class="meter">
+          <div><span>SQL <em>CTEs · window functions</em></span><div class="track"><i data-w="90"></i></div></div>
+          <div><span>Google BigQuery <em>cloud warehouse</em></span><div class="track"><i data-w="85"></i></div></div>
+          <div><span>SQLite <em>relational design</em></span><div class="track"><i data-w="75"></i></div></div>
+        </div>
+        <div class="chips"><span class="chip">Joins</span><span class="chip">NTILE</span><span class="chip">Data cleaning</span></div>
+      </article>
+      <article class="card skill-card reveal">
+        <span class="label">Analysis</span>
+        <h3>Programming &amp; statistics</h3>
+        <p>Exploration, segmentation and modelling.</p>
+        <div class="meter">
+          <div><span>Python / Pandas <em>EDA · groupby</em></span><div class="track"><i data-w="85"></i></div></div>
+          <div><span>R / Tidyverse <em>dplyr · ggplot2</em></span><div class="track"><i data-w="80"></i></div></div>
+          <div><span>Segmentation <em>RFM · K-Means</em></span><div class="track"><i data-w="80"></i></div></div>
+        </div>
+        <div class="chips"><span class="chip">Jupyter</span><span class="chip">Clustering</span><span class="chip">Feature engineering</span></div>
+      </article>
+      <article class="card skill-card reveal">
+        <span class="label">Business intelligence</span>
+        <h3>Visualisation &amp; reporting</h3>
+        <p>Dashboards and stories for decision makers.</p>
+        <div class="meter">
+          <div><span>Looker Studio <em>interactive dashboards</em></span><div class="track"><i data-w="85"></i></div></div>
+          <div><span>Power BI <em>reports &amp; dashboards</em></span><div class="track"><i data-w="80"></i></div></div>
+          <div><span>Google Sheets / Excel <em>reporting</em></span><div class="track"><i data-w="80"></i></div></div>
+          <div><span>Data storytelling <em>case-study writing</em></span><div class="track"><i data-w="85"></i></div></div>
+        </div>
+        <div class="chips"><span class="chip">KPIs</span><span class="chip">Scorecards</span><span class="chip">Filters</span></div>
+      </article>
+    </div>
+    <div class="card competencies reveal"><strong>Core competencies</strong><span class="chip">Analytical thinking</span><span class="chip">Problem solving</span><span class="chip">Data storytelling</span><span class="chip">Business insight</span><span class="chip">Attention to detail</span><span class="chip">Self-directed learning</span></div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section class="section wrap" id="experience" aria-labelledby="exp-title">
+    <div class="sec-head reveal"><span class="label">04 / Background</span><h2 id="exp-title">Experience &amp; education</h2><p>From insurance data to full-time analytics.</p></div>
+    <div class="timeline">
+      <article class="card tl reveal"><span class="label">2026 — Present · Work</span><h3>Data Analyst</h3><h4>Real Smart</h4><p>Turn processed social datasets into insight dashboards and reports, and evaluate new analytics platforms to improve operational efficiency.</p></article>
+      <article class="card tl reveal"><span class="label">2024 — 2026 · Work</span><h3>Data Analyst</h3><h4>Medyceles</h4><p>Built complex data transformations in <b>Google BigQuery</b> and advanced SQL analysis with <b>window functions and CTEs</b> to deliver business-critical insights.</p></article>
+      <article class="card tl reveal"><span class="label">2022 — 2024 · Work</span><h3>Property Underwriter (Data Operations)</h3><h4>Krungthai Panich Insurance</h4><p>Analysed <b>500+ property policies</b> in Excel, keeping the <b>loss ratio 5% below</b> the team average.</p></article>
+      <article class="card tl reveal"><span class="label">2021 — 2022 · Work</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p>Produced monthly reports on policy issuance volume for management review and data submission.</p></article>
+      <article class="card tl edu reveal"><span class="label">Graduated 2020 · Education</span><h3>Bachelor of Science in Statistics</h3><h4>Thammasat University</h4><p>Foundation in statistical analysis, probability and data-driven decision making.</p></article>
+    </div>
+    <div class="card certs reveal">
+      <span class="label">Certifications &amp; training</span>
+      <h3>Continuous learning</h3>
+      <div class="cert-list">
+        <div class="cert"><b>IBM Data Analyst</b><small>Professional Specialization · IBM (Credly)</small></div>
+        <div class="cert"><b>Data Analysis &amp; Visualization Foundations</b><small>Specialization · IBM (Credly)</small></div>
+        <div class="cert"><b>Certificate in Data Analyst</b><small>W3Schools · Sheets/Excel, R, Python, SQL, Power BI</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="section wrap" id="contact" aria-labelledby="contact-title">
+    <div class="card contact reveal">
+      <div>
+        <span class="label">05 / Contact</span>
+        <h2 id="contact-title">Let's connect.</h2>
+        <p>Open to Data Analyst roles and data projects. If you're hiring or have a dataset with a question behind it, I'd love to hear from you.</p>
+        <div class="ctas"><a class="btn btn-primary" href="mailto:bcc3110@gmail.com?subject=Data%20Analyst%20opportunity">Send an email ✉</a></div>
+      </div>
+      <div class="contact-list">
+        <a class="contact-item" href="mailto:bcc3110@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Email</small><b>bcc3110@gmail.com</b></span></a>
+        <a class="contact-item" href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5Z"/></svg></span><span><small>LinkedIn</small><b>chayanon-boonthanom</b></span></a>
+        <a class="contact-item" href="https://github.com/Chayanonboo" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg></span><span><small>GitHub</small><b>Chayanonboo</b></span></a>
+        <a class="contact-item" href="https://chayanonboo.com/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><span><small>Blog &amp; case studies</small><b>chayanonboo.com</b></span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer-land">
+  <div class="wrap footer">
+    <span>© <span id="yr">2026</span> Chayanon Boonthanom · Data Analyst</span>
+    <span><a href="#home">Back to top ↑</a><a href="https://github.com/Chayanonboo" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var root=document.documentElement, btns=document.querySelectorAll('.theme button');
+  function setTheme(t){
+    try{localStorage.setItem('theme',t)}catch(e){} root.dataset.pref=t;
+    var d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);
+    root.dataset.theme=d?'dark':'light';
+    btns.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.t===t)});
+  }
+  btns.forEach(function(b){b.addEventListener('click',function(){setTheme(b.dataset.t)})});
+  setTheme(root.dataset.pref||'auto');
+  matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if(root.dataset.pref==='auto')setTheme('auto')});
+
+  var nav=document.getElementById('nav'), mb=document.getElementById('menuBtn');
+  mb.addEventListener('click',function(){var o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.tagName==='A'){nav.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+
+  var bar=document.getElementById('progress');
+  addEventListener('scroll',function(){var h=document.documentElement;bar.style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+'%'},{passive:true});
+
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-w]').forEach(function(i){i.style.width=i.dataset.w+'%'});io.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(function(el){io.observe(el)});
+
+  var links=document.querySelectorAll('.nav a'), secs=[].map.call(links,function(a){return document.querySelector(a.getAttribute('href'))});
+  var so=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('active',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){s&&so.observe(s)});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+})();
+</script>
 </body>
-</html>
-</html>
 </html>
