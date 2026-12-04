@@ -1,29 +1,28 @@
 # Chayanon Boonthanom - Data Analyst Portfolio
 
-A modern, responsive portfolio website built to showcase my data analytics projects, skills, and experience.
+Personal portfolio showcasing my data analytics case studies, skills, experience and certifications.
 
-## Live Demo
-*(Once GitHub Pages is enabled, the link will look like this:)*
-[https://Chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/](https://Chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/)
+**Live site:** [https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/](https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/)
 
-## Tech Stack
-- Vanilla HTML5
-- Vanilla CSS3 (Custom Variables, CSS Grid, Flexbox)
-- Vanilla JavaScript (Intersection Observer for scroll animations)
-- Single self-contained `index.html` (inline CSS/JS, no external fonts) for fast loading
+## Structure
+GitHub Pages serves the site from the `docs/` folder on `main`.
+
+```
+docs/
+├── index.html   # the whole site (inline CSS + JS, no external dependencies)
+├── robots.txt
+└── sitemap.xml
+```
 
 ## Features
-- **Light / Dark / Auto theme** with a sky-gradient glass design.
-- **Sections:** About, Projects & case studies, Skills, Experience & education, Contact.
-- **SEO:** meta description, Open Graph, JSON-LD Person schema, `robots.txt` and `sitemap.xml`.
-- **Responsive Design:** Adapts smoothly to mobile, tablet, and desktop screens.
-- **Smooth Animations:** Elements fade in as you scroll down the page.
+- Light / Dark / Auto theme with a sky-gradient glass design
+- Sections: About, Projects & case studies, Skills, Experience & education, Certifications, Contact
+- Responsive layout for mobile, tablet and desktop
+- SEO: meta description, Open Graph, JSON-LD Person schema, `robots.txt`, `sitemap.xml`
+- Fast loading: one self-contained HTML file, no web fonts or frameworks
 
-## Local Setup
-If you want to run this project locally:
-1. Clone the repository: `git clone https://github.com/Chayanonboo/Chayanon_Boonthanom_Portfolio.git`
-2. Navigate into the directory: `cd Chayanon_Boonthanom_Portfolio`
-3. Open `index.html` in your web browser.
+## Editing
+Edit `docs/index.html` and push to `main`. GitHub Pages redeploys automatically in a minute or two.
 
 ## License
 &copy; 2026 Chayanon Boonthanom. All rights reserved.
