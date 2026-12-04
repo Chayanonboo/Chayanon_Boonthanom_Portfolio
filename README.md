@@ -15,6 +15,7 @@ docs/
 ```
 
 ## Features
+- English / Thai language switch (remembers the choice; share `?lang=th` to open in Thai)
 - Light / Dark / Auto theme with a sky-gradient glass design
 - Sections: About, Projects & case studies, Skills, Experience & education, Certifications, Contact
 - Responsive layout for mobile, tablet and desktop
