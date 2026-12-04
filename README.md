@@ -10,10 +10,12 @@ A modern, responsive portfolio website built to showcase my data analytics proje
 - Vanilla HTML5
 - Vanilla CSS3 (Custom Variables, CSS Grid, Flexbox)
 - Vanilla JavaScript (Intersection Observer for scroll animations)
-- Fonts: [JetBrains Mono](https://fonts.google.com/specimen/JetBrains+Mono)
+- Single self-contained `index.html` (inline CSS/JS, no external fonts) for fast loading
 
 ## Features
-- **Dark Theme:** Modern aesthetic optimized for readability.
+- **Light / Dark / Auto theme** with a sky-gradient glass design.
+- **Sections:** About, Projects & case studies, Skills, Experience & education, Contact.
+- **SEO:** meta description, Open Graph, JSON-LD Person schema, `robots.txt` and `sitemap.xml`.
 - **Responsive Design:** Adapts smoothly to mobile, tablet, and desktop screens.
 - **Smooth Animations:** Elements fade in as you scroll down the page.
 

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://chayanonboo.github.io/Chayanon_Boonthanom_Portfolio/sitemap.xml
