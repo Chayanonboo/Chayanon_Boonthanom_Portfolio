@@ -10,6 +10,7 @@ GitHub Pages serves the site from the `docs/` folder on `main`.
 ```
 docs/
 ├── index.html   # the whole site (inline CSS + JS, no external dependencies)
+├── dashboards/  # interactive dashboards (one page, three tabs) and card previews
 ├── robots.txt
 └── sitemap.xml
 ```
