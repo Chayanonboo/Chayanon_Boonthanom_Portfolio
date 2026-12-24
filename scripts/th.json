@@ -1,8 +1,8 @@
 {
   "head": {
     "Chayanon Boonthanom | Data Analyst Portfolio": "ชญานนท์ บุญถนอม (Chayanon Boonthanom) | Data Analyst Portfolio",
-    "Chayanon Boonthanom, a data analyst in Thailand and former insurance underwriter. Projects in SQL, BigQuery, Python, R and Looker Studio.": "ชญานนท์ บุญถนอม Data Analyst อดีต Underwriter ประกันภัย รวมผลงานวิเคราะห์ข้อมูลด้วย SQL, BigQuery, Python, R และ Looker Studio",
-    "Former insurance underwriter, now a data analyst. Projects in SQL, BigQuery, Python, R and Looker Studio, with what I found in each.": "อดีต Underwriter ประกันภัย ตอนนี้เป็น Data Analyst รวมผลงาน SQL, BigQuery, Python, R และ Looker Studio พร้อมสิ่งที่เจอในแต่ละงาน"
+    "Chayanon Boonthanom, a data analyst in Thailand. Projects in SQL, BigQuery, Python, R and Looker Studio.": "ชญานนท์ บุญถนอม Data Analyst รวมผลงานวิเคราะห์ข้อมูลด้วย SQL, BigQuery, Python, R และ Looker Studio",
+    "Turning data into decisions. Projects in SQL, BigQuery, Python, R and Looker Studio, with what I found in each.": "Turning data into decisions. รวมผลงาน SQL, BigQuery, Python, R และ Looker Studio พร้อมสิ่งที่เจอในแต่ละงาน"
   },
   "attributes": {
     "Main": "เมนูหลัก",
@@ -119,7 +119,7 @@
     "Krungthai Panich (Excel, work)": "กรุงไทยพานิช (Excel, งานประจำ)",
     "6 case studies on my blog ↗": "6 Case Study ในบล็อก ↗",
     "Data analyst, 3+ years, statistics graduate": "Data Analyst ประสบการณ์ 3 ปีกว่า จบสถิติ",
-    "<span class=\"hl\">I used to underwrite insurance.</span> <span class=\"hl\">Now I analyse data.</span>": "<span class=\"hl\">เคยเป็น Underwriter ประกันภัย</span> <span class=\"hl\">ตอนนี้เป็น Data Analyst</span>",
+    "<span class=\"hl\">Turning data</span> <span class=\"hl\">into decisions.</span>": "<span class=\"hl\">Turning data</span> <span class=\"hl\">into decisions.</span>",
     "You can call me Non. These days I turn social media data into dashboards at Real Smart, mostly with SQL, Python and Looker Studio.": "เรียกผมว่านนท์ก็ได้ครับ ตอนนี้อยู่ที่ Real Smart ทำ dashboard จากข้อมูลโซเชียล เครื่องมือหลักๆ คือ SQL, Python และ Looker Studio",
     "See my work": "ดูผลงาน",
     "Email me": "ส่งอีเมลหาผม",
