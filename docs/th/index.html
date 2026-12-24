@@ -77,6 +77,7 @@
 .c-retail{--text:#2a1420;--muted:#4b2738;--accent:#8a0f43;--accent2:#8a0f43}
 .c-social{--text:#1d1a10;--muted:#453a17;--accent:#1d1a10;--accent2:#a8240f}
 .c-retail,.c-social{--surface:transparent;--surface-solid:rgba(255,255,255,.55);--surface2:rgba(255,255,255,.45);--line:rgba(0,0,0,.17);--chip:transparent}
+t-w{white-space:nowrap}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{font-family:Plex,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans Thai","Leelawadee UI","Sukhumvit Set",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden;transition:background .4s,color .4s}
@@ -330,6 +331,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   .footer a{margin:0 8px}
 }
 @media (max-width:420px){.theme button,.lang a{padding:5px 7px}.tools{gap:4px}.brand{font-size:.95rem}}
+@media (max-width:359px){.header{padding:8px 8px 8px 14px;gap:6px}.theme button,.lang a{padding:5px 4px}}
 </style>
 </head>
 <body>
@@ -338,11 +340,11 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   <a class="brand" href="#home">Chayanon<span>.</span></a>
   <nav aria-label="เมนูหลัก">
     <ul class="nav" id="nav">
-      <li><a href="#about">เกี่ยวกับ</a></li>
-      <li><a href="#projects">ผลงาน</a></li>
-      <li><a href="#skills">ทักษะ</a></li>
-      <li><a href="#experience">ประสบการณ์</a></li>
-      <li><a href="#contact">ติดต่อ</a></li>
+      <li><a href="#about"><t-t><t-w>เกี่ยวกับ</t-w></t-t></a></li>
+      <li><a href="#projects"><t-t><t-w>ผลงาน</t-w></t-t></a></li>
+      <li><a href="#skills"><t-t><t-w>ทักษะ</t-w></t-t></a></li>
+      <li><a href="#experience"><t-t><t-w>ประสบการณ์</t-w></t-t></a></li>
+      <li><a href="#contact"><t-t><t-w>ติดต่อ</t-w></t-t></a></li>
     </ul>
   </nav>
   <div class="tools">
@@ -364,16 +366,16 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   <!-- HERO -->
   <section class="wrap hero" aria-labelledby="hero-title">
     <div class="reveal">
-      <span class="eyebrow">Data Analyst ประสบการณ์ 3 ปีกว่า จบสถิติ</span>
-      <p class="tagline"><span class="hl">เคยเป็น Underwriter ประกัน⁠ภัย</span> <span class="hl">ตอนนี้เป็น Data Analyst</span></p>
-      <h1 id="hero-title" class="name">ผม ชญานนท์ บุญถนอม</h1>
-      <p class="lead">เรียกผมว่านนท์ก็ได้ครับ ตอนนี้อยู่ที่ Real Smart ทำ dashboard จากข้อมูลโซเชียล เครื่องมือหลักๆ คือ SQL, Python และ Looker Studio</p>
+      <span class="eyebrow"><t-t>Data Analyst <t-w>ประสบการณ์</t-w> 3 ปี<t-w>กว่า</t-w> จบ<t-w>สถิติ</t-w></t-t></span>
+      <p class="tagline"><span class="hl"><t-t><t-w>เคย</t-w><t-w>เป็น</t-w> Underwriter <t-w>ประกันภัย</t-w></t-t></span> <span class="hl"><t-t><t-w>ตอนนี้</t-w><t-w>เป็น</t-w> Data Analyst</t-t></span></p>
+      <h1 id="hero-title" class="name"><t-t>ผม <t-w>ชญานนท์</t-w> <t-w>บุญถนอม</t-w></t-t></h1>
+      <p class="lead"><t-t><t-w>เรียก</t-w>ผม<t-w>ว่า</t-w><t-w>นนท์</t-w><t-w>ก็ได้</t-w><t-w>ครับ</t-w> <t-w>ตอนนี้</t-w><t-w>อยู่</t-w><t-w>ที่</t-w> Real Smart ทำ dashboard <t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>โซเชียล</t-w> <t-w>เครื่องมือ</t-w><t-w>หลักๆ</t-w> <t-w>คือ</t-w> SQL, Python <t-w>และ</t-w> Looker Studio</t-t></p>
       <div class="ctas">
-        <a class="btn btn-primary" href="#projects">ดูผลงาน</a>
-        <a class="btn btn-ghost" href="mailto:bcc3110@gmail.com">ส่งอีเมลหาผม</a>
-        <a class="btn btn-ghost" href="../Chayanon_Boonthanom_CV.pdf" target="_blank" rel="noopener">เรซูเม่ (PDF)</a>
+        <a class="btn btn-primary" href="#projects"><t-t>ดู<t-w>ผลงาน</t-w></t-t></a>
+        <a class="btn btn-ghost" href="mailto:bcc3110@gmail.com"><t-t><t-w>ส่ง</t-w><t-w>อีเมล</t-w>หาผม</t-t></a>
+        <a class="btn btn-ghost" href="../Chayanon_Boonthanom_CV.pdf" target="_blank" rel="noopener"><t-t><t-w>เรซูเม่</t-w> (PDF)</t-t></a>
       </div>
-      <p class="avail">เริ่มงานได้ภายใน 1 เดือน</p>
+      <p class="avail"><t-t><t-w>เริ่ม</t-w><t-w>งาน</t-w><t-w>ได้</t-w><t-w>ภายใน</t-w> 1 <t-w>เดือน</t-w></t-t></p>
       <div class="socials">
         <a href="https://github.com/Chayanonboo" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg>GitHub ↗</a>
         <a href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5ZM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0Z"/></svg>LinkedIn ↗</a>
@@ -386,36 +388,36 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <div class="avatar">
           <img src="../profile.jpg" alt="Chayanon Boonthanom" width="595" height="765" fetchpriority="high">
         </div>
-        <div class="profile-meta"><strong>ชญานนท์ บุญถนอม</strong><span>Data Analyst · ประเทศไทย</span></div>
+        <div class="profile-meta"><strong><t-t><t-w>ชญานนท์</t-w> <t-w>บุญถนอม</t-w></t-t></strong><span><t-t>Data Analyst · <t-w>ประเทศ</t-w><t-w>ไทย</t-w></t-t></span></div>
       </div>
-      <div class="badge"><small>ประสบการณ์</small><b>3+ ปี</b><span>Data Analyst · BigQuery · SQL</span></div>
+      <div class="badge"><small><t-t><t-w>ประสบการณ์</t-w></t-t></small><b>3+ ปี</b><span>Data Analyst · BigQuery · SQL</span></div>
     </div>
   </section>
 
   <div class="wrap">
     <div class="pillars reveal">
-      <div class="pillar"><small>เรียนจบ</small><strong>ปริญญาตรี สถิติศาสตร์</strong><p>มหาวิทยาลัยธรรมศาสตร์ และใบรับรอง IBM Data Analyst</p></div>
-      <div class="pillar"><small>ใช้</small><strong>SQL · BigQuery · Python · R</strong><p>Dashboard แบบโต้ตอบด้วย Looker Studio</p></div>
-      <div class="pillar"><small>ก่อนมาทำ Data</small><strong>Underwriter ประกันภัย</strong><p>ทางทะเลที่ Tokio Marine แล้วย้ายไปทรัพย์สินที่กรุงไทยพานิช</p></div>
+      <div class="pillar"><small><t-t><t-w>เรียนจบ</t-w></t-t></small><strong><t-t><t-w>ปริญญาตรี</t-w> <t-w>สถิติศาสตร์</t-w></t-t></strong><p><t-t><t-w>มหาวิทยาลัยธรรมศาสตร์</t-w> <t-w>และ</t-w><t-w>ใบรับรอง</t-w> IBM Data Analyst</t-t></p></div>
+      <div class="pillar"><small><t-t><t-w>ใช้</t-w></t-t></small><strong>SQL · BigQuery · Python · R</strong><p><t-t>Dashboard <t-w>แบบ</t-w><t-w>โต้ตอบ</t-w><t-w>ด้วย</t-w> Looker Studio</t-t></p></div>
+      <div class="pillar"><small><t-t><t-w>ก่อน</t-w>มาทำ Data</t-t></small><strong><t-t>Underwriter <t-w>ประกันภัย</t-w></t-t></strong><p><t-t><t-w>ทางทะเล</t-w><t-w>ที่</t-w> Tokio Marine <t-w>แล้ว</t-w><t-w>ย้าย</t-w>ไป<t-w>ทรัพย์สิน</t-w><t-w>ที่</t-w><t-w>กรุงไทยพานิช</t-w></t-t></p></div>
     </div>
   </div>
 
   <!-- ABOUT -->
   <section class="section wrap" id="about" aria-labelledby="about-title">
-    <div class="sec-head reveal"><span class="label">เกี่ยวกับผม</span><h2 id="about-title">จากกรมธรรม์ มาถึงงานข้อมูล</h2></div>
+    <div class="sec-head reveal"><span class="label"><t-t><t-w>เกี่ยวกับ</t-w>ผม</t-t></span><h2 id="about-title"><t-t><t-w>จาก</t-w><t-w>กรมธรรม์</t-w> <t-w>มาถึง</t-w><t-w>งาน</t-w><t-w>ข้อมูล</t-w></t-t></h2></div>
     <div class="about">
       <div class="card reveal">
-        <p>ผมชื่อชญานนท์ บุญถนอม เรียนจบสถิติ ธรรมศาสตร์ แล้วเริ่มงานในวงการประกันภัย ทำประกันภัยทางทะเลที่ Tokio Marine ต่อด้วยประกันทรัพย์สินที่กรุงไทยพานิช ซึ่งได้นั่งดูกรมธรรม์กว่า 500 ฉบับใน Excel</p>
-        <p>ปี 2024 ผมย้ายมาเป็น Data Analyst เต็มตัว เริ่มที่ Medyceles ทำงานบน BigQuery เป็นหลัก ก่อนมาอยู่ที่ Real Smart</p>
-        <p>เขียนที่ <a href="https://chayanonboo.com/" target="_blank" rel="noopener">chayanonboo.com</a> มาตั้งแต่ธันวาคม 2024 นอกจากโปรเจกต์ ก็มีสรุปหนังสือ คอร์สเรียน และงาน meetup ที่ไปมา</p>
+        <p><t-t>ผม<t-w>ชื่อ</t-w><t-w>ชญานนท์</t-w> <t-w>บุญถนอม</t-w> <t-w>เรียนจบ</t-w><t-w>สถิติ</t-w> <t-w>ธรรมศาสตร์</t-w> <t-w>แล้ว</t-w><t-w>เริ่ม</t-w><t-w>งาน</t-w>ในวง<t-w>การประกันภัย</t-w> ทำ<t-w>ประกันภัย</t-w><t-w>ทางทะเล</t-w><t-w>ที่</t-w> Tokio Marine <t-w>ต่อ</t-w><t-w>ด้วย</t-w><t-w>ประกันทรัพย์สิน</t-w><t-w>ที่</t-w><t-w>กรุงไทยพานิช</t-w> <t-w>ซึ่ง</t-w><t-w>ได้</t-w><t-w>นั่ง</t-w>ดู<t-w>กรมธรรม์</t-w><t-w>กว่า</t-w> 500 <t-w>ฉบับ</t-w>ใน Excel</t-t></p>
+        <p><t-t>ปี 2024 ผม<t-w>ย้าย</t-w>มา<t-w>เป็น</t-w> Data Analyst <t-w>เต็มตัว</t-w> <t-w>เริ่ม</t-w><t-w>ที่</t-w> Medyceles <t-w>ทำงาน</t-w>บน BigQuery <t-w>เป็นหลัก</t-w> <t-w>ก่อน</t-w>มา<t-w>อยู่</t-w><t-w>ที่</t-w> Real Smart</t-t></p>
+        <p><t-t><t-w>เขียน</t-w><t-w>ที่</t-w> </t-t><a href="https://chayanonboo.com/" target="_blank" rel="noopener">chayanonboo.com</a><t-t> มา<t-w>ตั้งแต่</t-w><t-w>ธันวาคม</t-w> 2024 <t-w>นอกจาก</t-w><t-w>โปรเจกต์</t-w> ก็มี<t-w>สรุป</t-w><t-w>หนังสือ</t-w> <t-w>คอร์ส</t-w><t-w>เรียน</t-w> <t-w>และ</t-w><t-w>งาน</t-w> meetup <t-w>ที่</t-w><t-w>ไปมา</t-w></t-t></p>
       </div>
       <div class="card reveal" style="padding:30px">
-        <span class="label">สรุปสั้น ๆ</span>
+        <span class="label"><t-t><t-w>สรุป</t-w><t-w>สั้น ๆ</t-w></t-t></span>
         <div class="facts" style="margin-top:18px">
-          <div class="fact"><b>3+ ปี</b><span>ทำงานกับข้อมูลในธุรกิจประกันภัยและธุรกิจดิจิทัล</span></div>
-          <div class="fact"><b>500+</b><span>กรมธรรม์ทรัพย์สินที่วิเคราะห์ โดยรักษา Loss Ratio ให้ต่ำกว่าค่าเฉลี่ยทีม 5%</span></div>
-          <div class="fact"><b>541K</b><span>แถวธุรกรรมที่ทำความสะอาดและวิเคราะห์ด้วย R (ชุดข้อมูล Online Retail)</span></div>
-                    <div class="fact"><b>7</b><span>โปรเจกต์ครบวงจรด้วย SQL, Python และ R โดย 6 ชิ้นมี Case Study ฉบับเต็ม</span></div>
+          <div class="fact"><b>3+ ปี</b><span><t-t><t-w>ทำงาน</t-w><t-w>กับ</t-w><t-w>ข้อมูล</t-w>ใน<t-w>ธุรกิจ</t-w><t-w>ประกันภัย</t-w><t-w>และ</t-w><t-w>ธุรกิจ</t-w><t-w>ดิจิทัล</t-w></t-t></span></div>
+          <div class="fact"><b>500+</b><span><t-t><t-w>กรมธรรม์</t-w><t-w>ทรัพย์สิน</t-w><t-w>ที่</t-w><t-w>วิเคราะห์</t-w> <t-w>โดย</t-w><t-w>รักษา</t-w> Loss Ratio <t-w>ให้</t-w><t-w>ต่ำกว่า</t-w><t-w>ค่าเฉลี่ย</t-w><t-w>ทีม</t-w> 5%</t-t></span></div>
+          <div class="fact"><b>541K</b><span><t-t><t-w>แถว</t-w><t-w>ธุรกรรม</t-w><t-w>ที่</t-w><t-w>ทำความสะอาด</t-w><t-w>และ</t-w><t-w>วิเคราะห์</t-w><t-w>ด้วย</t-w> R (<t-w>ชุดข้อมูล</t-w> Online Retail)</t-t></span></div>
+                    <div class="fact"><b>7</b><span><t-t><t-w>โปรเจกต์</t-w><t-w>ครบวงจร</t-w><t-w>ด้วย</t-w> SQL, Python <t-w>และ</t-w> R <t-w>โดย</t-w> 6 <t-w>ชิ้น</t-w>มี Case Study <t-w>ฉบับ</t-w><t-w>เต็ม</t-w></t-t></span></div>
           
         </div>
       </div>
@@ -424,34 +426,34 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
 
   <!-- PROJECTS -->
   <section class="section wrap" id="projects" aria-labelledby="projects-title">
-    <div class="sec-head reveal"><span class="label">ผลงาน</span><h2 id="projects-title">งานที่เคยทำ</h2><p>เป็นโปรเจกต์ส่วนตัวที่ใช้ข้อมูลสาธารณะ เลยเปิดให้ดูได้หมดรวมถึงโค้ดครับ</p></div>
+    <div class="sec-head reveal"><span class="label"><t-t><t-w>ผลงาน</t-w></t-t></span><h2 id="projects-title"><t-t><t-w>งาน</t-w><t-w>ที่</t-w><t-w>เคย</t-w>ทำ</t-t></h2><p><t-t><t-w>เป็น</t-w><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใช้</t-w><t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w> <t-w>เลย</t-w><t-w>เปิด</t-w><t-w>ให้</t-w>ดู<t-w>ได้</t-w><t-w>หมด</t-w><t-w>รวมถึง</t-w><t-w>โค้ด</t-w><t-w>ครับ</t-w></t-t></p></div>
 
     <article class="c-olist card featured reveal" id="p-olist">
       <div>
-        <span class="label">Olist มาร์เก็ตเพลสออนไลน์ในบราซิล · SQL, BigQuery, Looker Studio</span>
-        <h3>สินค้า 74 หมวด หมวดไหนควรไปต่อ หมวดไหนควรเคลียร์</h3>
-        <p>RFM ปกติใช้ให้คะแนนลูกค้า แต่งานนี้ผมเอามาใช้กับหมวดสินค้าแทน ดูว่าแต่ละหมวดขายได้ล่าสุดเมื่อไหร่ ขายบ่อยแค่ไหน และทำเงินเท่าไหร่ จากคำสั่งซื้อ 99,002 รายการ</p>
+        <span class="label"><t-t>Olist <t-w>มาร์เก็ตเพลส</t-w><t-w>ออนไลน์</t-w>ใน<t-w>บราซิล</t-w> · SQL, BigQuery, Looker Studio</t-t></span>
+        <h3><t-t><t-w>สินค้า</t-w> 74 <t-w>หมวด</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w>ไป<t-w>ต่อ</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w><t-w>เคลียร์</t-w></t-t></h3>
+        <p><t-t>RFM <t-w>ปกติ</t-w><t-w>ใช้</t-w><t-w>ให้คะแนน</t-w><t-w>ลูกค้า</t-w> <t-w>แต่</t-w><t-w>งาน</t-w><t-w>นี้</t-w>ผม<t-w>เอา</t-w>มา<t-w>ใช้กับ</t-w><t-w>หมวดสินค้า</t-w><t-w>แทน</t-w> ดู<t-w>ว่า</t-w><t-w>แต่ละ</t-w><t-w>หมวด</t-w><t-w>ขาย</t-w><t-w>ได้</t-w><t-w>ล่าสุด</t-w><t-w>เมื่อไหร่</t-w> <t-w>ขาย</t-w><t-w>บ่อย</t-w><t-w>แค่ไหน</t-w> <t-w>และ</t-w><t-w>ทำเงิน</t-w><t-w>เท่าไหร่</t-w> <t-w>จาก</t-w><t-w>คำสั่งซื้อ</t-w> 99,002 <t-w>รายการ</t-w></t-t></p>
         <div class="steps">
-          <div><b>โจทย์</b><span>มี 74 หมวดสินค้าและราว 100K คำสั่งซื้อ หมวดไหนควรลงทุนต่อ และหมวดไหนเป็นสินค้าค้างสต็อก</span></div>
-          <div><b>ทำยังไง</b><span>เขียน SQL บน BigQuery ด้วย CTE ให้คะแนนด้วย NTILE(5) แบ่งกลุ่มด้วย CASE แล้วส่งต่อไปทำ Dashboard ใน Looker Studio</span></div>
-          <div><b>เจออะไร</b><span>จัดทุกหมวดเข้า 6 กลุ่ม พบ "Star Products" 20 หมวด และ "Dead Stock" 19 หมวด โดย Health &amp; Beauty ทำรายได้สูงสุดที่ R$1.26M</span></div>
-          <div><b>ถ้าเป็นผม</b><span>จัดชุดขาย Dead Stock คู่กับ Star Products เพื่อระบายสต็อก และตรวจราคา เทรนด์ และซัพพลายของ Fading Giants 6 หมวด</span></div>
+          <div><b><t-t><t-w>โจทย์</t-w></t-t></b><span><t-t>มี 74 <t-w>หมวดสินค้า</t-w><t-w>และ</t-w><t-w>ราว</t-w> 100K <t-w>คำสั่งซื้อ</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w><t-w>ลงทุน</t-w><t-w>ต่อ</t-w> <t-w>และ</t-w><t-w>หมวดไหน</t-w><t-w>เป็น</t-w><t-w>สินค้า</t-w><t-w>ค้างสต็อก</t-w></t-t></span></div>
+          <div><b><t-t>ทำ<t-w>ยังไง</t-w></t-t></b><span><t-t><t-w>เขียน</t-w> SQL บน BigQuery <t-w>ด้วย</t-w> CTE <t-w>ให้คะแนน</t-w><t-w>ด้วย</t-w> NTILE(5) <t-w>แบ่งกลุ่ม</t-w><t-w>ด้วย</t-w> CASE <t-w>แล้ว</t-w><t-w>ส่งต่อ</t-w>ไปทำ Dashboard ใน Looker Studio</t-t></span></div>
+          <div><b><t-t><t-w>เจอ</t-w><t-w>อะไร</t-w></t-t></b><span><t-t><t-w>จัด</t-w><t-w>ทุก</t-w><t-w>หมวด</t-w><t-w>เข้า</t-w> 6 <t-w>กลุ่ม</t-w> พบ "Star Products" 20 <t-w>หมวด</t-w> <t-w>และ</t-w> "Dead Stock" 19 <t-w>หมวด</t-w> <t-w>โดย</t-w> Health &amp; Beauty ทำ<t-w>รายได้</t-w><t-w>สูงสุด</t-w><t-w>ที่</t-w> R$1.26M</t-t></span></div>
+          <div><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>จัด</t-w><t-w>ชุด</t-w><t-w>ขาย</t-w> Dead Stock <t-w>คู่</t-w><t-w>กับ</t-w> Star Products <t-w>เพื่อ</t-w><t-w>ระบาย</t-w><t-w>สต็อก</t-w> <t-w>และ</t-w><t-w>ตรวจ</t-w><t-w>ราคา</t-w> <t-w>เทรนด์</t-w> <t-w>และ</t-w><t-w>ซัพพลาย</t-w><t-w>ของ</t-w> Fading Giants 6 <t-w>หมวด</t-w></t-t></span></div>
         </div>
         <div class="chips"><span class="chip">SQL</span><span class="chip">BigQuery</span><span class="chip">Window Functions</span><span class="chip">RFM</span><span class="chip">Looker Studio</span></div>
         <div class="links">
-          <a class="btn btn-primary" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">อ่านบทความ ↗</a>
-          <a class="btn btn-ghost" href="https://datastudio.google.com/reporting/6c425f7f-1107-4fe7-865d-95995947d090" target="_blank" rel="noopener">เปิด Dashboard ↗</a>
+          <a class="btn btn-primary" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a>
+          <a class="btn btn-ghost" href="https://datastudio.google.com/reporting/6c425f7f-1107-4fe7-865d-95995947d090" target="_blank" rel="noopener"><t-t><t-w>เปิด</t-w> Dashboard ↗</t-t></a>
           <a class="btn btn-ghost" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_SQL/Olist_Product_RFM.sql" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn btn-ghost" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener">ชุดข้อมูล ↗</a>
+          <a class="btn btn-ghost" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a>
         </div>
       </div>
       <aside class="stat-panel" aria-label="ผลลัพธ์สำคัญ">
-        <span class="label">Monetary · รายได้รวม (BRL)</span>
+        <span class="label"><t-t>Monetary · <t-w>รายได้</t-w><t-w>รวม</t-w> (BRL)</t-t></span>
         <div class="big">13.5M</div>
         <div class="big-sub">13,494,400.74</div>
-        <div class="mini"><div><b>99,002</b><span>Frequency · คำสั่งซื้อ</span></div><div><b>74</b><span>หมวดสินค้า</span></div></div>
-        <strong>กลุ่มหมวดสินค้า (จาก 74 หมวด)</strong>
-        <p>แต่ละหมวดได้คะแนน 1–5 ตาม Recency, Frequency และ Monetary</p>
+        <div class="mini"><div><b>99,002</b><span><t-t>Frequency · <t-w>คำสั่งซื้อ</t-w></t-t></span></div><div><b>74</b><span><t-t><t-w>หมวดสินค้า</t-w></t-t></span></div></div>
+        <strong><t-t><t-w>กลุ่ม</t-w><t-w>หมวดสินค้า</t-w> (<t-w>จาก</t-w> 74 <t-w>หมวด</t-w>)</t-t></strong>
+        <p><t-t><t-w>แต่ละ</t-w><t-w>หมวด</t-w><t-w>ได้</t-w><t-w>คะแนน</t-w> 1–5 <t-w>ตาม</t-w> Recency, Frequency <t-w>และ</t-w> Monetary</t-t></p>
         <div class="seg" id="segs">
           <div class="seg-row"><span>Star Products</span><div class="bar"><i data-w="100"></i></div><b>20</b></div>
           <div class="seg-row"><span>Dead Stock</span><div class="bar"><i data-w="95"></i></div><b>19</b></div>
@@ -463,159 +465,159 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
       </aside>
     </article>
 
-    <div class="sub-head reveal"><h3>ผลงานอื่น ๆ</h3></div>
+    <div class="sub-head reveal"><h3><t-t><t-w>ผลงาน</t-w><t-w>อื่น ๆ</t-w></t-t></h3></div>
     <div class="grid3 projs">
       <article class="c-prop card proj reveal" id="p-property">
         <a class="shot" href="../dashboards/#property"><img src="../dashboards/property.jpg" alt="Dashboard Loss Ratio ประกันทรัพย์สิน แยกตามปีและพื้นที่" width="1000" height="482" loading="lazy"></a>
-        <span class="label">ประกันทรัพย์สินออสเตรเลีย 2005–2010 · Python, scikit-learn</span>
-        <h4>ปีเดียวที่ควีนส์แลนด์ขาดทุนหนัก</h4>
-        <div class="kpis"><div class="kpi"><b>65.0%</b><span>Loss Ratio · ตลาดออสเตรเลีย ปีงบ 2005–2010</span></div><div class="kpi"><b>40%</b><span>ของเคลมมาจากกรมธรรม์เสี่ยงสูงสุด 18%</span></div></div>
+        <span class="label"><t-t><t-w>ประกันทรัพย์สิน</t-w><t-w>ออสเตรเลีย</t-w> 2005–2010 · Python, scikit-learn</t-t></span>
+        <h4><t-t><t-w>ปีเดียว</t-w><t-w>ที่</t-w><t-w>ควีนส์แลนด์</t-w><t-w>ขาดทุน</t-w><t-w>หนัก</t-w></t-t></h4>
+        <div class="kpis"><div class="kpi"><b>65.0%</b><span><t-t>Loss Ratio · <t-w>ตลาด</t-w><t-w>ออสเตรเลีย</t-w> ปีงบ 2005–2010</t-t></span></div><div class="kpi"><b>40%</b><span><t-t><t-w>ของ</t-w><t-w>เคลม</t-w><t-w>มาจาก</t-w><t-w>กรมธรรม์</t-w><t-w>เสี่ยงสูง</t-w><t-w>สุด</t-w> 18%</t-t></span></div></div>
         <ul>
-          <li>เทียบประกันบ้านและทรัพย์สินเชิงพาณิชย์ใน 7 พื้นที่ โดย Queensland สูงสุดที่ 90%</li>
-          <li>ให้คะแนนความเสี่ยงการเคลมด้วย Logistic Regression จากข้อมูลอีกชุด เป็นกรมธรรม์อาคาร 7,160 ฉบับ (Test AUC 0.70)</li>
-          <li>กลุ่มเสี่ยงสูงมีอัตราเคลม 49% เทียบกับ 13% ในกลุ่มเสี่ยงต่ำ</li>
+          <li><t-t><t-w>เทียบ</t-w><t-w>ประกัน</t-w><t-w>บ้าน</t-w><t-w>และ</t-w><t-w>ทรัพย์สิน</t-w><t-w>เชิงพาณิชย์</t-w>ใน 7 <t-w>พื้นที่</t-w> <t-w>โดย</t-w> Queensland <t-w>สูงสุด</t-w><t-w>ที่</t-w> 90%</t-t></li>
+          <li><t-t><t-w>ให้คะแนน</t-w><t-w>ความเสี่ยง</t-w><t-w>การ</t-w><t-w>เคลม</t-w><t-w>ด้วย</t-w> Logistic Regression <t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>อีก</t-w><t-w>ชุด</t-w> <t-w>เป็น</t-w><t-w>กรมธรรม์</t-w><t-w>อาคาร</t-w> 7,160 <t-w>ฉบับ</t-w> (Test AUC 0.70)</t-t></li>
+          <li><t-t><t-w>กลุ่ม</t-w><t-w>เสี่ยงสูง</t-w>มี<t-w>อัตรา</t-w><t-w>เคลม</t-w> 49% <t-w>เทียบ</t-w><t-w>กับ</t-w> 13% ใน<t-w>กลุ่ม</t-w><t-w>เสี่ยงต่ำ</t-w></t-t></li>
         </ul>
-        <p class="rec"><b>ถ้าเป็นผม</b><span>ส่งกรมธรรม์เสี่ยงสูงสุด 18% ไปสำรวจภัยหรือทบทวนเบี้ยก่อนต่ออายุ และแยกบริหารความเสี่ยงภัยพิบัติใน Queensland</span></p>
+        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ส่ง</t-w><t-w>กรมธรรม์</t-w><t-w>เสี่ยงสูง</t-w><t-w>สุด</t-w> 18% ไป<t-w>สำรวจ</t-w><t-w>ภัย</t-w><t-w>หรือ</t-w><t-w>ทบทวน</t-w><t-w>เบี้ย</t-w><t-w>ก่อน</t-w><t-w>ต่ออายุ</t-w> <t-w>และ</t-w><t-w>แยก</t-w><t-w>บริหาร</t-w><t-w>ความเสี่ยง</t-w><t-w>ภัยพิบัติ</t-w>ใน Queensland</t-t></span></p>
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Logistic regression</span></div>
-        <div class="open-row"><a class="open" href="../dashboards/#property">เปิด dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener">อ่านบทความ ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/property-loss-ratio" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://github.com/dutangc/CASdatasets" target="_blank" rel="noopener">ชุดข้อมูล ↗</a></div>
+        <div class="open-row"><a class="open" href="../dashboards/#property"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/property-loss-ratio" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://github.com/dutangc/CASdatasets" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-social card proj reveal" id="p-social">
         <a class="shot" href="../dashboards/#social"><img src="../dashboards/social.jpg" alt="Dashboard โซเชียลมีเดีย: Sentiment แยกตามสายการบินและสาเหตุการร้องเรียน" width="1000" height="482" loading="lazy"></a>
-        <span class="label">14,485 ทวีตถึง 6 สายการบินในสหรัฐฯ · Python, TF-IDF</span>
-        <h4>คนบ่นเรื่องบริการ มากกว่าเครื่องดีเลย์</h4>
-        <div class="kpis"><div class="kpi"><b>14,485</b><span>ทวีตถึง 6 สายการบินในสหรัฐฯ</span></div><div class="kpi"><b>80.5%</b><span>ความแม่นยำโมเดล Sentiment (VADER 54.6%)</span></div></div>
+        <span class="label"><t-t>14,485 <t-w>ทวีต</t-w><t-w>ถึง</t-w> 6 <t-w>สายการบิน</t-w>ใน<t-w>สหรัฐฯ</t-w> · Python, TF-IDF</t-t></span>
+        <h4><t-t>คน<t-w>บ่น</t-w><t-w>เรื่อง</t-w><t-w>บริการ</t-w> <t-w>มากกว่า</t-w><t-w>เครื่อง</t-w><t-w>ดีเลย์</t-w></t-t></h4>
+        <div class="kpis"><div class="kpi"><b>14,485</b><span><t-t><t-w>ทวีต</t-w><t-w>ถึง</t-w> 6 <t-w>สายการบิน</t-w>ใน<t-w>สหรัฐฯ</t-w></t-t></span></div><div class="kpi"><b>80.5%</b><span><t-t><t-w>ความแม่นยำ</t-w><t-w>โมเดล</t-w> Sentiment (VADER 54.6%)</t-t></span></div></div>
         <ul>
-          <li>ทวีต 62.7% เป็นเชิงลบ เรื่องที่ถูกร้องเรียนมากสุดคือบริการลูกค้า มากกว่าเที่ยวบินล่าช้า</li>
-          <li>ทวีตเชิงลบถูกรีทวีตบ่อยเป็น 2 เท่าของเชิงบวก (p &lt; 0.001)</li>
-          <li>สร้างโมเดล TF-IDF + Logistic Regression และทดสอบกับข้อมูล 20% ที่กันไว้</li>
+          <li><t-t><t-w>ทวีต</t-w> 62.7% <t-w>เป็น</t-w><t-w>เชิงลบ</t-w> <t-w>เรื่อง</t-w><t-w>ที่</t-w><t-w>ถูก</t-w><t-w>ร้องเรียน</t-w><t-w>มากสุด</t-w><t-w>คือ</t-w><t-w>บริการ</t-w><t-w>ลูกค้า</t-w> <t-w>มากกว่า</t-w><t-w>เที่ยวบิน</t-w><t-w>ล่าช้า</t-w></t-t></li>
+          <li><t-t><t-w>ทวีต</t-w><t-w>เชิงลบ</t-w><t-w>ถูก</t-w><t-w>รีทวีต</t-w><t-w>บ่อย</t-w><t-w>เป็น</t-w> 2 <t-w>เท่า</t-w><t-w>ของ</t-w><t-w>เชิงบวก</t-w> (p &lt; 0.001)</t-t></li>
+          <li><t-t><t-w>สร้าง</t-w><t-w>โมเดล</t-w> TF-IDF + Logistic Regression <t-w>และ</t-w><t-w>ทดสอบ</t-w><t-w>กับ</t-w><t-w>ข้อมูล</t-w> 20% <t-w>ที่</t-w><t-w>กัน</t-w><t-w>ไว้</t-w></t-t></li>
         </ul>
-        <p class="rec"><b>ถ้าเป็นผม</b><span>ส่งทวีตเชิงลบเข้าคิวตอบด่วน เริ่มจากเรื่องบริการลูกค้า เพราะข้อร้องเรียนถูกแชร์ต่อมากกว่า</span></p>
+        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ส่ง</t-w><t-w>ทวีต</t-w><t-w>เชิงลบ</t-w><t-w>เข้าคิว</t-w><t-w>ตอบ</t-w><t-w>ด่วน</t-w> <t-w>เริ่ม</t-w><t-w>จาก</t-w><t-w>เรื่อง</t-w><t-w>บริการ</t-w><t-w>ลูกค้า</t-w> <t-w>เพราะ</t-w><t-w>ข้อร้องเรียน</t-w><t-w>ถูก</t-w><t-w>แชร์</t-w><t-w>ต่อ</t-w><t-w>มากกว่า</t-w></t-t></span></p>
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">TF-IDF</span><span class="chip">Sentiment analysis</span></div>
-        <div class="open-row"><a class="open" href="../dashboards/#social">เปิด dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener">อ่านบทความ ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/social-media-insights" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment" target="_blank" rel="noopener">ชุดข้อมูล ↗</a></div>
+        <div class="open-row"><a class="open" href="../dashboards/#social"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/social-media-insights" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-marine card proj reveal" id="p-marine">
         <a class="shot" href="../dashboards/#marine"><img src="../dashboards/marine.jpg" alt="Dashboard เรือสินค้า: อุบัติเหตุรายเดือนพร้อมเดือนที่ผิดปกติ" width="1000" height="482" loading="lazy"></a>
-        <span class="label">1,619 เหตุการณ์ในสหราชอาณาจักร 2013–2021 · Python, Statsmodels</span>
-        <h4>อะไรทำให้อุบัติเหตุเรือสินค้ากลายเป็นเรื่องใหญ่</h4>
-        <div class="kpis"><div class="kpi"><b>1,619</b><span>เหตุการณ์เรือสินค้าที่รายงานต่อ UK MAIB ปี 2013–2021</span></div><div class="kpi"><b>2.7×</b><span>อัตราเหตุรุนแรงของเรือ Ro-Ro เทียบกับค่าเฉลี่ย</span></div></div>
+        <span class="label"><t-t>1,619 <t-w>เหตุการณ์</t-w>ใน<t-w>สหราชอาณาจักร</t-w> 2013–2021 · Python, Statsmodels</t-t></span>
+        <h4><t-t><t-w>อะไร</t-w><t-w>ทำให้</t-w><t-w>อุบัติเหตุ</t-w><t-w>เรือสินค้า</t-w><t-w>กลายเป็น</t-w><t-w>เรื่องใหญ่</t-w></t-t></h4>
+        <div class="kpis"><div class="kpi"><b>1,619</b><span><t-t><t-w>เหตุการณ์</t-w><t-w>เรือสินค้า</t-w><t-w>ที่</t-w><t-w>รายงาน</t-w><t-w>ต่อ</t-w> UK MAIB ปี 2013–2021</t-t></span></div><div class="kpi"><b>2.7×</b><span><t-t><t-w>อัตรา</t-w><t-w>เหตุ</t-w><t-w>รุนแรง</t-w><t-w>ของ</t-w><t-w>เรือ</t-w> Ro-Ro <t-w>เทียบ</t-w><t-w>กับ</t-w><t-w>ค่าเฉลี่ย</t-w></t-t></span></div></div>
         <ul>
-          <li>จัดอันดับประเภทอุบัติเหตุด้วย Risk Matrix (ความถี่ × ความรุนแรง)</li>
-          <li>กลางคืนหรือโพล้เพล้เพิ่ม Odds ของเหตุรุนแรง 2.2 เท่า และคลื่นแรง 2.5 เท่า</li>
-          <li>สคริปต์ Python สร้างรายงานรายเดือนและแจ้งเดือนที่ผิดปกติ</li>
+          <li><t-t><t-w>จัดอันดับ</t-w><t-w>ประเภท</t-w><t-w>อุบัติเหตุ</t-w><t-w>ด้วย</t-w> Risk Matrix (<t-w>ความถี่</t-w> × <t-w>ความรุนแรง</t-w>)</t-t></li>
+          <li><t-t><t-w>กลางคืน</t-w><t-w>หรือ</t-w><t-w>โพล้เพล้</t-w><t-w>เพิ่ม</t-w> Odds <t-w>ของ</t-w><t-w>เหตุ</t-w><t-w>รุนแรง</t-w> 2.2 <t-w>เท่า</t-w> <t-w>และ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w> 2.5 <t-w>เท่า</t-w></t-t></li>
+          <li><t-t><t-w>สคริปต์</t-w> Python <t-w>สร้าง</t-w><t-w>รายงาน</t-w><t-w>รายเดือน</t-w><t-w>และ</t-w><t-w>แจ้ง</t-w><t-w>เดือน</t-w><t-w>ที่</t-w><t-w>ผิดปกติ</t-w></t-t></li>
         </ul>
-        <p class="rec"><b>ถ้าเป็นผม</b><span>ทบทวนเงื่อนไขความคุ้มครองของเรือ Ro-Ro และการเดินเรือกลางคืนหรือคลื่นแรงก่อน เพราะมีโอกาสเกิดเหตุรุนแรงสูงกว่า</span></p>
+        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ทบทวน</t-w><t-w>เงื่อน</t-w><t-w>ไขความ</t-w><t-w>คุ้มครอง</t-w><t-w>ของ</t-w><t-w>เรือ</t-w> Ro-Ro <t-w>และ</t-w><t-w>การเดินเรือ</t-w><t-w>กลางคืน</t-w><t-w>หรือ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w><t-w>ก่อน</t-w> <t-w>เพราะ</t-w><t-w>มีโอกาส</t-w><t-w>เกิดเหตุ</t-w><t-w>รุนแรง</t-w><t-w>สูงกว่า</t-w></t-t></span></p>
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Statsmodels</span><span class="chip">Report automation</span></div>
-        <div class="open-row"><a class="open" href="../dashboards/#marine">เปิด dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">อ่านบทความ ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener">ชุดข้อมูล ↗</a></div>
+        <div class="open-row"><a class="open" href="../dashboards/#marine"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-retail card proj reveal" id="p-retail">
         <a class="shot" href="../dashboards/#retail"><img src="../dashboards/retail.jpg" alt="Dashboard กลุ่มลูกค้า: สัดส่วนลูกค้าและรายได้ตามกลุ่ม RFM" width="1000" height="482" loading="lazy"></a>
-        <span class="label">UCI Online Retail 541K แถว · R, Tidyverse, K-Means</span>
-        <h4>ลูกค้า 1 ใน 6 ทำรายได้ 65% ของร้าน</h4>
-        <div class="kpis"><div class="kpi"><b>4,338</b><span>ลูกค้าที่แบ่งกลุ่ม</span></div><div class="kpi"><b>16.7%</b><span>เป็นลูกค้า VIP "Champions"</span></div></div>
+        <span class="label"><t-t>UCI Online Retail 541K <t-w>แถว</t-w> · R, Tidyverse, K-Means</t-t></span>
+        <h4><t-t><t-w>ลูกค้า</t-w> 1 ใน 6 ทำ<t-w>รายได้</t-w> 65% <t-w>ของ</t-w><t-w>ร้าน</t-w></t-t></h4>
+        <div class="kpis"><div class="kpi"><b>4,338</b><span><t-t><t-w>ลูกค้า</t-w><t-w>ที่</t-w><t-w>แบ่งกลุ่ม</t-w></t-t></span></div><div class="kpi"><b>16.7%</b><span><t-t><t-w>เป็น</t-w><t-w>ลูกค้า</t-w> VIP "Champions"</t-t></span></div></div>
         <ul>
-          <li>ทำความสะอาดข้อมูล UCI Online Retail 541K แถว</li>
-          <li>ปรับสเกล RFM ด้วย Log แล้วใช้ K-Means (K=4 เลือกด้วย Elbow Method)</li>
-          <li>พบลูกค้ากลุ่ม "Lost" 36% และเสนอแคมเปญสำหรับแต่ละกลุ่ม</li>
+          <li><t-t><t-w>ทำความสะอาด</t-w><t-w>ข้อมูล</t-w> UCI Online Retail 541K <t-w>แถว</t-w></t-t></li>
+          <li><t-t><t-w>ปรับ</t-w><t-w>สเกล</t-w> RFM <t-w>ด้วย</t-w> Log <t-w>แล้ว</t-w><t-w>ใช้</t-w> K-Means (K=4 <t-w>เลือก</t-w><t-w>ด้วย</t-w> Elbow Method)</t-t></li>
+          <li><t-t>พบ<t-w>ลูกค้า</t-w><t-w>กลุ่ม</t-w> "Lost" 36% <t-w>และ</t-w><t-w>เสนอ</t-w><t-w>แคมเปญ</t-w><t-w>สำหรับ</t-w><t-w>แต่ละ</t-w><t-w>กลุ่ม</t-w></t-t></li>
         </ul>
-        <p class="rec"><b>ถ้าเป็นผม</b><span>ดูแลลูกค้า Champions 723 คนด้วยสิทธิพิเศษก่อน เพราะสร้างรายได้ราว 65% ของทั้งหมด</span></p>
+        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ดูแล</t-w><t-w>ลูกค้า</t-w> Champions 723 คน<t-w>ด้วย</t-w><t-w>สิทธิพิเศษ</t-w><t-w>ก่อน</t-w> <t-w>เพราะ</t-w><t-w>สร้าง</t-w><t-w>รายได้</t-w><t-w>ราว</t-w> 65% <t-w>ของ</t-w><t-w>ทั้งหมด</t-w></t-t></span></p>
         <div class="chips"><span class="chip">R</span><span class="chip">dplyr</span><span class="chip">ggplot2</span><span class="chip">Clustering</span></div>
-        <div class="open-row"><a class="open" href="../dashboards/#retail">เปิด dashboard →</a><a class="open" href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" target="_blank" rel="noopener">อ่านบทความ ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_R/Online_Retail_Data_Set_from_UCI_ML_repo30_10_2025.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/jihyeseo/online-retail-data-set-from-uci-ml-repo" target="_blank" rel="noopener">ชุดข้อมูล ↗</a></div>
+        <div class="open-row"><a class="open" href="../dashboards/#retail"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_R/Online_Retail_Data_Set_from_UCI_ML_repo30_10_2025.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/jihyeseo/online-retail-data-set-from-uci-ml-repo" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-store card proj reveal" id="p-superstore">
         <a class="shot" href="../dashboards/#superstore"><img src="../dashboards/superstore.jpg" alt="Dashboard Superstore: กำไรตามระดับส่วนลดและกลุ่มสินค้า" width="1000" height="482" loading="lazy"></a>
-        <span class="label">Sample Superstore 9,994 รายการ · Python, Pandas</span>
-        <h4>ลดราคาเยอะ แต่ยิ่งขายยิ่งขาดทุน</h4>
-        <div class="kpis"><div class="kpi"><b>$2.3M</b><span>ยอดขาย · กำไร 12.5%</span></div><div class="kpi"><b>-$17.7K</b><span>ขาดทุนจากหมวดย่อย Tables</span></div></div>
+        <span class="label"><t-t>Sample Superstore 9,994 <t-w>รายการ</t-w> · Python, Pandas</t-t></span>
+        <h4><t-t><t-w>ลดราคา</t-w><t-w>เยอะ</t-w> <t-w>แต่</t-w><t-w>ยิ่ง</t-w><t-w>ขาย</t-w><t-w>ยิ่ง</t-w><t-w>ขาดทุน</t-w></t-t></h4>
+        <div class="kpis"><div class="kpi"><b>$2.3M</b><span><t-t><t-w>ยอดขาย</t-w> · <t-w>กำไร</t-w> 12.5%</t-t></span></div><div class="kpi"><b>-$17.7K</b><span><t-t><t-w>ขาดทุน</t-w><t-w>จาก</t-w><t-w>หมวดย่อย</t-w> Tables</t-t></span></div></div>
         <ul>
-          <li>วิเคราะห์ 9,994 คำสั่งซื้อ ตามกลุ่มลูกค้า ภูมิภาค และสินค้า</li>
-          <li>ภาค West กำไรสูงสุด 15% ส่วน Central ต่ำสุด 7.9%</li>
-          <li>ชี้รัฐที่ขาดทุน โดย Texas ขาดทุนมากสุด (-$25.7K)</li>
+          <li><t-t><t-w>วิเคราะห์</t-w> 9,994 <t-w>คำสั่งซื้อ</t-w> <t-w>ตาม</t-w><t-w>กลุ่ม</t-w><t-w>ลูกค้า</t-w> <t-w>ภูมิภาค</t-w> <t-w>และ</t-w><t-w>สินค้า</t-w></t-t></li>
+          <li><t-t><t-w>ภาค</t-w> West <t-w>กำไร</t-w><t-w>สูงสุด</t-w> 15% <t-w>ส่วน</t-w> Central <t-w>ต่ำสุด</t-w> 7.9%</t-t></li>
+          <li><t-t><t-w>ชี้</t-w><t-w>รัฐ</t-w><t-w>ที่</t-w><t-w>ขาดทุน</t-w> <t-w>โดย</t-w> Texas <t-w>ขาดทุน</t-w><t-w>มากสุด</t-w> (-$25.7K)</t-t></li>
         </ul>
-        <p class="rec"><b>ถ้าเป็นผม</b><span>งดส่วนลดเกิน 50% ซึ่งขาดทุนรวม $76.6K และปรับราคาหมวด Tables ใหม่</span></p>
+        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t>งด<t-w>ส่วนลด</t-w><t-w>เกิน</t-w> 50% <t-w>ซึ่ง</t-w><t-w>ขาดทุน</t-w><t-w>รวม</t-w> $76.6K <t-w>และ</t-w><t-w>ปรับราคา</t-w><t-w>หมวด</t-w> Tables <t-w>ใหม่</t-w></t-t></span></p>
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Jupyter</span><span class="chip">EDA</span></div>
-        <div class="open-row"><a class="open" href="../dashboards/#superstore">เปิด dashboard →</a><a class="open" href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" target="_blank" rel="noopener">อ่านบทความ ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_Python/Sample_Superstore_Dataset.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset" target="_blank" rel="noopener">ชุดข้อมูล ↗</a></div>
+        <div class="open-row"><a class="open" href="../dashboards/#superstore"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_Python/Sample_Superstore_Dataset.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
     </div>
     <article class="card small-proj reveal" id="p-restaurant">
       <div>
-        <span class="label">โปรเจกต์ฝึกฝน · SQL · SQLite</span>
+        <span class="label"><t-t><t-w>โปรเจกต์</t-w><t-w>ฝึกฝน</t-w> · SQL · SQLite</t-t></span>
         <h4>Restaurant Business Intelligence &amp; Database Analysis</h4>
-        <p>ออกแบบ 4 ตารางที่เชื่อมกันบนข้อมูลตัวอย่าง แล้วตอบคำถามเรื่องยอดขายและเมนูด้วย SQL (Join และ CTE)</p>
+        <p><t-t><t-w>ออกแบบ</t-w> 4 <t-w>ตาราง</t-w><t-w>ที่</t-w><t-w>เชื่อม</t-w><t-w>กัน</t-w>บน<t-w>ข้อมูล</t-w><t-w>ตัวอย่าง</t-w> <t-w>แล้ว</t-w><t-w>ตอบคำถาม</t-w><t-w>เรื่อง</t-w><t-w>ยอดขาย</t-w><t-w>และ</t-w><t-w>เมนู</t-w><t-w>ด้วย</t-w> SQL (Join <t-w>และ</t-w> CTE)</t-t></p>
       </div>
-      <div class="open-row"><a class="open" href="../dashboards/#restaurant">เปิด dashboard →</a><a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">GitHub ↗</a></div>
+      <div class="open-row"><a class="open" href="../dashboards/#restaurant"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">GitHub ↗</a></div>
     </article>
   </section>
 
   <!-- SKILLS -->
   <section class="section wrap" id="skills" aria-labelledby="skills-title">
-    <div class="sec-head reveal"><span class="label">เครื่องมือ</span><h2 id="skills-title">เครื่องมือที่ใช้</h2></div>
-    <ol class="flow reveal" aria-label="ขั้นตอนการทำงาน"><li>ดึงข้อมูล</li><li>ทำความสะอาด</li><li>วิเคราะห์</li><li>ทำภาพ</li><li>เสนอแนะ</li></ol>
+    <div class="sec-head reveal"><span class="label"><t-t><t-w>เครื่องมือ</t-w></t-t></span><h2 id="skills-title"><t-t><t-w>เครื่องมือ</t-w><t-w>ที่</t-w><t-w>ใช้</t-w></t-t></h2></div>
+    <ol class="flow reveal" aria-label="ขั้นตอนการทำงาน"><li><t-t><t-w>ดึง</t-w><t-w>ข้อมูล</t-w></t-t></li><li><t-t><t-w>ทำความสะอาด</t-w></t-t></li><li><t-t><t-w>วิเคราะห์</t-w></t-t></li><li><t-t>ทำ<t-w>ภาพ</t-w></t-t></li><li><t-t><t-w>เสนอแนะ</t-w></t-t></li></ol>
     <div class="grid3">
       <article class="card skill-card reveal">
         <span class="label">Data &amp; SQL</span>
-        <h3>Query และ Data Modelling</h3>
-        <p>ดึงและจัดรูปข้อมูลปริมาณมาก</p>
+        <h3><t-t>Query <t-w>และ</t-w> Data Modelling</t-t></h3>
+        <p><t-t><t-w>ดึง</t-w><t-w>และ</t-w><t-w>จัด</t-w><t-w>รูป</t-w><t-w>ข้อมูล</t-w><t-w>ปริมาณมาก</t-w></t-t></p>
         <ul class="uses">
-          <li><b>SQL</b> <em>CTEs · window functions</em><div class="used"><span>ใช้ใน</span><a href="#p-olist">Olist E-Commerce</a><a href="#p-restaurant">Restaurant SQL</a><a href="#exp-medyceles">Medyceles (งานประจำ)</a></div></li>
-          <li><b>Google BigQuery</b> <em>cloud warehouse</em><div class="used"><span>ใช้ใน</span><a href="#p-olist">Olist E-Commerce</a><a href="#exp-medyceles">Medyceles (งานประจำ)</a></div></li>
-          <li><b>SQLite</b> <em>relational design</em><div class="used"><span>ใช้ใน</span><a href="#p-restaurant">Restaurant SQL</a></div></li>
+          <li><b>SQL</b> <em>CTEs · window functions</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a><a href="#p-restaurant">Restaurant SQL</a><a href="#exp-medyceles"><t-t>Medyceles (<t-w>งานประจำ</t-w>)</t-t></a></div></li>
+          <li><b>Google BigQuery</b> <em>cloud warehouse</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a><a href="#exp-medyceles"><t-t>Medyceles (<t-w>งานประจำ</t-w>)</t-t></a></div></li>
+          <li><b>SQLite</b> <em>relational design</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-restaurant">Restaurant SQL</a></div></li>
         </ul>
-        <div class="chips"><span class="chip">Joins</span><span class="chip">NTILE</span><span class="chip">ทำความสะอาดข้อมูล</span></div>
+        <div class="chips"><span class="chip">Joins</span><span class="chip">NTILE</span><span class="chip"><t-t><t-w>ทำความสะอาด</t-w><t-w>ข้อมูล</t-w></t-t></span></div>
       </article>
       <article class="card skill-card reveal">
-        <span class="label">การวิเคราะห์</span>
-        <h3>เขียนโปรแกรมและสถิติ</h3>
-        <p>สำรวจข้อมูล แบ่งกลุ่ม และสร้างโมเดล</p>
+        <span class="label"><t-t><t-w>การ</t-w><t-w>วิเคราะห์</t-w></t-t></span>
+        <h3><t-t><t-w>เขียน</t-w><t-w>โปรแกรม</t-w><t-w>และ</t-w><t-w>สถิติ</t-w></t-t></h3>
+        <p><t-t><t-w>สำรวจ</t-w><t-w>ข้อมูล</t-w> <t-w>แบ่งกลุ่ม</t-w> <t-w>และ</t-w><t-w>สร้าง</t-w><t-w>โมเดล</t-w></t-t></p>
         <ul class="uses">
-          <li><b>Python / Pandas</b> <em>EDA · groupby</em><div class="used"><span>ใช้ใน</span><a href="#p-property">Property Loss Ratio</a><a href="#p-social">Airline Sentiment</a><a href="#p-marine">Marine Cargo Risk</a><a href="#p-superstore">Superstore</a></div></li>
-          <li><b>R / Tidyverse</b> <em>dplyr · ggplot2</em><div class="used"><span>ใช้ใน</span><a href="#p-retail">Customer RFM</a></div></li>
-          <li><b>Segmentation</b> <em>RFM · K-Means</em><div class="used"><span>ใช้ใน</span><a href="#p-olist">Olist E-Commerce</a><a href="#p-retail">Customer RFM</a></div></li>
+          <li><b>Python / Pandas</b> <em>EDA · groupby</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-property">Property Loss Ratio</a><a href="#p-social">Airline Sentiment</a><a href="#p-marine">Marine Cargo Risk</a><a href="#p-superstore">Superstore</a></div></li>
+          <li><b>R / Tidyverse</b> <em>dplyr · ggplot2</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-retail">Customer RFM</a></div></li>
+          <li><b>Segmentation</b> <em>RFM · K-Means</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a><a href="#p-retail">Customer RFM</a></div></li>
         </ul>
         <div class="chips"><span class="chip">Jupyter</span><span class="chip">Clustering</span><span class="chip">Feature engineering</span></div>
       </article>
       <article class="card skill-card reveal">
         <span class="label">Business Intelligence</span>
-        <h3>Visualisation และรายงาน</h3>
-        <p>Dashboard และการเล่าเรื่องให้ผู้ตัดสินใจ</p>
+        <h3><t-t>Visualisation <t-w>และ</t-w><t-w>รายงาน</t-w></t-t></h3>
+        <p><t-t>Dashboard <t-w>และ</t-w><t-w>การ</t-w><t-w>เล่าเรื่อง</t-w><t-w>ให้</t-w><t-w>ผู้ตัดสินใจ</t-w></t-t></p>
         <ul class="uses">
-          <li><b>Looker Studio</b> <em>interactive dashboards</em><div class="used"><span>ใช้ใน</span><a href="#p-olist">Olist E-Commerce</a></div></li>
-          <li><b>Google Sheets / Excel</b> <em>reporting</em><div class="used"><span>ใช้ใน</span><a href="#exp-krungthai">กรุงไทยพานิช (Excel, งานประจำ)</a></div></li>
-          <li><b>เล่าเรื่องด้วยข้อมูล</b> <em>case-study writing</em><div class="used"><span>ใช้ใน</span><a href="https://chayanonboo.com/" target="_blank" rel="noopener">6 Case Study ในบล็อก ↗</a></div></li>
+          <li><b>Looker Studio</b> <em>interactive dashboards</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a></div></li>
+          <li><b>Google Sheets / Excel</b> <em>reporting</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#exp-krungthai"><t-t><t-w>กรุงไทยพานิช</t-w> (Excel, <t-w>งานประจำ</t-w>)</t-t></a></div></li>
+          <li><b><t-t><t-w>เล่าเรื่อง</t-w><t-w>ด้วย</t-w><t-w>ข้อมูล</t-w></t-t></b> <em>case-study writing</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="https://chayanonboo.com/" target="_blank" rel="noopener"><t-t>6 Case Study ใน<t-w>บล็อก</t-w> ↗</t-t></a></div></li>
         </ul>
         <div class="chips"><span class="chip">KPIs</span><span class="chip">Scorecards</span><span class="chip">Power BI (basic)</span></div>
       </article>
     </div>
-    <div class="card competencies reveal"><strong>จุดแข็ง</strong><span class="chip">คิดเชิงวิเคราะห์</span><span class="chip">แก้ปัญหา</span><span class="chip">เล่าเรื่องด้วยข้อมูล</span><span class="chip">มองเชิงธุรกิจ</span><span class="chip">ละเอียดรอบคอบ</span><span class="chip">เรียนรู้ด้วยตัวเอง</span></div>
+    <div class="card competencies reveal"><strong><t-t><t-w>จุดแข็ง</t-w></t-t></strong><span class="chip"><t-t><t-w>คิด</t-w><t-w>เชิง</t-w><t-w>วิเคราะห์</t-w></t-t></span><span class="chip"><t-t><t-w>แก้ปัญหา</t-w></t-t></span><span class="chip"><t-t><t-w>เล่าเรื่อง</t-w><t-w>ด้วย</t-w><t-w>ข้อมูล</t-w></t-t></span><span class="chip"><t-t><t-w>มอง</t-w><t-w>เชิง</t-w><t-w>ธุรกิจ</t-w></t-t></span><span class="chip"><t-t><t-w>ละเอียด</t-w><t-w>รอบคอบ</t-w></t-t></span><span class="chip"><t-t><t-w>เรียนรู้</t-w><t-w>ด้วยตัวเอง</t-w></t-t></span></div>
   </section>
 
   <!-- EXPERIENCE -->
   <section class="section wrap" id="experience" aria-labelledby="exp-title">
-    <div class="sec-head reveal"><span class="label">ประวัติ</span><h2 id="exp-title">เคยทำงานที่ไหนมาบ้าง</h2></div>
+    <div class="sec-head reveal"><span class="label"><t-t><t-w>ประวัติ</t-w></t-t></span><h2 id="exp-title"><t-t><t-w>เคย</t-w><t-w>ทำงาน</t-w><t-w>ที่ไหน</t-w>มา<t-w>บ้าง</t-w></t-t></h2></div>
     <div class="timeline">
-      <article class="card tl reveal"><span class="label">2026 ถึงปัจจุบัน</span><h3>Data Analyst</h3><h4>Real Smart</h4><p>ทำ dashboard และรายงานจากข้อมูลโซเชียล และคอยทดลองแพลตฟอร์มวิเคราะห์ใหม่ๆ ว่าตัวไหนช่วยให้ทีมทำงานเร็วขึ้น</p><div class="related"><span>โปรเจกต์ส่วนตัวที่ใกล้เคียง (ข้อมูลสาธารณะ):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener">Airline Tweet Sentiment Analysis ↗</a></div></article>
-      <article class="card tl reveal" id="exp-medyceles"><span class="label">2024–2026</span><h3>Data Analyst</h3><h4>Medyceles</h4><p>แปลงข้อมูลบน BigQuery ด้วย window function และ CTE ติดตาม KPI ยอดขาย และคาดการณ์แนวโน้มยอดขายจากข้อมูลย้อนหลัง</p><div class="related"><span>โปรเจกต์ส่วนตัวที่ใกล้เคียง (ข้อมูลสาธารณะ):</span> <a class="open" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Olist E-Commerce Analytics in BigQuery ↗</a></div></article>
-      <article class="card tl reveal" id="exp-krungthai"><span class="label">2022–2024</span><h3>Property Underwriter (Data Operations)</h3><h4>กรุงไทยพานิชประกันภัย</h4><p>ดูกรมธรรม์ทรัพย์สินกว่า 500 ฉบับด้วย Excel คุม loss ratio ให้ต่ำกว่าค่าเฉลี่ยทีม 5% และใช้ XLOOKUP เชื่อมข้อมูลหลายชีตเข้าด้วยกัน ช่วยให้ทีมทำงานเร็วขึ้น</p><div class="related"><span>โปรเจกต์ส่วนตัวที่ใกล้เคียง (ข้อมูลสาธารณะ):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener">Property Insurance Loss Ratio ↗</a></div></article>
-      <article class="card tl reveal"><span class="label">2021–2022</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p>ประเมินความเสี่ยงประกันภัยทางทะเล และทำรายงานยอดออกกรมธรรม์รายเดือนให้ผู้บริหารและสำหรับนำส่งข้อมูล</p><div class="related"><span>โปรเจกต์ส่วนตัวที่ใกล้เคียง (ข้อมูลสาธารณะ):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">Marine Cargo Risk ↗</a></div></article>
-      <article class="card tl edu reveal"><span class="label">จบปี 2020</span><h3>วิทยาศาสตรบัณฑิต สาขาสถิติ</h3><h4>มหาวิทยาลัยธรรมศาสตร์</h4><p>เรียน R, time series, การพยากรณ์ และการควบคุมคุณภาพเชิงสถิติ</p></article>
+      <article class="card tl reveal"><span class="label"><t-t>2026 <t-w>ถึง</t-w><t-w>ปัจจุบัน</t-w></t-t></span><h3>Data Analyst</h3><h4>Real Smart</h4><p><t-t>ทำ dashboard <t-w>และ</t-w><t-w>รายงาน</t-w><t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>โซเชียล</t-w> <t-w>และ</t-w><t-w>คอย</t-w><t-w>ทดลอง</t-w><t-w>แพลตฟอร์ม</t-w><t-w>วิเคราะห์</t-w><t-w>ใหม่ๆ</t-w> <t-w>ว่า</t-w><t-w>ตัวไหน</t-w><t-w>ช่วย</t-w><t-w>ให้</t-w><t-w>ทีม</t-w><t-w>ทำงาน</t-w><t-w>เร็ว</t-w><t-w>ขึ้น</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener">Airline Tweet Sentiment Analysis ↗</a></div></article>
+      <article class="card tl reveal" id="exp-medyceles"><span class="label">2024–2026</span><h3>Data Analyst</h3><h4>Medyceles</h4><p><t-t><t-w>แปลง</t-w><t-w>ข้อมูล</t-w>บน BigQuery <t-w>ด้วย</t-w> window function <t-w>และ</t-w> CTE <t-w>ติดตาม</t-w> KPI <t-w>ยอดขาย</t-w> <t-w>และ</t-w><t-w>คาดการณ์</t-w><t-w>แนวโน้ม</t-w><t-w>ยอดขาย</t-w><t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>ย้อนหลัง</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Olist E-Commerce Analytics in BigQuery ↗</a></div></article>
+      <article class="card tl reveal" id="exp-krungthai"><span class="label">2022–2024</span><h3>Property Underwriter (Data Operations)</h3><h4><t-t><t-w>กรุงไทยพานิชประกันภัย</t-w></t-t></h4><p><t-t>ดู<t-w>กรมธรรม์</t-w><t-w>ทรัพย์สิน</t-w><t-w>กว่า</t-w> 500 <t-w>ฉบับ</t-w><t-w>ด้วย</t-w> Excel <t-w>คุม</t-w> loss ratio <t-w>ให้</t-w><t-w>ต่ำกว่า</t-w><t-w>ค่าเฉลี่ย</t-w><t-w>ทีม</t-w> 5% <t-w>และ</t-w><t-w>ใช้</t-w> XLOOKUP <t-w>เชื่อม</t-w><t-w>ข้อมูล</t-w><t-w>หลาย</t-w><t-w>ชีต</t-w><t-w>เข้าด้วยกัน</t-w> <t-w>ช่วย</t-w><t-w>ให้</t-w><t-w>ทีม</t-w><t-w>ทำงาน</t-w><t-w>เร็ว</t-w><t-w>ขึ้น</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener">Property Insurance Loss Ratio ↗</a></div></article>
+      <article class="card tl reveal"><span class="label">2021–2022</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p><t-t><t-w>ประเมิน</t-w><t-w>ความเสี่ยง</t-w><t-w>ประกันภัย</t-w><t-w>ทางทะเล</t-w> <t-w>และ</t-w>ทำ<t-w>รายงาน</t-w><t-w>ยอด</t-w><t-w>ออก</t-w><t-w>กรมธรรม์</t-w><t-w>รายเดือน</t-w><t-w>ให้</t-w><t-w>ผู้บริหาร</t-w><t-w>และ</t-w><t-w>สำหรับ</t-w>นำ<t-w>ส่ง</t-w><t-w>ข้อมูล</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">Marine Cargo Risk ↗</a></div></article>
+      <article class="card tl edu reveal"><span class="label">จบปี 2020</span><h3><t-t><t-w>วิทยาศาสตรบัณฑิต</t-w> <t-w>สาขา</t-w><t-w>สถิติ</t-w></t-t></h3><h4><t-t><t-w>มหาวิทยาลัยธรรมศาสตร์</t-w></t-t></h4><p><t-t><t-w>เรียน</t-w> R, time series, <t-w>การ</t-w><t-w>พยากรณ์</t-w> <t-w>และ</t-w><t-w>การควบคุม</t-w><t-w>คุณภาพ</t-w><t-w>เชิง</t-w><t-w>สถิติ</t-w></t-t></p></article>
     </div>
     <div class="card certs reveal">
-            <h3>ใบรับรอง</h3>
+            <h3><t-t><t-w>ใบรับรอง</t-w></t-t></h3>
       <div class="cert-list">
-        <div class="cert"><b>IBM Data Analyst</b><small>Professional Certificate · IBM</small><div class="cert-links"><a href="https://www.coursera.org/account/accomplishments/specialization/8CQPQ62QPLSV" target="_blank" rel="noopener">ดูใบรับรอง ↗</a></div></div>
-        <div class="cert"><b>Data Analysis &amp; Visualization Foundations</b><small>Specialization · IBM</small><div class="cert-links"><a href="https://www.coursera.org/account/accomplishments/specialization/ZGV1671HR8XG" target="_blank" rel="noopener">ดูใบรับรอง ↗</a></div></div>
-        <div class="cert"><b>Certificate in Data Analyst</b><small>W3Schools · Sheets/Excel, R, Python, SQL, Power BI</small><div class="cert-links"><a href="https://verify.w3schools.com/1PV2ILCEN3" target="_blank" rel="noopener">ดูใบรับรอง ↗</a></div></div>
+        <div class="cert"><b>IBM Data Analyst</b><small>Professional Certificate · IBM</small><div class="cert-links"><a href="https://www.coursera.org/account/accomplishments/specialization/8CQPQ62QPLSV" target="_blank" rel="noopener"><t-t>ดู<t-w>ใบรับรอง</t-w> ↗</t-t></a></div></div>
+        <div class="cert"><b>Data Analysis &amp; Visualization Foundations</b><small>Specialization · IBM</small><div class="cert-links"><a href="https://www.coursera.org/account/accomplishments/specialization/ZGV1671HR8XG" target="_blank" rel="noopener"><t-t>ดู<t-w>ใบรับรอง</t-w> ↗</t-t></a></div></div>
+        <div class="cert"><b>Certificate in Data Analyst</b><small>W3Schools · Sheets/Excel, R, Python, SQL, Power BI</small><div class="cert-links"><a href="https://verify.w3schools.com/1PV2ILCEN3" target="_blank" rel="noopener"><t-t>ดู<t-w>ใบรับรอง</t-w> ↗</t-t></a></div></div>
       </div>
     </div>
   </section>
 
   <!-- BLOG -->
   <section class="section wrap" id="blog" aria-labelledby="blog-title">
-    <div class="sec-head reveal"><h2 id="blog-title">ผมเขียนบล็อกด้วย</h2></div>
+    <div class="sec-head reveal"><h2 id="blog-title"><t-t>ผม<t-w>เขียน</t-w><t-w>บล็อก</t-w><t-w>ด้วย</t-w></t-t></h2></div>
     <ul class="posts">
-<li><a class="card" href="https://chayanonboo.com/2025/11/03/summary-4-parts-from-scbx-next-tech-stackzero-meetup/" target="_blank" rel="noopener"><span class="hand">พ.ย. 2025</span>จดมาฝากจากงาน SCBx StackZero Meetup</a></li>
-<li><a class="card" href="https://chayanonboo.com/2025/05/14/create-resume-with-economics-and-psychology/" target="_blank" rel="noopener"><span class="hand">พ.ค. 2025</span>เขียน resume ด้วยหลักเศรษฐศาสตร์กับจิตวิทยา</a></li>
-<li><a class="card" href="https://chayanonboo.com/2025/02/15/the-anxious-generation-smartphone/" target="_blank" rel="noopener"><span class="hand">ก.พ. 2025</span>สรุปหนังสือ The Anxious Generation สมาร์ตโฟนทำอะไรกับเด็ก</a></li>
-<li><a class="card" href="https://chayanonboo.com/2024/12/16/20-writing-101-a-tool-for-thinking/" target="_blank" rel="noopener"><span class="hand">ธ.ค. 2024</span>การเขียนคือเครื่องมือช่วยคิด</a></li>
+<li><a class="card" href="https://chayanonboo.com/2025/11/03/summary-4-parts-from-scbx-next-tech-stackzero-meetup/" target="_blank" rel="noopener"><span class="hand"><t-t><t-w>พ.ย.</t-w> 2025</t-t></span><t-t>จดมา<t-w>ฝาก</t-w><t-w>จาก</t-w><t-w>งาน</t-w> SCBx StackZero Meetup</t-t></a></li>
+<li><a class="card" href="https://chayanonboo.com/2025/05/14/create-resume-with-economics-and-psychology/" target="_blank" rel="noopener"><span class="hand"><t-t><t-w>พ.ค.</t-w> 2025</t-t></span><t-t><t-w>เขียน</t-w> resume <t-w>ด้วย</t-w><t-w>หลัก</t-w><t-w>เศรษฐศาสตร์</t-w><t-w>กับ</t-w><t-w>จิตวิทยา</t-w></t-t></a></li>
+<li><a class="card" href="https://chayanonboo.com/2025/02/15/the-anxious-generation-smartphone/" target="_blank" rel="noopener"><span class="hand"><t-t><t-w>ก.พ.</t-w> 2025</t-t></span><t-t><t-w>สรุป</t-w><t-w>หนังสือ</t-w> The Anxious Generation <t-w>สมาร์ตโฟน</t-w>ทำ<t-w>อะไร</t-w><t-w>กับ</t-w><t-w>เด็ก</t-w></t-t></a></li>
+<li><a class="card" href="https://chayanonboo.com/2024/12/16/20-writing-101-a-tool-for-thinking/" target="_blank" rel="noopener"><span class="hand"><t-t><t-w>ธ.ค.</t-w> 2024</t-t></span><t-t><t-w>การเขียน</t-w><t-w>คือ</t-w><t-w>เครื่องมือ</t-w><t-w>ช่วย</t-w><t-w>คิด</t-w></t-t></a></li>
     </ul>
   </section>
 
@@ -623,17 +625,17 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   <section class="section wrap" id="contact" aria-labelledby="contact-title">
     <div class="card contact reveal">
       <div>
-        <span class="label">ติดต่อ</span>
-        <h2 id="contact-title">ยินดีคุยเรื่องงาน Data Analyst ครับ</h2>
-        <p>ถ้ากำลังหาคน หรือมีข้อมูลที่อยากได้คำตอบ เขียนมาคุยกันได้ครับ</p>
-        <div class="ctas"><a class="btn btn-primary" href="mailto:bcc3110@gmail.com?subject=Data%20Analyst%20opportunity">ส่งอีเมลหาผม</a><a class="btn btn-ghost" href="../Chayanon_Boonthanom_CV.pdf" target="_blank" rel="noopener">เรซูเม่ (PDF)</a></div>
-        <p class="avail">เริ่มงานได้ภายใน 1 เดือน</p>
+        <span class="label"><t-t><t-w>ติดต่อ</t-w></t-t></span>
+        <h2 id="contact-title"><t-t><t-w>ยินดี</t-w><t-w>คุย</t-w><t-w>เรื่อง</t-w><t-w>งาน</t-w> Data Analyst <t-w>ครับ</t-w></t-t></h2>
+        <p><t-t><t-w>ถ้า</t-w><t-w>กำลัง</t-w>หาคน <t-w>หรือ</t-w>มี<t-w>ข้อมูล</t-w><t-w>ที่</t-w><t-w>อยากได้</t-w><t-w>คำตอบ</t-w> <t-w>เขียน</t-w>มา<t-w>คุย</t-w><t-w>กัน</t-w><t-w>ได้</t-w><t-w>ครับ</t-w></t-t></p>
+        <div class="ctas"><a class="btn btn-primary" href="mailto:bcc3110@gmail.com?subject=Data%20Analyst%20opportunity"><t-t><t-w>ส่ง</t-w><t-w>อีเมล</t-w>หาผม</t-t></a><a class="btn btn-ghost" href="../Chayanon_Boonthanom_CV.pdf" target="_blank" rel="noopener"><t-t><t-w>เรซูเม่</t-w> (PDF)</t-t></a></div>
+        <p class="avail"><t-t><t-w>เริ่ม</t-w><t-w>งาน</t-w><t-w>ได้</t-w><t-w>ภายใน</t-w> 1 <t-w>เดือน</t-w></t-t></p>
       </div>
       <div class="contact-list">
-        <a class="contact-item" href="mailto:bcc3110@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>อีเมล</small><b>bcc3110@gmail.com</b></span></a>
+        <a class="contact-item" href="mailto:bcc3110@gmail.com"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small><t-t><t-w>อีเมล</t-w></t-t></small><b>bcc3110@gmail.com</b></span></a>
         <a class="contact-item" href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2ZM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2Zm1.8 13.1H3.5V9h3.6v11.5Z"/></svg></span><span><small>LinkedIn</small><b>chayanon-boonthanom</b></span></a>
         <a class="contact-item" href="https://github.com/Chayanonboo" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.6 18.3 5 18.3 5c.7 1.7.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5Z"/></svg></span><span><small>GitHub</small><b>Chayanonboo</b></span></a>
-        <a class="contact-item" href="https://chayanonboo.com/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><span><small>บล็อกและ Case Study</small><b>chayanonboo.com</b></span></a>
+        <a class="contact-item" href="https://chayanonboo.com/" target="_blank" rel="noopener"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16v16H4z"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></span><span><small><t-t><t-w>บล็อก</t-w><t-w>และ</t-w> Case Study</t-t></small><b>chayanonboo.com</b></span></a>
       </div>
     </div>
   </section>
@@ -642,7 +644,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
 <footer class="footer-land">
   <div class="wrap footer">
     <span>© <span id="yr">2026</span> Chayanon Boonthanom · Data Analyst</span>
-    <span><a href="#home">กลับด้านบน ↑</a><a href="https://github.com/Chayanonboo" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener">LinkedIn</a></span>
+    <span><a href="#home"><t-t><t-w>กลับ</t-w><t-w>ด้านบน</t-w> ↑</t-t></a><a href="https://github.com/Chayanonboo" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/chayanon-boonthanom/" target="_blank" rel="noopener">LinkedIn</a></span>
   </div>
 </footer>
 

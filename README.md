@@ -19,7 +19,8 @@ docs/
 └── sitemap.xml
 scripts/
 ├── build_th.py  # builds docs/th/index.html from docs/index.html
-└── th.json      # Thai translations
+├── th.json      # Thai translations
+└── thai_words.txt # Thai words that must not split across lines
 ```
 
 ## Features
