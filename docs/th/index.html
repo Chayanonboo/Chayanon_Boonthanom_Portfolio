@@ -136,10 +136,6 @@ html[lang="th"] .hero .tagline{line-height:1.15}
 .profile-meta{padding:14px 6px 6px}
 .profile-meta strong{display:block;font-size:1.05rem}
 .profile-meta span{color:var(--muted);font-size:.85rem}
-.badge{position:absolute;right:-22px;bottom:34px;background:var(--surface-solid);border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:170px}
-.badge small{display:block;font-size:.66rem;font-weight:600;color:var(--muted)}
-.badge b{display:block;font-size:1.7rem;color:var(--accent2);letter-spacing:-.02em;line-height:1.2}
-.badge span{font-size:.75rem;color:var(--muted)}
 
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:28px 0 20px}
 .pillar{padding:22px 26px}
@@ -216,19 +212,13 @@ section.section{padding:90px 0 20px}
 .proj .rec{font-size:.86rem;padding:10px 12px;border-radius:12px;background:var(--surface2);border:1px solid var(--line)}
 .rec b{display:block;color:var(--accent2);font-size:.78rem}
 .open:hover{text-decoration:underline}
-.projs{grid-template-columns:repeat(6,1fr)}
-.projs .proj{grid-column:span 2}
-.projs .proj:nth-child(n+4){grid-column:span 3}
-.small-proj{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;padding:20px 26px;margin-top:20px}
-.small-proj h4{font-size:1rem;margin:4px 0}
-.small-proj p{color:var(--muted);font-size:.88rem}
-.small-proj .open-row{flex:none}
+.projs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.projs.small{margin-top:0}
+.small .proj{padding:22px 26px}
+.small .proj p{margin-bottom:16px}
+.small .open-row{margin-top:auto}
 
 /* Skills */
-.flow{list-style:none;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;row-gap:10px;margin-bottom:30px}
-.flow li{position:relative;font-size:.8rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
-.flow li+li{margin-left:34px}
-.flow li+li::before{content:"";position:absolute;right:100%;top:50%;width:34px;height:1px;background:var(--line)}
 .skill-card{padding:26px}
 .skill-card h3{font-size:1.15rem;margin:8px 0 6px}
 .skill-card > p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
@@ -239,8 +229,6 @@ section.section{padding:90px 0 20px}
 .used span{color:var(--muted)}
 .used a{color:var(--accent);font-weight:600;text-decoration:none;padding:3px 0}
 .used a:hover{text-decoration:underline}
-.competencies{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:20px 26px;margin-top:20px}
-.competencies strong{font-size:.95rem;margin-right:6px}
 
 /* Experience */
 .timeline{position:relative;display:grid;gap:18px;padding-left:34px}
@@ -287,7 +275,6 @@ section.section{padding:90px 0 20px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .kpi b{font-size:1.45rem;line-height:1.25}.kpi span,.mini span,.cert small{font-size:.82rem}
 .proj .open,.featured .links .btn-ghost{color:var(--text)}.proj .open,.proj .open-row a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;color:var(--text)}
-.badge{bottom:104px}
 .contact{background:#1f45d8;border-color:transparent}
 .sec-head h2,.hero .tagline .dim,.hero .tagline .hl{color:var(--accent)}
 html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
@@ -309,11 +296,8 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
 @media (max-width:960px){
   .hero{grid-template-columns:1fr;padding-top:48px;gap:40px}
   .profile{max-width:320px}
-  .badge{right:-8px}
   .about,.featured,.contact{grid-template-columns:1fr}
   .grid3{grid-template-columns:1fr 1fr}
-  .projs .proj,.projs .proj:nth-child(n+4){grid-column:auto}
-  .projs .proj:last-child{grid-column:1/-1}
 }
 @media (max-width:760px){
   .menu-btn{display:block}
@@ -322,11 +306,9 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   .nav a{padding:12px 16px}
   .pillars{grid-template-columns:1fr}
   .pillar+.pillar{border-left:0;border-top:1px solid var(--line)}
-  .grid3{grid-template-columns:1fr}
-  .small-proj{flex-direction:column;align-items:flex-start}
+  .grid3,.projs{grid-template-columns:1fr}
   .featured,.contact{padding:24px}
   .seg-row{grid-template-columns:110px 1fr 24px}
-  .flow li+li{margin-left:14px}.flow li+li::before{width:14px}
   .footer{justify-content:center;text-align:center}
   .footer a{margin:0 8px}
 }
@@ -390,7 +372,6 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         </div>
         <div class="profile-meta"><strong><t-t><t-w>ชญานนท์</t-w> <t-w>บุญถนอม</t-w></t-t></strong><span><t-t>Data Analyst · <t-w>ประเทศ</t-w><t-w>ไทย</t-w></t-t></span></div>
       </div>
-      <div class="badge"><small><t-t><t-w>ประสบการณ์</t-w></t-t></small><b>3+ ปี</b><span>Data Analyst · BigQuery · SQL</span></div>
     </div>
   </section>
 
@@ -414,7 +395,6 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
       <div class="card reveal" style="padding:30px">
         <span class="label"><t-t><t-w>สรุป</t-w><t-w>สั้น ๆ</t-w></t-t></span>
         <div class="facts" style="margin-top:18px">
-          <div class="fact"><b>3+ ปี</b><span><t-t><t-w>ทำงาน</t-w><t-w>กับ</t-w><t-w>ข้อมูล</t-w>ใน<t-w>ธุรกิจ</t-w><t-w>ประกันภัย</t-w><t-w>และ</t-w><t-w>ธุรกิจ</t-w><t-w>ดิจิทัล</t-w></t-t></span></div>
           <div class="fact"><b>500+</b><span><t-t><t-w>กรมธรรม์</t-w><t-w>ทรัพย์สิน</t-w><t-w>ที่</t-w><t-w>วิเคราะห์</t-w> <t-w>โดย</t-w><t-w>รักษา</t-w> Loss Ratio <t-w>ให้</t-w><t-w>ต่ำกว่า</t-w><t-w>ค่าเฉลี่ย</t-w><t-w>ทีม</t-w> 5%</t-t></span></div>
           <div class="fact"><b>541K</b><span><t-t><t-w>แถว</t-w><t-w>ธุรกรรม</t-w><t-w>ที่</t-w><t-w>ทำความสะอาด</t-w><t-w>และ</t-w><t-w>วิเคราะห์</t-w><t-w>ด้วย</t-w> R (<t-w>ชุดข้อมูล</t-w> Online Retail)</t-t></span></div>
                     <div class="fact"><b>7</b><span><t-t><t-w>โปรเจกต์</t-w><t-w>ครบวงจร</t-w><t-w>ด้วย</t-w> SQL, Python <t-w>และ</t-w> R <t-w>โดย</t-w> 6 <t-w>ชิ้น</t-w>มี Case Study <t-w>ฉบับ</t-w><t-w>เต็ม</t-w></t-t></span></div>
@@ -465,8 +445,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
       </aside>
     </article>
 
-    <div class="sub-head reveal"><h3><t-t><t-w>ผลงาน</t-w><t-w>อื่น ๆ</t-w></t-t></h3></div>
-    <div class="grid3 projs">
+    <div class="projs">
       <article class="c-prop card proj reveal" id="p-property">
         <a class="shot" href="../dashboards/#property"><img src="../dashboards/property.jpg" alt="Dashboard Loss Ratio ประกันทรัพย์สิน แยกตามปีและพื้นที่" width="1000" height="482" loading="lazy"></a>
         <span class="label"><t-t><t-w>ประกันทรัพย์สิน</t-w><t-w>ออสเตรเลีย</t-w> 2005–2010 · Python, scikit-learn</t-t></span>
@@ -495,63 +474,40 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">TF-IDF</span><span class="chip">Sentiment analysis</span></div>
         <div class="open-row"><a class="open" href="../dashboards/#social"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/social-media-insights" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
+    </div>
+
+    <div class="sub-head reveal"><h3><t-t><t-w>ผลงาน</t-w><t-w>อื่น ๆ</t-w></t-t></h3></div>
+    <div class="projs small">
       <article class="c-marine card proj reveal" id="p-marine">
-        <a class="shot" href="../dashboards/#marine"><img src="../dashboards/marine.jpg" alt="Dashboard เรือสินค้า: อุบัติเหตุรายเดือนพร้อมเดือนที่ผิดปกติ" width="1000" height="482" loading="lazy"></a>
         <span class="label"><t-t>1,619 <t-w>เหตุการณ์</t-w>ใน<t-w>สหราชอาณาจักร</t-w> 2013–2021 · Python, Statsmodels</t-t></span>
         <h4><t-t><t-w>อะไร</t-w><t-w>ทำให้</t-w><t-w>อุบัติเหตุ</t-w><t-w>เรือสินค้า</t-w><t-w>กลายเป็น</t-w><t-w>เรื่องใหญ่</t-w></t-t></h4>
-        <div class="kpis"><div class="kpi"><b>1,619</b><span><t-t><t-w>เหตุการณ์</t-w><t-w>เรือสินค้า</t-w><t-w>ที่</t-w><t-w>รายงาน</t-w><t-w>ต่อ</t-w> UK MAIB ปี 2013–2021</t-t></span></div><div class="kpi"><b>2.7×</b><span><t-t><t-w>อัตรา</t-w><t-w>เหตุ</t-w><t-w>รุนแรง</t-w><t-w>ของ</t-w><t-w>เรือ</t-w> Ro-Ro <t-w>เทียบ</t-w><t-w>กับ</t-w><t-w>ค่าเฉลี่ย</t-w></t-t></span></div></div>
-        <ul>
-          <li><t-t><t-w>จัดอันดับ</t-w><t-w>ประเภท</t-w><t-w>อุบัติเหตุ</t-w><t-w>ด้วย</t-w> Risk Matrix (<t-w>ความถี่</t-w> × <t-w>ความรุนแรง</t-w>)</t-t></li>
-          <li><t-t><t-w>กลางคืน</t-w><t-w>หรือ</t-w><t-w>โพล้เพล้</t-w><t-w>เพิ่ม</t-w> Odds <t-w>ของ</t-w><t-w>เหตุ</t-w><t-w>รุนแรง</t-w> 2.2 <t-w>เท่า</t-w> <t-w>และ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w> 2.5 <t-w>เท่า</t-w></t-t></li>
-          <li><t-t><t-w>สคริปต์</t-w> Python <t-w>สร้าง</t-w><t-w>รายงาน</t-w><t-w>รายเดือน</t-w><t-w>และ</t-w><t-w>แจ้ง</t-w><t-w>เดือน</t-w><t-w>ที่</t-w><t-w>ผิดปกติ</t-w></t-t></li>
-        </ul>
-        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ทบทวน</t-w><t-w>เงื่อน</t-w><t-w>ไขความ</t-w><t-w>คุ้มครอง</t-w><t-w>ของ</t-w><t-w>เรือ</t-w> Ro-Ro <t-w>และ</t-w><t-w>การเดินเรือ</t-w><t-w>กลางคืน</t-w><t-w>หรือ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w><t-w>ก่อน</t-w> <t-w>เพราะ</t-w><t-w>มีโอกาส</t-w><t-w>เกิดเหตุ</t-w><t-w>รุนแรง</t-w><t-w>สูงกว่า</t-w></t-t></span></p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Statsmodels</span><span class="chip">Report automation</span></div>
+        <p><t-t><t-w>เรือสินค้า</t-w> Ro-Ro <t-w>เกิดเหตุ</t-w><t-w>รุนแรง</t-w><t-w>บ่อย</t-w><t-w>กว่า</t-w><t-w>ค่าเฉลี่ย</t-w> 2.7 <t-w>เท่า</t-w> <t-w>และ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w><t-w>เพิ่ม</t-w> Odds <t-w>ของ</t-w><t-w>เหตุ</t-w><t-w>รุนแรง</t-w> 2.5 <t-w>เท่า</t-w></t-t></p>
         <div class="open-row"><a class="open" href="../dashboards/#marine"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-retail card proj reveal" id="p-retail">
-        <a class="shot" href="../dashboards/#retail"><img src="../dashboards/retail.jpg" alt="Dashboard กลุ่มลูกค้า: สัดส่วนลูกค้าและรายได้ตามกลุ่ม RFM" width="1000" height="482" loading="lazy"></a>
         <span class="label"><t-t>UCI Online Retail 541K <t-w>แถว</t-w> · R, Tidyverse, K-Means</t-t></span>
         <h4><t-t><t-w>ลูกค้า</t-w> 1 ใน 6 ทำ<t-w>รายได้</t-w> 65% <t-w>ของ</t-w><t-w>ร้าน</t-w></t-t></h4>
-        <div class="kpis"><div class="kpi"><b>4,338</b><span><t-t><t-w>ลูกค้า</t-w><t-w>ที่</t-w><t-w>แบ่งกลุ่ม</t-w></t-t></span></div><div class="kpi"><b>16.7%</b><span><t-t><t-w>เป็น</t-w><t-w>ลูกค้า</t-w> VIP "Champions"</t-t></span></div></div>
-        <ul>
-          <li><t-t><t-w>ทำความสะอาด</t-w><t-w>ข้อมูล</t-w> UCI Online Retail 541K <t-w>แถว</t-w></t-t></li>
-          <li><t-t><t-w>ปรับ</t-w><t-w>สเกล</t-w> RFM <t-w>ด้วย</t-w> Log <t-w>แล้ว</t-w><t-w>ใช้</t-w> K-Means (K=4 <t-w>เลือก</t-w><t-w>ด้วย</t-w> Elbow Method)</t-t></li>
-          <li><t-t>พบ<t-w>ลูกค้า</t-w><t-w>กลุ่ม</t-w> "Lost" 36% <t-w>และ</t-w><t-w>เสนอ</t-w><t-w>แคมเปญ</t-w><t-w>สำหรับ</t-w><t-w>แต่ละ</t-w><t-w>กลุ่ม</t-w></t-t></li>
-        </ul>
-        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ดูแล</t-w><t-w>ลูกค้า</t-w> Champions 723 คน<t-w>ด้วย</t-w><t-w>สิทธิพิเศษ</t-w><t-w>ก่อน</t-w> <t-w>เพราะ</t-w><t-w>สร้าง</t-w><t-w>รายได้</t-w><t-w>ราว</t-w> 65% <t-w>ของ</t-w><t-w>ทั้งหมด</t-w></t-t></span></p>
-        <div class="chips"><span class="chip">R</span><span class="chip">dplyr</span><span class="chip">ggplot2</span><span class="chip">Clustering</span></div>
+        <p><t-t><t-w>แบ่งกลุ่ม</t-w><t-w>ลูกค้า</t-w> 4,338 คน<t-w>ด้วย</t-w> RFM <t-w>และ</t-w> K-Means <t-w>ควร</t-w><t-w>ดูแล</t-w> Champions 723 คน<t-w>ด้วย</t-w><t-w>สิทธิพิเศษ</t-w><t-w>ก่อน</t-w> <t-w>ส่วน</t-w><t-w>อีก</t-w> 36% <t-w>หาย</t-w>ไป<t-w>แล้ว</t-w></t-t></p>
         <div class="open-row"><a class="open" href="../dashboards/#retail"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_R/Online_Retail_Data_Set_from_UCI_ML_repo30_10_2025.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/jihyeseo/online-retail-data-set-from-uci-ml-repo" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-store card proj reveal" id="p-superstore">
-        <a class="shot" href="../dashboards/#superstore"><img src="../dashboards/superstore.jpg" alt="Dashboard Superstore: กำไรตามระดับส่วนลดและกลุ่มสินค้า" width="1000" height="482" loading="lazy"></a>
-        <span class="label"><t-t>Sample Superstore 9,994 <t-w>รายการ</t-w> · Python, Pandas</t-t></span>
+        <span class="label"><t-t>Sample Superstore <t-w>สินค้า</t-w><t-w>ที่</t-w>สั่ง 9,994 <t-w>รายการ</t-w> · Python, Pandas</t-t></span>
         <h4><t-t><t-w>ลดราคา</t-w><t-w>เยอะ</t-w> <t-w>แต่</t-w><t-w>ยิ่ง</t-w><t-w>ขาย</t-w><t-w>ยิ่ง</t-w><t-w>ขาดทุน</t-w></t-t></h4>
-        <div class="kpis"><div class="kpi"><b>$2.3M</b><span><t-t><t-w>ยอดขาย</t-w> · <t-w>กำไร</t-w> 12.5%</t-t></span></div><div class="kpi"><b>-$17.7K</b><span><t-t><t-w>ขาดทุน</t-w><t-w>จาก</t-w><t-w>หมวดย่อย</t-w> Tables</t-t></span></div></div>
-        <ul>
-          <li><t-t><t-w>วิเคราะห์</t-w> 9,994 <t-w>คำสั่งซื้อ</t-w> <t-w>ตาม</t-w><t-w>กลุ่ม</t-w><t-w>ลูกค้า</t-w> <t-w>ภูมิภาค</t-w> <t-w>และ</t-w><t-w>สินค้า</t-w></t-t></li>
-          <li><t-t><t-w>ภาค</t-w> West <t-w>กำไร</t-w><t-w>สูงสุด</t-w> 15% <t-w>ส่วน</t-w> Central <t-w>ต่ำสุด</t-w> 7.9%</t-t></li>
-          <li><t-t><t-w>ชี้</t-w><t-w>รัฐ</t-w><t-w>ที่</t-w><t-w>ขาดทุน</t-w> <t-w>โดย</t-w> Texas <t-w>ขาดทุน</t-w><t-w>มากสุด</t-w> (-$25.7K)</t-t></li>
-        </ul>
-        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t>งด<t-w>ส่วนลด</t-w><t-w>เกิน</t-w> 50% <t-w>ซึ่ง</t-w><t-w>ขาดทุน</t-w><t-w>รวม</t-w> $76.6K <t-w>และ</t-w><t-w>ปรับราคา</t-w><t-w>หมวด</t-w> Tables <t-w>ใหม่</t-w></t-t></span></p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Jupyter</span><span class="chip">EDA</span></div>
+        <p><t-t><t-w>ส่วนลด</t-w><t-w>เกิน</t-w> 50% <t-w>ขาดทุน</t-w><t-w>รวม</t-w> $76.6K <t-w>ถ้า</t-w>ดู<t-w>ตาม</t-w><t-w>สินค้า</t-w> <t-w>หมวด</t-w> Tables <t-w>ขาดทุน</t-w><t-w>มาก</t-w><t-w>ที่สุด</t-w> $17.7K</t-t></p>
         <div class="open-row"><a class="open" href="../dashboards/#superstore"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_Python/Sample_Superstore_Dataset.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
-    </div>
-    <article class="card small-proj reveal" id="p-restaurant">
-      <div>
+      <article class="card proj reveal" id="p-restaurant">
         <span class="label"><t-t><t-w>โปรเจกต์</t-w><t-w>ฝึกฝน</t-w> · SQL · SQLite</t-t></span>
         <h4>Restaurant Business Intelligence &amp; Database Analysis</h4>
         <p><t-t><t-w>ออกแบบ</t-w> 4 <t-w>ตาราง</t-w><t-w>ที่</t-w><t-w>เชื่อม</t-w><t-w>กัน</t-w>บน<t-w>ข้อมูล</t-w><t-w>ตัวอย่าง</t-w> <t-w>แล้ว</t-w><t-w>ตอบคำถาม</t-w><t-w>เรื่อง</t-w><t-w>ยอดขาย</t-w><t-w>และ</t-w><t-w>เมนู</t-w><t-w>ด้วย</t-w> SQL (Join <t-w>และ</t-w> CTE)</t-t></p>
-      </div>
-      <div class="open-row"><a class="open" href="../dashboards/#restaurant"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">GitHub ↗</a></div>
-    </article>
+        <div class="open-row"><a class="open" href="../dashboards/#restaurant"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+    </div>
   </section>
 
   <!-- SKILLS -->
   <section class="section wrap" id="skills" aria-labelledby="skills-title">
     <div class="sec-head reveal"><span class="label"><t-t><t-w>เครื่องมือ</t-w></t-t></span><h2 id="skills-title"><t-t><t-w>เครื่องมือ</t-w><t-w>ที่</t-w><t-w>ใช้</t-w></t-t></h2></div>
-    <ol class="flow reveal" aria-label="ขั้นตอนการทำงาน"><li><t-t><t-w>ดึง</t-w><t-w>ข้อมูล</t-w></t-t></li><li><t-t><t-w>ทำความสะอาด</t-w></t-t></li><li><t-t><t-w>วิเคราะห์</t-w></t-t></li><li><t-t>ทำ<t-w>ภาพ</t-w></t-t></li><li><t-t><t-w>เสนอแนะ</t-w></t-t></li></ol>
     <div class="grid3">
       <article class="card skill-card reveal">
         <span class="label">Data &amp; SQL</span>
@@ -587,7 +543,6 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <div class="chips"><span class="chip">KPIs</span><span class="chip">Scorecards</span><span class="chip">Power BI (basic)</span></div>
       </article>
     </div>
-    <div class="card competencies reveal"><strong><t-t><t-w>จุดแข็ง</t-w></t-t></strong><span class="chip"><t-t><t-w>คิด</t-w><t-w>เชิง</t-w><t-w>วิเคราะห์</t-w></t-t></span><span class="chip"><t-t><t-w>แก้ปัญหา</t-w></t-t></span><span class="chip"><t-t><t-w>เล่าเรื่อง</t-w><t-w>ด้วย</t-w><t-w>ข้อมูล</t-w></t-t></span><span class="chip"><t-t><t-w>มอง</t-w><t-w>เชิง</t-w><t-w>ธุรกิจ</t-w></t-t></span><span class="chip"><t-t><t-w>ละเอียด</t-w><t-w>รอบคอบ</t-w></t-t></span><span class="chip"><t-t><t-w>เรียนรู้</t-w><t-w>ด้วยตัวเอง</t-w></t-t></span></div>
   </section>
 
   <!-- EXPERIENCE -->

@@ -134,10 +134,6 @@ html[lang="th"] .hero .tagline{line-height:1.15}
 .profile-meta{padding:14px 6px 6px}
 .profile-meta strong{display:block;font-size:1.05rem}
 .profile-meta span{color:var(--muted);font-size:.85rem}
-.badge{position:absolute;right:-22px;bottom:34px;background:var(--surface-solid);border:1px solid var(--line);border-radius:16px;padding:12px 16px;min-width:170px}
-.badge small{display:block;font-size:.66rem;font-weight:600;color:var(--muted)}
-.badge b{display:block;font-size:1.7rem;color:var(--accent2);letter-spacing:-.02em;line-height:1.2}
-.badge span{font-size:.75rem;color:var(--muted)}
 
 .pillars{display:grid;grid-template-columns:repeat(3,1fr);background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:28px 0 20px}
 .pillar{padding:22px 26px}
@@ -214,19 +210,13 @@ section.section{padding:90px 0 20px}
 .proj .rec{font-size:.86rem;padding:10px 12px;border-radius:12px;background:var(--surface2);border:1px solid var(--line)}
 .rec b{display:block;color:var(--accent2);font-size:.78rem}
 .open:hover{text-decoration:underline}
-.projs{grid-template-columns:repeat(6,1fr)}
-.projs .proj{grid-column:span 2}
-.projs .proj:nth-child(n+4){grid-column:span 3}
-.small-proj{display:flex;align-items:center;justify-content:space-between;gap:12px 32px;padding:20px 26px;margin-top:20px}
-.small-proj h4{font-size:1rem;margin:4px 0}
-.small-proj p{color:var(--muted);font-size:.88rem}
-.small-proj .open-row{flex:none}
+.projs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:20px}
+.projs.small{margin-top:0}
+.small .proj{padding:22px 26px}
+.small .proj p{margin-bottom:16px}
+.small .open-row{margin-top:auto}
 
 /* Skills */
-.flow{list-style:none;display:flex;justify-content:center;align-items:center;flex-wrap:wrap;row-gap:10px;margin-bottom:30px}
-.flow li{position:relative;font-size:.8rem;padding:6px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface)}
-.flow li+li{margin-left:34px}
-.flow li+li::before{content:"";position:absolute;right:100%;top:50%;width:34px;height:1px;background:var(--line)}
 .skill-card{padding:26px}
 .skill-card h3{font-size:1.15rem;margin:8px 0 6px}
 .skill-card > p{color:var(--muted);font-size:.88rem;margin-bottom:16px}
@@ -237,8 +227,6 @@ section.section{padding:90px 0 20px}
 .used span{color:var(--muted)}
 .used a{color:var(--accent);font-weight:600;text-decoration:none;padding:3px 0}
 .used a:hover{text-decoration:underline}
-.competencies{display:flex;align-items:center;flex-wrap:wrap;gap:14px;padding:20px 26px;margin-top:20px}
-.competencies strong{font-size:.95rem;margin-right:6px}
 
 /* Experience */
 .timeline{position:relative;display:grid;gap:18px;padding-left:34px}
@@ -285,7 +273,6 @@ section.section{padding:90px 0 20px}
 :focus-visible{outline:3px solid var(--accent);outline-offset:3px}
 .kpi b{font-size:1.45rem;line-height:1.25}.kpi span,.mini span,.cert small{font-size:.82rem}
 .proj .open,.featured .links .btn-ghost{color:var(--text)}.proj .open,.proj .open-row a{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;color:var(--text)}
-.badge{bottom:104px}
 .contact{background:#1f45d8;border-color:transparent}
 .sec-head h2,.hero .tagline .dim,.hero .tagline .hl{color:var(--accent)}
 html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
@@ -307,11 +294,8 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
 @media (max-width:960px){
   .hero{grid-template-columns:1fr;padding-top:48px;gap:40px}
   .profile{max-width:320px}
-  .badge{right:-8px}
   .about,.featured,.contact{grid-template-columns:1fr}
   .grid3{grid-template-columns:1fr 1fr}
-  .projs .proj,.projs .proj:nth-child(n+4){grid-column:auto}
-  .projs .proj:last-child{grid-column:1/-1}
 }
 @media (max-width:760px){
   .menu-btn{display:block}
@@ -320,11 +304,9 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   .nav a{padding:12px 16px}
   .pillars{grid-template-columns:1fr}
   .pillar+.pillar{border-left:0;border-top:1px solid var(--line)}
-  .grid3{grid-template-columns:1fr}
-  .small-proj{flex-direction:column;align-items:flex-start}
+  .grid3,.projs{grid-template-columns:1fr}
   .featured,.contact{padding:24px}
   .seg-row{grid-template-columns:110px 1fr 24px}
-  .flow li+li{margin-left:14px}.flow li+li::before{width:14px}
   .footer{justify-content:center;text-align:center}
   .footer a{margin:0 8px}
 }
@@ -388,7 +370,6 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         </div>
         <div class="profile-meta"><strong>Chayanon Boonthanom</strong><span>Data Analyst · Thailand</span></div>
       </div>
-      <div class="badge"><small>Experience</small><b>3+ years</b><span>Data Analyst · BigQuery · SQL</span></div>
     </div>
   </section>
 
@@ -412,7 +393,6 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
       <div class="card reveal" style="padding:30px">
         <span class="label">At a glance</span>
         <div class="facts" style="margin-top:18px">
-          <div class="fact"><b>3+ yrs</b><span>working with data in insurance and digital businesses</span></div>
           <div class="fact"><b>500+</b><span>property policies analysed, keeping loss ratio 5% below team average</span></div>
           <div class="fact"><b>541K</b><span>transaction rows cleaned and analysed in R (Online Retail dataset)</span></div>
                     <div class="fact"><b>7</b><span>end-to-end projects across SQL, Python and R, 6 with written case studies</span></div>
@@ -463,8 +443,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
       </aside>
     </article>
 
-    <div class="sub-head reveal"><h3>More projects</h3></div>
-    <div class="grid3 projs">
+    <div class="projs">
       <article class="c-prop card proj reveal" id="p-property">
         <a class="shot" href="dashboards/#property"><img src="dashboards/property.jpg" alt="Property loss ratio dashboard: loss ratio by year and by region" width="1000" height="482" loading="lazy"></a>
         <span class="label">Australian property insurance, 2005–2010. Python, scikit-learn.</span>
@@ -493,63 +472,40 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">TF-IDF</span><span class="chip">Sentiment analysis</span></div>
         <div class="open-row"><a class="open" href="dashboards/#social">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/social-media-insights" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/crowdflower/twitter-airline-sentiment" target="_blank" rel="noopener">Dataset ↗</a></div>
       </article>
+    </div>
+
+    <div class="sub-head reveal"><h3>More projects</h3></div>
+    <div class="projs small">
       <article class="c-marine card proj reveal" id="p-marine">
-        <a class="shot" href="dashboards/#marine"><img src="dashboards/marine.jpg" alt="Marine cargo dashboard: accidents per month with abnormal months flagged" width="1000" height="482" loading="lazy"></a>
         <span class="label">1,619 events reported in the UK, 2013–2021. Python, Statsmodels.</span>
         <h4>What makes a cargo ship accident a serious one</h4>
-        <div class="kpis"><div class="kpi"><b>1,619</b><span>cargo-ship events reported to UK MAIB, 2013–2021</span></div><div class="kpi"><b>2.7×</b><span>severe-outcome rate of Ro-Ro cargo ships vs average</span></div></div>
-        <ul>
-          <li>Ranked accident types with a frequency × severity risk matrix</li>
-          <li>Night or twilight raised the odds of a severe outcome 2.2×; rough seas 2.5×</li>
-          <li>One Python script builds the monthly report and flags abnormal months</li>
-        </ul>
-        <p class="rec"><b>What I would do</b><span>Review cover terms for Ro-Ro cargo and for night or rough-sea exposure first, where severe outcomes are more likely.</span></p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Statsmodels</span><span class="chip">Report automation</span></div>
+        <p>Ro-Ro cargo ships had severe outcomes 2.7× as often as average, and rough seas raised the odds 2.5×.</p>
         <div class="open-row"><a class="open" href="dashboards/#marine">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener">Dataset ↗</a></div>
       </article>
       <article class="c-retail card proj reveal" id="p-retail">
-        <a class="shot" href="dashboards/#retail"><img src="dashboards/retail.jpg" alt="Customer segments dashboard: share of customers and revenue by RFM segment" width="1000" height="482" loading="lazy"></a>
         <span class="label">UCI Online Retail, 541K rows. R, Tidyverse, K-Means.</span>
         <h4>One in six customers brings in 65% of the money</h4>
-        <div class="kpis"><div class="kpi"><b>4,338</b><span>customers segmented</span></div><div class="kpi"><b>16.7%</b><span>are VIP "Champions"</span></div></div>
-        <ul>
-          <li>Cleaned 541K rows of UCI Online Retail data</li>
-          <li>Log-scaled RFM features, K-Means (K=4, elbow method)</li>
-          <li>Found 36% "Lost" customers and proposed a campaign per segment</li>
-        </ul>
-        <p class="rec"><b>What I would do</b><span>Protect the 723 Champions with loyalty perks first: they bring in about 65% of revenue.</span></p>
-        <div class="chips"><span class="chip">R</span><span class="chip">dplyr</span><span class="chip">ggplot2</span><span class="chip">Clustering</span></div>
+        <p>Grouped 4,338 customers with RFM and K-Means. The 723 Champions should get loyalty perks first; 36% are already lost.</p>
         <div class="open-row"><a class="open" href="dashboards/#retail">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2025/10/31/10-topics-of-data-analysis-of-the-uci-machine-learning-repositorys-online-retail-dataset-using-r/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_R/Online_Retail_Data_Set_from_UCI_ML_repo30_10_2025.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/jihyeseo/online-retail-data-set-from-uci-ml-repo" target="_blank" rel="noopener">Dataset ↗</a></div>
       </article>
       <article class="c-store card proj reveal" id="p-superstore">
-        <a class="shot" href="dashboards/#superstore"><img src="dashboards/superstore.jpg" alt="Superstore dashboard: profit by discount level and product group" width="1000" height="482" loading="lazy"></a>
         <span class="label">Sample Superstore, 9,994 order lines. Python, Pandas.</span>
         <h4>The discounts that cost more than they earned</h4>
-        <div class="kpis"><div class="kpi"><b>$2.3M</b><span>sales · 12.5% margin</span></div><div class="kpi"><b>-$17.7K</b><span>loss from Tables sub-category</span></div></div>
-        <ul>
-          <li>Analysed 9,994 orders by segment, region and product</li>
-          <li>West leads at 15% margin; Central lags at 7.9%</li>
-          <li>Flagged loss-making states, led by Texas (-$25.7K)</li>
-        </ul>
-        <p class="rec"><b>What I would do</b><span>Stop discounts above 50%, which lost $76.6K in total, and reprice Tables.</span></p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">Jupyter</span><span class="chip">EDA</span></div>
+        <p>Discounts above 50% lost $76.6K in total. By product, Tables lost the most, $17.7K.</p>
         <div class="open-row"><a class="open" href="dashboards/#superstore">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2026/03/04/7-key-insights-from-sample-superstore-dataset-analysis/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_Python/Sample_Superstore_Dataset.ipynb" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/bravehart101/sample-supermarket-dataset" target="_blank" rel="noopener">Dataset ↗</a></div>
       </article>
-    </div>
-    <article class="card small-proj reveal" id="p-restaurant">
-      <div>
+      <article class="card proj reveal" id="p-restaurant">
         <span class="label">Practice project · SQL · SQLite</span>
         <h4>Restaurant Business Intelligence &amp; Database Analysis</h4>
         <p>Designed 4 linked tables on sample data, then answered sales and menu questions with SQL joins and CTEs.</p>
-      </div>
-      <div class="open-row"><a class="open" href="dashboards/#restaurant">Live dashboard →</a><a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">GitHub ↗</a></div>
-    </article>
+        <div class="open-row"><a class="open" href="dashboards/#restaurant">Live dashboard →</a><a class="open" href="https://github.com/Chayanonboo/DSB-batch10/blob/main/Project/DSB_SQL/1.%20SQL_Restaurant_Database.ipynb" target="_blank" rel="noopener">GitHub ↗</a></div>
+      </article>
+    </div>
   </section>
 
   <!-- SKILLS -->
   <section class="section wrap" id="skills" aria-labelledby="skills-title">
     <div class="sec-head reveal"><span class="label">Tools</span><h2 id="skills-title">What I use</h2></div>
-    <ol class="flow reveal" aria-label="Workflow"><li>Extract</li><li>Clean</li><li>Analyse</li><li>Visualise</li><li>Recommend</li></ol>
     <div class="grid3">
       <article class="card skill-card reveal">
         <span class="label">Data &amp; SQL</span>
@@ -585,7 +541,6 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <div class="chips"><span class="chip">KPIs</span><span class="chip">Scorecards</span><span class="chip">Power BI (basic)</span></div>
       </article>
     </div>
-    <div class="card competencies reveal"><strong>Core competencies</strong><span class="chip">Analytical thinking</span><span class="chip">Problem solving</span><span class="chip">Data storytelling</span><span class="chip">Business insight</span><span class="chip">Attention to detail</span><span class="chip">Self-directed learning</span></div>
   </section>
 
   <!-- EXPERIENCE -->
