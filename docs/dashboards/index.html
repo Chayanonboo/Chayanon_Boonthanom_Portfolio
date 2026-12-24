@@ -378,7 +378,7 @@ function rest(){const f=F.rest,s=f.staff===''?null:+f.staff,d=f.dish===''?null:+
 const VIEWS={social:['social',social,'Social media insights','โซเชียลมีเดีย'],property:['prop',prop,'Property loss ratio','ประกันทรัพย์สิน'],marine:['marine',marine,'Marine cargo risk','เรือสินค้า'],retail:['retail',retail,'Customer segments (RFM)','กลุ่มลูกค้า (RFM)'],superstore:['store',store,'Superstore profit','กำไร Superstore'],restaurant:['rest',rest,'Restaurant SQL','ร้านอาหาร (SQL)']};
 let tab='social',view='social';
 function render(){tips=[];later=[];hideTip();const open=[...document.querySelectorAll('main details')].map(d=>d.open),act=document.activeElement,key=act?.dataset?.s?`[data-s="${act.dataset.s}"]`:act?.dataset?.f?`[data-f="${act.dataset.f}"][data-v="${act.dataset.v}"]`:null;
-  root.lang=L;view=VIEWS[tab][0];$('home').textContent=T('← Back to portfolio','← กลับไปหน้าพอร์ต');
+  root.lang=L;view=VIEWS[tab][0];$('home').href=L==='th'?'../th/':'../';$('home').textContent=T('← Back to portfolio','← กลับไปหน้าพอร์ต');
   $('tabs').innerHTML=Object.entries(VIEWS).map(([k,v])=>`<a href="#${k}"${k===tab?' aria-current="page"':''}>${T(v[2],v[3])}</a>`).join('');
   $('langs').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
   const tn={auto:T('Auto','อัตโนมัติ'),light:T('Light','สว่าง'),dark:T('Dark','มืด')};$('themes').querySelectorAll('button').forEach(b=>{b.textContent=tn[b.dataset.t];b.setAttribute('aria-pressed',b.dataset.t===(root.dataset.pref||'auto'))});
