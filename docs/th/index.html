@@ -184,7 +184,7 @@ section.section{padding:90px 0 20px}
 .stat-panel > strong{display:block}
 .stat-panel > p{color:var(--muted);font-size:.88rem;margin:8px 0 18px}
 .seg{display:grid;gap:8px}
-.seg-row{display:grid;grid-template-columns:130px 1fr 28px;align-items:center;gap:10px;font-size:.8rem}
+.seg-row{display:grid;grid-template-columns:130px 1fr 34px;align-items:center;gap:10px;font-size:.8rem}
 .seg-row .bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden}
 .seg-row .bar i{display:block;height:100%;border-radius:8px;background:var(--accent);width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
 .seg-row b{text-align:right}
@@ -308,7 +308,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   .pillar+.pillar{border-left:0;border-top:1px solid var(--line)}
   .grid3,.projs{grid-template-columns:1fr}
   .featured,.contact{padding:24px}
-  .seg-row{grid-template-columns:110px 1fr 24px}
+  .seg-row{grid-template-columns:116px 1fr 34px}
   .footer{justify-content:center;text-align:center}
   .footer a{margin:0 8px}
 }
@@ -408,57 +408,58 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   <section class="section wrap" id="projects" aria-labelledby="projects-title">
     <div class="sec-head reveal"><span class="label"><t-t><t-w>ผลงาน</t-w></t-t></span><h2 id="projects-title"><t-t><t-w>งาน</t-w><t-w>ที่</t-w><t-w>เคย</t-w>ทำ</t-t></h2><p><t-t><t-w>เป็น</t-w><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใช้</t-w><t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w> <t-w>เลย</t-w><t-w>เปิด</t-w><t-w>ให้</t-w>ดู<t-w>ได้</t-w><t-w>หมด</t-w><t-w>รวมถึง</t-w><t-w>โค้ด</t-w><t-w>ครับ</t-w></t-t></p></div>
 
-    <article class="c-olist card featured reveal" id="p-olist">
+    <article class="c-prop card featured reveal" id="p-property">
       <div>
-        <span class="label"><t-t>Olist <t-w>มาร์เก็ตเพลส</t-w><t-w>ออนไลน์</t-w>ใน<t-w>บราซิล</t-w> · SQL, BigQuery, Looker Studio</t-t></span>
-        <h3><t-t><t-w>สินค้า</t-w> 74 <t-w>หมวด</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w>ไป<t-w>ต่อ</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w><t-w>เคลียร์</t-w></t-t></h3>
-        <p><t-t>RFM <t-w>ปกติ</t-w><t-w>ใช้</t-w><t-w>ให้คะแนน</t-w><t-w>ลูกค้า</t-w> <t-w>แต่</t-w><t-w>งาน</t-w><t-w>นี้</t-w>ผม<t-w>เอา</t-w>มา<t-w>ใช้กับ</t-w><t-w>หมวดสินค้า</t-w><t-w>แทน</t-w> ดู<t-w>ว่า</t-w><t-w>แต่ละ</t-w><t-w>หมวด</t-w><t-w>ขาย</t-w><t-w>ได้</t-w><t-w>ล่าสุด</t-w><t-w>เมื่อไหร่</t-w> <t-w>ขาย</t-w><t-w>บ่อย</t-w><t-w>แค่ไหน</t-w> <t-w>และ</t-w><t-w>ทำเงิน</t-w><t-w>เท่าไหร่</t-w> <t-w>จาก</t-w><t-w>คำสั่งซื้อ</t-w> 99,002 <t-w>รายการ</t-w></t-t></p>
+        <span class="label"><t-t><t-w>ประกันทรัพย์สิน</t-w><t-w>ออสเตรเลีย</t-w> 2005–2010 · SQL, SQLite</t-t></span>
+        <h3><t-t><t-w>ปีเดียว</t-w><t-w>ที่</t-w><t-w>ควีนส์แลนด์</t-w><t-w>ขาดทุน</t-w><t-w>หนัก</t-w></t-t></h3>
+        <p><t-t>ผม<t-w>เคย</t-w>รับ<t-w>ประกันภัย</t-w><t-w>ทรัพย์สิน</t-w> <t-w>เลย</t-w>อยากรู้<t-w>ว่า</t-w><t-w>ทั้ง</t-w><t-w>ตลาด</t-w><t-w>ขาดทุน</t-w><t-w>ตรงไหน</t-w> Loss Ratio <t-w>คือ</t-w><t-w>ค่าสินไหม</t-w><t-w>หาร</t-w><t-w>ด้วย</t-w><t-w>เบี้ย</t-w> <t-w>ถ้า</t-w><t-w>เกิน</t-w> 100% <t-w>แปล</t-w><t-w>ว่า</t-w><t-w>เคลม</t-w><t-w>มากกว่า</t-w><t-w>เบี้ย</t-w><t-w>ที่</t-w>รับมา</t-t></p>
         <div class="steps">
-          <div><b><t-t><t-w>โจทย์</t-w></t-t></b><span><t-t>มี 74 <t-w>หมวดสินค้า</t-w><t-w>และ</t-w><t-w>ราว</t-w> 100K <t-w>คำสั่งซื้อ</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w><t-w>ลงทุน</t-w><t-w>ต่อ</t-w> <t-w>และ</t-w><t-w>หมวดไหน</t-w><t-w>เป็น</t-w><t-w>สินค้า</t-w><t-w>ค้างสต็อก</t-w></t-t></span></div>
-          <div><b><t-t>ทำ<t-w>ยังไง</t-w></t-t></b><span><t-t><t-w>เขียน</t-w> SQL บน BigQuery <t-w>ด้วย</t-w> CTE <t-w>ให้คะแนน</t-w><t-w>ด้วย</t-w> NTILE(5) <t-w>แบ่งกลุ่ม</t-w><t-w>ด้วย</t-w> CASE <t-w>แล้ว</t-w><t-w>ส่งต่อ</t-w>ไปทำ Dashboard ใน Looker Studio</t-t></span></div>
-          <div><b><t-t><t-w>เจอ</t-w><t-w>อะไร</t-w></t-t></b><span><t-t><t-w>จัด</t-w><t-w>ทุก</t-w><t-w>หมวด</t-w><t-w>เข้า</t-w> 6 <t-w>กลุ่ม</t-w> พบ "Star Products" 20 <t-w>หมวด</t-w> <t-w>และ</t-w> "Dead Stock" 19 <t-w>หมวด</t-w> <t-w>โดย</t-w> Health &amp; Beauty ทำ<t-w>รายได้</t-w><t-w>สูงสุด</t-w><t-w>ที่</t-w> R$1.26M</t-t></span></div>
-          <div><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>จัด</t-w><t-w>ชุด</t-w><t-w>ขาย</t-w> Dead Stock <t-w>คู่</t-w><t-w>กับ</t-w> Star Products <t-w>เพื่อ</t-w><t-w>ระบาย</t-w><t-w>สต็อก</t-w> <t-w>และ</t-w><t-w>ตรวจ</t-w><t-w>ราคา</t-w> <t-w>เทรนด์</t-w> <t-w>และ</t-w><t-w>ซัพพลาย</t-w><t-w>ของ</t-w> Fading Giants 6 <t-w>หมวด</t-w></t-t></span></div>
+          <div><b><t-t><t-w>โจทย์</t-w></t-t></b><span><t-t><t-w>พื้นที่</t-w><t-w>ไหน</t-w><t-w>และ</t-w><t-w>ทรัพย์สิน</t-w><t-w>ประเภท</t-w><t-w>ไหน</t-w><t-w>ขาดทุน</t-w> <t-w>และ</t-w><t-w>ขาดทุน</t-w><t-w>ทุกปี</t-w><t-w>หรือ</t-w><t-w>แค่</t-w><t-w>ปีเดียว</t-w></t-t></span></div>
+          <div><b><t-t>ทำ<t-w>ยังไง</t-w></t-t></b><span><t-t><t-w>ใช้</t-w> SQL <t-w>ทั้ง</t-w> JOIN, CTE <t-w>และ</t-w> Window function (RANK, LAG, ROW_NUMBER) <t-w>กับ</t-w><t-w>ข้อมูล</t-w><t-w>ของ</t-w><t-w>หน่วย</t-w><t-w>งาน</t-w><t-w>กำกับ</t-w> 2 <t-w>ประเภท</t-w><t-w>ทรัพย์</t-w> 7 <t-w>พื้นที่</t-w> 6 ปี</t-t></span></div>
+          <div><b><t-t><t-w>เจอ</t-w><t-w>อะไร</t-w></t-t></b><span><t-t><t-w>ทรัพย์สิน</t-w><t-w>เชิงพาณิชย์</t-w>ใน<t-w>ควีนส์แลนด์</t-w>มี Loss Ratio 114% <t-w>แต่</t-w><t-w>ถ้า</t-w><t-w>ไม่</t-w><t-w>รวม</t-w> FY2008 จะ<t-w>เหลือ</t-w> 63%</t-t></span></div>
+          <div><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>แยก</t-w><t-w>ดูแล</t-w><t-w>ความเสี่ยง</t-w><t-w>ภัยพิบัติ</t-w><t-w>ของ</t-w><t-w>ควีนส์แลนด์</t-w> <t-w>และ</t-w><t-w>รายงาน</t-w> Loss Ratio <t-w>ทั้ง</t-w><t-w>แบบ</t-w><t-w>รวม</t-w><t-w>และ</t-w><t-w>ไม่</t-w><t-w>รวม</t-w>ปี<t-w>ที่</t-w><t-w>แย่</t-w><t-w>ที่สุด</t-w></t-t></span></div>
         </div>
-        <div class="chips"><span class="chip">SQL</span><span class="chip">BigQuery</span><span class="chip">Window Functions</span><span class="chip">RFM</span><span class="chip">Looker Studio</span></div>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">CTEs</span><span class="chip">Window Functions</span></div>
         <div class="links">
-          <a class="btn btn-primary" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a>
-          <a class="btn btn-ghost" href="https://datastudio.google.com/reporting/6c425f7f-1107-4fe7-865d-95995947d090" target="_blank" rel="noopener"><t-t><t-w>เปิด</t-w> Dashboard ↗</t-t></a>
-          <a class="btn btn-ghost" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_SQL/Olist_Product_RFM.sql" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn btn-ghost" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a>
+          <a class="btn btn-primary" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-sql/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a>
+          <a class="btn btn-ghost" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_SQL/property-loss-ratio" target="_blank" rel="noopener"><t-t><t-w>โค้ด</t-w> SQL ↗</t-t></a>
+          <a class="btn btn-ghost" href="../dashboards/#property"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a>
+          <a class="btn btn-ghost" href="https://github.com/dutangc/CASdatasets" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a>
         </div>
       </div>
       <aside class="stat-panel" aria-label="ผลลัพธ์สำคัญ">
-        <span class="label"><t-t>Monetary · <t-w>รายได้</t-w><t-w>รวม</t-w> (BRL)</t-t></span>
-        <div class="big">13.5M</div>
-        <div class="big-sub">13,494,400.74</div>
-        <div class="mini"><div><b>99,002</b><span><t-t>Frequency · <t-w>คำสั่งซื้อ</t-w></t-t></span></div><div><b>74</b><span><t-t><t-w>หมวดสินค้า</t-w></t-t></span></div></div>
-        <strong><t-t><t-w>กลุ่ม</t-w><t-w>หมวดสินค้า</t-w> (<t-w>จาก</t-w> 74 <t-w>หมวด</t-w>)</t-t></strong>
-        <p><t-t><t-w>แต่ละ</t-w><t-w>หมวด</t-w><t-w>ได้</t-w><t-w>คะแนน</t-w> 1–5 <t-w>ตาม</t-w> Recency, Frequency <t-w>และ</t-w> Monetary</t-t></p>
+        <span class="label"><t-t>Loss Ratio <t-w>ทั้ง</t-w><t-w>ตลาด</t-w> FY2005–2010</t-t></span>
+        <div class="big">65.0%</div>
+        <div class="big-sub"><t-t><t-w>เคลม</t-w> 26.4 <t-w>จาก</t-w><t-w>เบี้ย</t-w> 40.7 <t-w>พันล้าน</t-w><t-w>ดอลลาร์ออสเตรเลีย</t-w></t-t></div>
+        <div class="mini"><div><b>114%</b><span><t-t><t-w>เชิงพาณิชย์</t-w>ใน<t-w>ควีนส์แลนด์</t-w></t-t></span></div><div><b>382%</b><span><t-t><t-w>กลุ่ม</t-w><t-w>เดียว</t-w><t-w>กัน</t-w>ใน FY2008</t-t></span></div></div>
+        <strong><t-t>Loss Ratio <t-w>ตาม</t-w><t-w>พื้นที่</t-w></t-t></strong>
+        <p><t-t><t-w>รวม</t-w><t-w>บ้าน</t-w><t-w>อยู่อาศัย</t-w><t-w>และ</t-w><t-w>เชิงพาณิชย์</t-w> 6 ปี</t-t></p>
         <div class="seg" id="segs">
-          <div class="seg-row"><span>Star Products</span><div class="bar"><i data-w="100"></i></div><b>20</b></div>
-          <div class="seg-row"><span>Dead Stock</span><div class="bar"><i data-w="95"></i></div><b>19</b></div>
-          <div class="seg-row"><span>General</span><div class="bar"><i data-w="75"></i></div><b>15</b></div>
-          <div class="seg-row"><span>Steady Sellers</span><div class="bar"><i data-w="65"></i></div><b>13</b></div>
-          <div class="seg-row"><span>Fading Giants</span><div class="bar"><i data-w="30"></i></div><b>6</b></div>
-          <div class="seg-row"><span>Trending</span><div class="bar"><i data-w="5"></i></div><b>1</b></div>
+          <div class="seg-row"><span><t-t><t-w>ควีนส์แลนด์</t-w></t-t></span><div class="bar"><i data-w="90"></i></div><b>90%</b></div>
+          <div class="seg-row"><span><t-t><t-w>แทสเมเนีย</t-w></t-t></span><div class="bar"><i data-w="71"></i></div><b>71%</b></div>
+          <div class="seg-row"><span><t-t><t-w>วิกตอเรีย</t-w></t-t></span><div class="bar"><i data-w="68"></i></div><b>68%</b></div>
+          <div class="seg-row"><span><t-t><t-w>เวสเทิร์นออสเตรเลีย</t-w></t-t></span><div class="bar"><i data-w="61"></i></div><b>61%</b></div>
+          <div class="seg-row"><span><t-t><t-w>เซาท์ออสเตรเลีย</t-w></t-t></span><div class="bar"><i data-w="57"></i></div><b>57%</b></div>
+          <div class="seg-row"><span><t-t>NSW <t-w>และ</t-w> ACT</t-t></span><div class="bar"><i data-w="54"></i></div><b>54%</b></div>
+          <div class="seg-row"><span><t-t><t-w>นอร์เทิร์นเทร์ริทอรี</t-w></t-t></span><div class="bar"><i data-w="44"></i></div><b>44%</b></div>
         </div>
       </aside>
     </article>
 
     <div class="projs">
-      <article class="c-prop card proj reveal" id="p-property">
-        <a class="shot" href="../dashboards/#property"><img src="../dashboards/property.jpg" alt="Dashboard Loss Ratio ประกันทรัพย์สิน แยกตามปีและพื้นที่" width="1000" height="482" loading="lazy"></a>
-        <span class="label"><t-t><t-w>ประกันทรัพย์สิน</t-w><t-w>ออสเตรเลีย</t-w> 2005–2010 · Python, scikit-learn</t-t></span>
-        <h4><t-t><t-w>ปีเดียว</t-w><t-w>ที่</t-w><t-w>ควีนส์แลนด์</t-w><t-w>ขาดทุน</t-w><t-w>หนัก</t-w></t-t></h4>
-        <div class="kpis"><div class="kpi"><b>65.0%</b><span><t-t>Loss Ratio · <t-w>ตลาด</t-w><t-w>ออสเตรเลีย</t-w> ปีงบ 2005–2010</t-t></span></div><div class="kpi"><b>40%</b><span><t-t><t-w>ของ</t-w><t-w>เคลม</t-w><t-w>มาจาก</t-w><t-w>กรมธรรม์</t-w><t-w>เสี่ยงสูง</t-w><t-w>สุด</t-w> 18%</t-t></span></div></div>
+      <article class="c-marine card proj reveal" id="p-marine">
+        <a class="shot" href="../dashboards/#marine"><img src="../dashboards/marine.jpg" alt="Dashboard เรือสินค้า: จำนวนเหตุการณ์รายเดือนและสัดส่วนเหตุรุนแรงตามประเภทเรือ" width="1000" height="482" loading="lazy"></a>
+        <span class="label"><t-t>1,619 <t-w>เหตุการณ์</t-w>ใน<t-w>สหราชอาณาจักร</t-w> 2013–2021 · Dashboard กด<t-w>กรอง</t-w><t-w>ได้</t-w></t-t></span>
+        <h4><t-t><t-w>อะไร</t-w><t-w>ทำให้</t-w><t-w>อุบัติเหตุ</t-w><t-w>เรือสินค้า</t-w><t-w>กลายเป็น</t-w><t-w>เรื่องใหญ่</t-w></t-t></h4>
+        <div class="kpis"><div class="kpi"><b>2.7×</b><span><t-t><t-w>เรือ</t-w> Ro-Ro <t-w>เกิดเหตุ</t-w><t-w>รุนแรง</t-w><t-w>เทียบ</t-w><t-w>กับ</t-w><t-w>ค่าเฉลี่ย</t-w><t-w>เรือสินค้า</t-w></t-t></span></div><div class="kpi"><b>8</b><span><t-t><t-w>เดือน</t-w><t-w>ที่</t-w><t-w>ผิดปกติ</t-w> <t-w>จาก</t-w><t-w>ข้อมูล</t-w> 9 ปี</t-t></span></div></div>
         <ul>
-          <li><t-t><t-w>เทียบ</t-w><t-w>ประกัน</t-w><t-w>บ้าน</t-w><t-w>และ</t-w><t-w>ทรัพย์สิน</t-w><t-w>เชิงพาณิชย์</t-w>ใน 7 <t-w>พื้นที่</t-w> <t-w>โดย</t-w> Queensland <t-w>สูงสุด</t-w><t-w>ที่</t-w> 90%</t-t></li>
-          <li><t-t><t-w>ให้คะแนน</t-w><t-w>ความเสี่ยง</t-w><t-w>การ</t-w><t-w>เคลม</t-w><t-w>ด้วย</t-w> Logistic Regression <t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>อีก</t-w><t-w>ชุด</t-w> <t-w>เป็น</t-w><t-w>กรมธรรม์</t-w><t-w>อาคาร</t-w> 7,160 <t-w>ฉบับ</t-w> (Test AUC 0.70)</t-t></li>
-          <li><t-t><t-w>กลุ่ม</t-w><t-w>เสี่ยงสูง</t-w>มี<t-w>อัตรา</t-w><t-w>เคลม</t-w> 49% <t-w>เทียบ</t-w><t-w>กับ</t-w> 13% ใน<t-w>กลุ่ม</t-w><t-w>เสี่ยงต่ำ</t-w></t-t></li>
+          <li><t-t><t-w>กรอง</t-w><t-w>ตาม</t-w>ปี <t-w>ประเภท</t-w><t-w>เรือ</t-w> <t-w>ชนิด</t-w><t-w>อุบัติเหตุ</t-w> <t-w>และ</t-w><t-w>สภาพ</t-w><t-w>แสง</t-w><t-w>ได้</t-w> <t-w>กราฟ</t-w><t-w>เปลี่ยน</t-w><t-w>ตาม</t-w>ทันที</t-t></li>
+          <li><t-t>มี<t-w>เกณฑ์</t-w><t-w>แจ้งเตือน</t-w><t-w>บอก</t-w><t-w>ว่า</t-w><t-w>เดือน</t-w><t-w>ไหน</t-w><t-w>ผิดปกติ</t-w></t-t></li>
+          <li><t-t><t-w>เหตุ</t-w><t-w>ช่วง</t-w><t-w>กลางคืน</t-w><t-w>หรือ</t-w><t-w>โพล้เพล้</t-w>มี Odds <t-w>ที่จะ</t-w><t-w>รุนแรง</t-w> 2.2 <t-w>เท่า</t-w> <t-w>และ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w> 2.5 <t-w>เท่า</t-w></t-t></li>
         </ul>
-        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ส่ง</t-w><t-w>กรมธรรม์</t-w><t-w>เสี่ยงสูง</t-w><t-w>สุด</t-w> 18% ไป<t-w>สำรวจ</t-w><t-w>ภัย</t-w><t-w>หรือ</t-w><t-w>ทบทวน</t-w><t-w>เบี้ย</t-w><t-w>ก่อน</t-w><t-w>ต่ออายุ</t-w> <t-w>และ</t-w><t-w>แยก</t-w><t-w>บริหาร</t-w><t-w>ความเสี่ยง</t-w><t-w>ภัยพิบัติ</t-w>ใน Queensland</t-t></span></p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Logistic regression</span></div>
-        <div class="open-row"><a class="open" href="../dashboards/#property"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/property-loss-ratio" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://github.com/dutangc/CASdatasets" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
+        <p class="rec"><b><t-t><t-w>ถ้า</t-w><t-w>เป็น</t-w>ผม</t-t></b><span><t-t><t-w>ทบทวน</t-w><t-w>เงื่อน</t-w>ไข<t-w>ของ</t-w><t-w>เรือ</t-w> Ro-Ro <t-w>ก่อน</t-w> <t-w>และ</t-w><t-w>ตรวจสอบ</t-w><t-w>เฉพาะ</t-w><t-w>เดือน</t-w><t-w>ที่</t-w><t-w>เกิน</t-w><t-w>เกณฑ์</t-w></t-t></span></p>
+        <div class="chips"><span class="chip">Dashboard</span><span class="chip">Filters</span><span class="chip">Risk matrix</span><span class="chip">Control limit</span></div>
+        <div class="open-row"><a class="open" href="../dashboards/#marine"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-dashboard/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-social card proj reveal" id="p-social">
         <a class="shot" href="../dashboards/#social"><img src="../dashboards/social.jpg" alt="Dashboard โซเชียลมีเดีย: Sentiment แยกตามสายการบินและสาเหตุการร้องเรียน" width="1000" height="482" loading="lazy"></a>
@@ -478,11 +479,11 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
 
     <div class="sub-head reveal"><h3><t-t><t-w>ผลงาน</t-w><t-w>อื่น ๆ</t-w></t-t></h3></div>
     <div class="projs small">
-      <article class="c-marine card proj reveal" id="p-marine">
-        <span class="label"><t-t>1,619 <t-w>เหตุการณ์</t-w>ใน<t-w>สหราชอาณาจักร</t-w> 2013–2021 · Python, Statsmodels</t-t></span>
-        <h4><t-t><t-w>อะไร</t-w><t-w>ทำให้</t-w><t-w>อุบัติเหตุ</t-w><t-w>เรือสินค้า</t-w><t-w>กลายเป็น</t-w><t-w>เรื่องใหญ่</t-w></t-t></h4>
-        <p><t-t><t-w>เรือสินค้า</t-w> Ro-Ro <t-w>เกิดเหตุ</t-w><t-w>รุนแรง</t-w><t-w>บ่อย</t-w><t-w>กว่า</t-w><t-w>ค่าเฉลี่ย</t-w> 2.7 <t-w>เท่า</t-w> <t-w>และ</t-w><t-w>คลื่น</t-w><t-w>แรง</t-w><t-w>เพิ่ม</t-w> Odds <t-w>ของ</t-w><t-w>เหตุ</t-w><t-w>รุนแรง</t-w> 2.5 <t-w>เท่า</t-w></t-t></p>
-        <div class="open-row"><a class="open" href="../dashboards/#marine"><t-t><t-w>เปิด</t-w> dashboard →</t-t></a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
+      <article class="c-olist card proj reveal" id="p-olist">
+        <span class="label"><t-t>Olist <t-w>มาร์เก็ตเพลส</t-w><t-w>ออนไลน์</t-w>ใน<t-w>บราซิล</t-w> · SQL, BigQuery, Looker Studio</t-t></span>
+        <h4><t-t><t-w>สินค้า</t-w> 74 <t-w>หมวด</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w>ไป<t-w>ต่อ</t-w> <t-w>หมวดไหน</t-w><t-w>ควร</t-w><t-w>เคลียร์</t-w></t-t></h4>
+        <p><t-t><t-w>ให้คะแนน</t-w><t-w>สินค้า</t-w><t-w>ทุก</t-w><t-w>หมวด</t-w><t-w>แบบ</t-w> RFM <t-w>ด้วย</t-w> BigQuery <t-w>จาก</t-w> 99,002 <t-w>คำสั่งซื้อ</t-w> พบ Star Products 20 <t-w>หมวด</t-w> <t-w>และ</t-w> Dead Stock 19 <t-w>หมวด</t-w></t-t></p>
+        <div class="open-row"><a class="open" href="https://datastudio.google.com/reporting/6c425f7f-1107-4fe7-865d-95995947d090" target="_blank" rel="noopener"><t-t><t-w>เปิด</t-w> Dashboard ↗</t-t></a><a class="open" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener"><t-t><t-w>อ่าน</t-w><t-w>บทความ</t-w> ↗</t-t></a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_SQL/Olist_Product_RFM.sql" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener"><t-t><t-w>ชุดข้อมูล</t-w> ↗</t-t></a></div>
       </article>
       <article class="c-retail card proj reveal" id="p-retail">
         <span class="label"><t-t>UCI Online Retail 541K <t-w>แถว</t-w> · R, Tidyverse, K-Means</t-t></span>
@@ -514,9 +515,9 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <h3><t-t>Query <t-w>และ</t-w> Data Modelling</t-t></h3>
         <p><t-t><t-w>ดึง</t-w><t-w>และ</t-w><t-w>จัด</t-w><t-w>รูป</t-w><t-w>ข้อมูล</t-w><t-w>ปริมาณมาก</t-w></t-t></p>
         <ul class="uses">
-          <li><b>SQL</b> <em>CTEs · window functions</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a><a href="#p-restaurant">Restaurant SQL</a><a href="#exp-medyceles"><t-t>Medyceles (<t-w>งานประจำ</t-w>)</t-t></a></div></li>
+          <li><b>SQL</b> <em>CTEs · window functions</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-property">Property Loss Ratio</a><a href="#p-olist">Olist E-Commerce</a><a href="#p-restaurant">Restaurant SQL</a><a href="#exp-medyceles"><t-t>Medyceles (<t-w>งานประจำ</t-w>)</t-t></a></div></li>
           <li><b>Google BigQuery</b> <em>cloud warehouse</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a><a href="#exp-medyceles"><t-t>Medyceles (<t-w>งานประจำ</t-w>)</t-t></a></div></li>
-          <li><b>SQLite</b> <em>relational design</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-restaurant">Restaurant SQL</a></div></li>
+          <li><b>SQLite</b> <em>relational design</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-property">Property Loss Ratio</a><a href="#p-restaurant">Restaurant SQL</a></div></li>
         </ul>
         <div class="chips"><span class="chip">Joins</span><span class="chip">NTILE</span><span class="chip"><t-t><t-w>ทำความสะอาด</t-w><t-w>ข้อมูล</t-w></t-t></span></div>
       </article>
@@ -525,7 +526,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <h3><t-t><t-w>เขียน</t-w><t-w>โปรแกรม</t-w><t-w>และ</t-w><t-w>สถิติ</t-w></t-t></h3>
         <p><t-t><t-w>สำรวจ</t-w><t-w>ข้อมูล</t-w> <t-w>แบ่งกลุ่ม</t-w> <t-w>และ</t-w><t-w>สร้าง</t-w><t-w>โมเดล</t-w></t-t></p>
         <ul class="uses">
-          <li><b>Python / Pandas</b> <em>EDA · groupby</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-property">Property Loss Ratio</a><a href="#p-social">Airline Sentiment</a><a href="#p-marine">Marine Cargo Risk</a><a href="#p-superstore">Superstore</a></div></li>
+          <li><b>Python / Pandas</b> <em>EDA · groupby</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-social">Airline Sentiment</a><a href="#p-marine">Marine Cargo Risk</a><a href="#p-superstore">Superstore</a></div></li>
           <li><b>R / Tidyverse</b> <em>dplyr · ggplot2</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-retail">Customer RFM</a></div></li>
           <li><b>Segmentation</b> <em>RFM · K-Means</em><div class="used"><span><t-t><t-w>ใช้</t-w>ใน</t-t></span><a href="#p-olist">Olist E-Commerce</a><a href="#p-retail">Customer RFM</a></div></li>
         </ul>
@@ -551,8 +552,8 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
     <div class="timeline">
       <article class="card tl reveal"><span class="label"><t-t>2026 <t-w>ถึง</t-w><t-w>ปัจจุบัน</t-w></t-t></span><h3>Data Analyst</h3><h4>Real Smart</h4><p><t-t>ทำ dashboard <t-w>และ</t-w><t-w>รายงาน</t-w><t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>โซเชียล</t-w> <t-w>และ</t-w><t-w>คอย</t-w><t-w>ทดลอง</t-w><t-w>แพลตฟอร์ม</t-w><t-w>วิเคราะห์</t-w><t-w>ใหม่ๆ</t-w> <t-w>ว่า</t-w><t-w>ตัวไหน</t-w><t-w>ช่วย</t-w><t-w>ให้</t-w><t-w>ทีม</t-w><t-w>ทำงาน</t-w><t-w>เร็ว</t-w><t-w>ขึ้น</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener">Airline Tweet Sentiment Analysis ↗</a></div></article>
       <article class="card tl reveal" id="exp-medyceles"><span class="label">2024–2026</span><h3>Data Analyst</h3><h4>Medyceles</h4><p><t-t><t-w>แปลง</t-w><t-w>ข้อมูล</t-w>บน BigQuery <t-w>ด้วย</t-w> window function <t-w>และ</t-w> CTE <t-w>ติดตาม</t-w> KPI <t-w>ยอดขาย</t-w> <t-w>และ</t-w><t-w>คาดการณ์</t-w><t-w>แนวโน้ม</t-w><t-w>ยอดขาย</t-w><t-w>จาก</t-w><t-w>ข้อมูล</t-w><t-w>ย้อนหลัง</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Olist E-Commerce Analytics in BigQuery ↗</a></div></article>
-      <article class="card tl reveal" id="exp-krungthai"><span class="label">2022–2024</span><h3>Property Underwriter (Data Operations)</h3><h4><t-t><t-w>กรุงไทยพานิชประกันภัย</t-w></t-t></h4><p><t-t>ดู<t-w>กรมธรรม์</t-w><t-w>ทรัพย์สิน</t-w><t-w>กว่า</t-w> 500 <t-w>ฉบับ</t-w><t-w>ด้วย</t-w> Excel <t-w>คุม</t-w> loss ratio <t-w>ให้</t-w><t-w>ต่ำกว่า</t-w><t-w>ค่าเฉลี่ย</t-w><t-w>ทีม</t-w> 5% <t-w>และ</t-w><t-w>ใช้</t-w> XLOOKUP <t-w>เชื่อม</t-w><t-w>ข้อมูล</t-w><t-w>หลาย</t-w><t-w>ชีต</t-w><t-w>เข้าด้วยกัน</t-w> <t-w>ช่วย</t-w><t-w>ให้</t-w><t-w>ทีม</t-w><t-w>ทำงาน</t-w><t-w>เร็ว</t-w><t-w>ขึ้น</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener">Property Insurance Loss Ratio ↗</a></div></article>
-      <article class="card tl reveal"><span class="label">2021–2022</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p><t-t><t-w>ประเมิน</t-w><t-w>ความเสี่ยง</t-w><t-w>ประกันภัย</t-w><t-w>ทางทะเล</t-w> <t-w>และ</t-w>ทำ<t-w>รายงาน</t-w><t-w>ยอด</t-w><t-w>ออก</t-w><t-w>กรมธรรม์</t-w><t-w>รายเดือน</t-w><t-w>ให้</t-w><t-w>ผู้บริหาร</t-w><t-w>และ</t-w><t-w>สำหรับ</t-w>นำ<t-w>ส่ง</t-w><t-w>ข้อมูล</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">Marine Cargo Risk ↗</a></div></article>
+      <article class="card tl reveal" id="exp-krungthai"><span class="label">2022–2024</span><h3>Property Underwriter (Data Operations)</h3><h4><t-t><t-w>กรุงไทยพานิชประกันภัย</t-w></t-t></h4><p><t-t>ดู<t-w>กรมธรรม์</t-w><t-w>ทรัพย์สิน</t-w><t-w>กว่า</t-w> 500 <t-w>ฉบับ</t-w><t-w>ด้วย</t-w> Excel <t-w>คุม</t-w> loss ratio <t-w>ให้</t-w><t-w>ต่ำกว่า</t-w><t-w>ค่าเฉลี่ย</t-w><t-w>ทีม</t-w> 5% <t-w>และ</t-w><t-w>ใช้</t-w> XLOOKUP <t-w>เชื่อม</t-w><t-w>ข้อมูล</t-w><t-w>หลาย</t-w><t-w>ชีต</t-w><t-w>เข้าด้วยกัน</t-w> <t-w>ช่วย</t-w><t-w>ให้</t-w><t-w>ทีม</t-w><t-w>ทำงาน</t-w><t-w>เร็ว</t-w><t-w>ขึ้น</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-sql/" target="_blank" rel="noopener">Property Insurance Loss Ratio ↗</a></div></article>
+      <article class="card tl reveal"><span class="label">2021–2022</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p><t-t><t-w>ประเมิน</t-w><t-w>ความเสี่ยง</t-w><t-w>ประกันภัย</t-w><t-w>ทางทะเล</t-w> <t-w>และ</t-w>ทำ<t-w>รายงาน</t-w><t-w>ยอด</t-w><t-w>ออก</t-w><t-w>กรมธรรม์</t-w><t-w>รายเดือน</t-w><t-w>ให้</t-w><t-w>ผู้บริหาร</t-w><t-w>และ</t-w><t-w>สำหรับ</t-w>นำ<t-w>ส่ง</t-w><t-w>ข้อมูล</t-w></t-t></p><div class="related"><span><t-t><t-w>โปรเจกต์</t-w><t-w>ส่วนตัว</t-w><t-w>ที่</t-w><t-w>ใกล้เคียง</t-w> (<t-w>ข้อมูล</t-w><t-w>สาธารณะ</t-w>):</t-t></span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-dashboard/" target="_blank" rel="noopener">Marine Cargo Risk ↗</a></div></article>
       <article class="card tl edu reveal"><span class="label">จบปี 2020</span><h3><t-t><t-w>วิทยาศาสตรบัณฑิต</t-w> <t-w>สาขา</t-w><t-w>สถิติ</t-w></t-t></h3><h4><t-t><t-w>มหาวิทยาลัยธรรมศาสตร์</t-w></t-t></h4><p><t-t><t-w>เรียน</t-w> R, time series, <t-w>การ</t-w><t-w>พยากรณ์</t-w> <t-w>และ</t-w><t-w>การควบคุม</t-w><t-w>คุณภาพ</t-w><t-w>เชิง</t-w><t-w>สถิติ</t-w></t-t></p></article>
     </div>
     <div class="card certs reveal">

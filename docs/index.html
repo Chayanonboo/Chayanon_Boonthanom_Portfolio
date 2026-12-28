@@ -182,7 +182,7 @@ section.section{padding:90px 0 20px}
 .stat-panel > strong{display:block}
 .stat-panel > p{color:var(--muted);font-size:.88rem;margin:8px 0 18px}
 .seg{display:grid;gap:8px}
-.seg-row{display:grid;grid-template-columns:130px 1fr 28px;align-items:center;gap:10px;font-size:.8rem}
+.seg-row{display:grid;grid-template-columns:130px 1fr 34px;align-items:center;gap:10px;font-size:.8rem}
 .seg-row .bar{height:8px;border-radius:8px;background:var(--line);overflow:hidden}
 .seg-row .bar i{display:block;height:100%;border-radius:8px;background:var(--accent);width:0;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
 .seg-row b{text-align:right}
@@ -306,7 +306,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   .pillar+.pillar{border-left:0;border-top:1px solid var(--line)}
   .grid3,.projs{grid-template-columns:1fr}
   .featured,.contact{padding:24px}
-  .seg-row{grid-template-columns:110px 1fr 24px}
+  .seg-row{grid-template-columns:116px 1fr 34px}
   .footer{justify-content:center;text-align:center}
   .footer a{margin:0 8px}
 }
@@ -406,57 +406,58 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
   <section class="section wrap" id="projects" aria-labelledby="projects-title">
     <div class="sec-head reveal"><span class="label">Work</span><h2 id="projects-title">Things I’ve worked on</h2><p>These are personal projects on public data, so I can show all of it, including the code.</p></div>
 
-    <article class="c-olist card featured reveal" id="p-olist">
+    <article class="c-prop card featured reveal" id="p-property">
       <div>
-        <span class="label">Olist, a Brazilian online marketplace. SQL, BigQuery, Looker Studio.</span>
-        <h3>Which of 74 product categories are worth the shelf space?</h3>
-        <p>RFM scoring is normally used on customers. Here I used it on product categories: how recently each one sold, how often, and how much money it brought in, across 99,002 orders.</p>
+        <span class="label">Australian property insurance, 2005–2010. SQL, SQLite.</span>
+        <h3>One bad year in Queensland</h3>
+        <p>I used to underwrite property insurance, so I wanted to see where a whole market loses money. A loss ratio is claims divided by premium: above 100%, claims cost more than the premium earned.</p>
         <div class="steps">
-          <div><b>The question</b><span>With 74 categories and ~100K orders, which products deserve investment and which are dead stock?</span></div>
-          <div><b>How</b><span>BigQuery SQL with CTEs, NTILE(5) scoring and CASE-based segmentation, piped into a Looker Studio dashboard.</span></div>
-          <div><b>What came out</b><span>Classified every category into 6 segments. 20 "Star Products" vs 19 "Dead Stock". Health &amp; Beauty led revenue at R$1.26M.</span></div>
-          <div><b>What I would do</b><span>Bundle Dead Stock with Star Products to clear inventory, and check price, trend and supply for the 6 Fading Giants.</span></div>
+          <div><b>The question</b><span>Which regions and property types lose money, and is it every year or one bad year?</span></div>
+          <div><b>How</b><span>SQL joins, CTEs and window functions (RANK, LAG, ROW_NUMBER) on regulator data for 2 property types, 7 regions and 6 years.</span></div>
+          <div><b>What came out</b><span>Queensland commercial property ran at 114%. Take out FY2008 and it drops to 63%.</span></div>
+          <div><b>What I would do</b><span>Manage Queensland catastrophe risk separately, and report loss ratios with and without the worst year.</span></div>
         </div>
-        <div class="chips"><span class="chip">SQL</span><span class="chip">BigQuery</span><span class="chip">Window functions</span><span class="chip">RFM</span><span class="chip">Looker Studio</span></div>
+        <div class="chips"><span class="chip">SQL</span><span class="chip">SQLite</span><span class="chip">CTEs</span><span class="chip">Window functions</span></div>
         <div class="links">
-          <a class="btn btn-primary" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Write-up ↗</a>
-          <a class="btn btn-ghost" href="https://datastudio.google.com/reporting/6c425f7f-1107-4fe7-865d-95995947d090" target="_blank" rel="noopener">Live dashboard ↗</a>
-          <a class="btn btn-ghost" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_SQL/Olist_Product_RFM.sql" target="_blank" rel="noopener">GitHub ↗</a>
-          <a class="btn btn-ghost" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener">Dataset ↗</a>
+          <a class="btn btn-primary" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-sql/" target="_blank" rel="noopener">Write-up ↗</a>
+          <a class="btn btn-ghost" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_SQL/property-loss-ratio" target="_blank" rel="noopener">SQL code ↗</a>
+          <a class="btn btn-ghost" href="dashboards/#property">Live dashboard →</a>
+          <a class="btn btn-ghost" href="https://github.com/dutangc/CASdatasets" target="_blank" rel="noopener">Dataset ↗</a>
         </div>
       </div>
       <aside class="stat-panel" aria-label="Key result">
-        <span class="label">Monetary · total revenue (BRL)</span>
-        <div class="big">13.5M</div>
-        <div class="big-sub">13,494,400.74</div>
-        <div class="mini"><div><b>99,002</b><span>Frequency · orders</span></div><div><b>74</b><span>Product categories</span></div></div>
-        <strong>Category segments (of 74)</strong>
-        <p>Each category scored 1–5 on recency, frequency and monetary value.</p>
+        <span class="label">Loss ratio, whole market, FY2005–2010</span>
+        <div class="big">65.0%</div>
+        <div class="big-sub">A$26.4bn claims on A$40.7bn premium</div>
+        <div class="mini"><div><b>114%</b><span>Queensland commercial</span></div><div><b>382%</b><span>the same group in FY2008</span></div></div>
+        <strong>Loss ratio by region</strong>
+        <p>Home and commercial property combined, six years.</p>
         <div class="seg" id="segs">
-          <div class="seg-row"><span>Star Products</span><div class="bar"><i data-w="100"></i></div><b>20</b></div>
-          <div class="seg-row"><span>Dead Stock</span><div class="bar"><i data-w="95"></i></div><b>19</b></div>
-          <div class="seg-row"><span>General</span><div class="bar"><i data-w="75"></i></div><b>15</b></div>
-          <div class="seg-row"><span>Steady Sellers</span><div class="bar"><i data-w="65"></i></div><b>13</b></div>
-          <div class="seg-row"><span>Fading Giants</span><div class="bar"><i data-w="30"></i></div><b>6</b></div>
-          <div class="seg-row"><span>Trending</span><div class="bar"><i data-w="5"></i></div><b>1</b></div>
+          <div class="seg-row"><span>Queensland</span><div class="bar"><i data-w="90"></i></div><b>90%</b></div>
+          <div class="seg-row"><span>Tasmania</span><div class="bar"><i data-w="71"></i></div><b>71%</b></div>
+          <div class="seg-row"><span>Victoria</span><div class="bar"><i data-w="68"></i></div><b>68%</b></div>
+          <div class="seg-row"><span>Western Australia</span><div class="bar"><i data-w="61"></i></div><b>61%</b></div>
+          <div class="seg-row"><span>South Australia</span><div class="bar"><i data-w="57"></i></div><b>57%</b></div>
+          <div class="seg-row"><span>NSW and ACT</span><div class="bar"><i data-w="54"></i></div><b>54%</b></div>
+          <div class="seg-row"><span>Northern Territory</span><div class="bar"><i data-w="44"></i></div><b>44%</b></div>
         </div>
       </aside>
     </article>
 
     <div class="projs">
-      <article class="c-prop card proj reveal" id="p-property">
-        <a class="shot" href="dashboards/#property"><img src="dashboards/property.jpg" alt="Property loss ratio dashboard: loss ratio by year and by region" width="1000" height="482" loading="lazy"></a>
-        <span class="label">Australian property insurance, 2005–2010. Python, scikit-learn.</span>
-        <h4>One bad year in Queensland</h4>
-        <div class="kpis"><div class="kpi"><b>65.0%</b><span>loss ratio · Australian market, FY2005–2010</span></div><div class="kpi"><b>40%</b><span>of claims come from the riskiest 18% of policies</span></div></div>
+      <article class="c-marine card proj reveal" id="p-marine">
+        <a class="shot" href="dashboards/#marine"><img src="dashboards/marine.jpg" alt="Marine cargo dashboard: events per month and serious share by ship type" width="1000" height="482" loading="lazy"></a>
+        <span class="label">1,619 events reported in the UK, 2013–2021. Interactive dashboard.</span>
+        <h4>What makes a cargo ship accident a serious one</h4>
+        <div class="kpis"><div class="kpi"><b>2.7×</b><span>as many serious outcomes on Ro-Ro ships as the cargo average</span></div><div class="kpi"><b>8</b><span>abnormal months flagged in nine years</span></div></div>
         <ul>
-          <li>Compared home and commercial property across 7 regions; Queensland is highest at 90%</li>
-          <li>Scored claim risk on a separate set of 7,160 building policies with logistic regression (test AUC 0.70)</li>
-          <li>High-risk tier claims at 49% vs 13% for low-risk</li>
+          <li>Filter by year, ship type, accident type and light, and every chart updates</li>
+          <li>A control limit marks the months that are out of the ordinary</li>
+          <li>Accidents at night or twilight had 2.2× the odds of a serious outcome, rough seas 2.5×</li>
         </ul>
-        <p class="rec"><b>What I would do</b><span>Send the riskiest 18% of policies for a survey or price review before renewal, and manage Queensland catastrophe risk separately.</span></p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Pandas</span><span class="chip">scikit-learn</span><span class="chip">Logistic regression</span></div>
-        <div class="open-row"><a class="open" href="dashboards/#property">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/property-loss-ratio" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://github.com/dutangc/CASdatasets" target="_blank" rel="noopener">Dataset ↗</a></div>
+        <p class="rec"><b>What I would do</b><span>Review cover terms for Ro-Ro cargo first, and look into a month only when it crosses the limit.</span></p>
+        <div class="chips"><span class="chip">Dashboard</span><span class="chip">Filters</span><span class="chip">Risk matrix</span><span class="chip">Control limit</span></div>
+        <div class="open-row"><a class="open" href="dashboards/#marine">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-dashboard/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener">Dataset ↗</a></div>
       </article>
       <article class="c-social card proj reveal" id="p-social">
         <a class="shot" href="dashboards/#social"><img src="dashboards/social.jpg" alt="Social media dashboard: sentiment by airline and complaint reasons" width="1000" height="482" loading="lazy"></a>
@@ -476,11 +477,11 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
 
     <div class="sub-head reveal"><h3>More projects</h3></div>
     <div class="projs small">
-      <article class="c-marine card proj reveal" id="p-marine">
-        <span class="label">1,619 events reported in the UK, 2013–2021. Python, Statsmodels.</span>
-        <h4>What makes a cargo ship accident a serious one</h4>
-        <p>Ro-Ro cargo ships had severe outcomes 2.7× as often as average, and rough seas raised the odds 2.5×.</p>
-        <div class="open-row"><a class="open" href="dashboards/#marine">Live dashboard →</a><a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/tree/main/code_Python/marine-cargo-risk" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://maps.dft.gov.uk/maib-data-portal/web-pages/index.html" target="_blank" rel="noopener">Dataset ↗</a></div>
+      <article class="c-olist card proj reveal" id="p-olist">
+        <span class="label">Olist, a Brazilian online marketplace. SQL, BigQuery, Looker Studio.</span>
+        <h4>Which of 74 product categories are worth the shelf space?</h4>
+        <p>Scored every category on 99,002 orders with RFM in BigQuery: 20 are Star Products and 19 are Dead Stock.</p>
+        <div class="open-row"><a class="open" href="https://datastudio.google.com/reporting/6c425f7f-1107-4fe7-865d-95995947d090" target="_blank" rel="noopener">Live dashboard ↗</a><a class="open" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Write-up ↗</a><a class="open" href="https://github.com/Chayanonboo/code-for-articles/blob/main/code_SQL/Olist_Product_RFM.sql" target="_blank" rel="noopener">GitHub ↗</a><a class="open" href="https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce" target="_blank" rel="noopener">Dataset ↗</a></div>
       </article>
       <article class="c-retail card proj reveal" id="p-retail">
         <span class="label">UCI Online Retail, 541K rows. R, Tidyverse, K-Means.</span>
@@ -512,9 +513,9 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <h3>Querying &amp; modelling</h3>
         <p>Pulling and shaping data at scale.</p>
         <ul class="uses">
-          <li><b>SQL</b> <em>CTEs · window functions</em><div class="used"><span>Used in</span><a href="#p-olist">Olist E-Commerce</a><a href="#p-restaurant">Restaurant SQL</a><a href="#exp-medyceles">Medyceles (work)</a></div></li>
+          <li><b>SQL</b> <em>CTEs · window functions</em><div class="used"><span>Used in</span><a href="#p-property">Property Loss Ratio</a><a href="#p-olist">Olist E-Commerce</a><a href="#p-restaurant">Restaurant SQL</a><a href="#exp-medyceles">Medyceles (work)</a></div></li>
           <li><b>Google BigQuery</b> <em>cloud warehouse</em><div class="used"><span>Used in</span><a href="#p-olist">Olist E-Commerce</a><a href="#exp-medyceles">Medyceles (work)</a></div></li>
-          <li><b>SQLite</b> <em>relational design</em><div class="used"><span>Used in</span><a href="#p-restaurant">Restaurant SQL</a></div></li>
+          <li><b>SQLite</b> <em>relational design</em><div class="used"><span>Used in</span><a href="#p-property">Property Loss Ratio</a><a href="#p-restaurant">Restaurant SQL</a></div></li>
         </ul>
         <div class="chips"><span class="chip">Joins</span><span class="chip">NTILE</span><span class="chip">Data cleaning</span></div>
       </article>
@@ -523,7 +524,7 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
         <h3>Programming &amp; statistics</h3>
         <p>Exploration, segmentation and modelling.</p>
         <ul class="uses">
-          <li><b>Python / Pandas</b> <em>EDA · groupby</em><div class="used"><span>Used in</span><a href="#p-property">Property Loss Ratio</a><a href="#p-social">Airline Sentiment</a><a href="#p-marine">Marine Cargo Risk</a><a href="#p-superstore">Superstore</a></div></li>
+          <li><b>Python / Pandas</b> <em>EDA · groupby</em><div class="used"><span>Used in</span><a href="#p-social">Airline Sentiment</a><a href="#p-marine">Marine Cargo Risk</a><a href="#p-superstore">Superstore</a></div></li>
           <li><b>R / Tidyverse</b> <em>dplyr · ggplot2</em><div class="used"><span>Used in</span><a href="#p-retail">Customer RFM</a></div></li>
           <li><b>Segmentation</b> <em>RFM · K-Means</em><div class="used"><span>Used in</span><a href="#p-olist">Olist E-Commerce</a><a href="#p-retail">Customer RFM</a></div></li>
         </ul>
@@ -549,8 +550,8 @@ html[lang="th"] :is(h1,h2,h3,h4){line-height:1.4;letter-spacing:0}
     <div class="timeline">
       <article class="card tl reveal"><span class="label">2026 to now</span><h3>Data Analyst</h3><h4>Real Smart</h4><p>I turn social media data into dashboards and reports, and try out new analytics platforms to see which ones save the team time.</p><div class="related"><span>Related personal project (public data):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/5-insights-airline-tweets-sentiment-analysis-python/" target="_blank" rel="noopener">Airline Tweet Sentiment Analysis ↗</a></div></article>
       <article class="card tl reveal" id="exp-medyceles"><span class="label">2024–2026</span><h3>Data Analyst</h3><h4>Medyceles</h4><p>Transformed data in BigQuery with window functions and CTEs, tracked sales KPIs, and projected sales trends from past data.</p><div class="related"><span>Related personal project (public data):</span> <a class="open" href="https://chayanonboo.com/2026/06/01/13-method-from-brazilian-e-commerce-public-dataset-by-olist-big-query/" target="_blank" rel="noopener">Olist E-Commerce Analytics in BigQuery ↗</a></div></article>
-      <article class="card tl reveal" id="exp-krungthai"><span class="label">2022–2024</span><h3>Property Underwriter (Data Operations)</h3><h4>Krungthai Panich Insurance</h4><p>Worked through more than 500 property policies in Excel and kept the loss ratio 5% below the team average. I also used XLOOKUP to link data across several sheets, which cut processing time for the team.</p><div class="related"><span>Related personal project (public data):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-python/" target="_blank" rel="noopener">Property Insurance Loss Ratio ↗</a></div></article>
-      <article class="card tl reveal"><span class="label">2021–2022</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p>Assessed marine risks and put together the monthly report on policies issued, for management and for data submission.</p><div class="related"><span>Related personal project (public data):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-python/" target="_blank" rel="noopener">Marine Cargo Risk ↗</a></div></article>
+      <article class="card tl reveal" id="exp-krungthai"><span class="label">2022–2024</span><h3>Property Underwriter (Data Operations)</h3><h4>Krungthai Panich Insurance</h4><p>Worked through more than 500 property policies in Excel and kept the loss ratio 5% below the team average. I also used XLOOKUP to link data across several sheets, which cut processing time for the team.</p><div class="related"><span>Related personal project (public data):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-property-insurance-loss-ratio-sql/" target="_blank" rel="noopener">Property Insurance Loss Ratio ↗</a></div></article>
+      <article class="card tl reveal"><span class="label">2021–2022</span><h3>Marine Underwriter (Policy &amp; Risk Data Support)</h3><h4>Tokio Marine Group</h4><p>Assessed marine risks and put together the monthly report on policies issued, for management and for data submission.</p><div class="related"><span>Related personal project (public data):</span> <a class="open" href="https://chayanonboo.com/2026/12/24/6-insights-uk-cargo-ship-accidents-dashboard/" target="_blank" rel="noopener">Marine Cargo Risk ↗</a></div></article>
       <article class="card tl edu reveal"><span class="label">Graduated 2020</span><h3>Bachelor of Science in Statistics</h3><h4>Thammasat University</h4><p>R, time series and forecasting, and statistical quality control.</p></article>
     </div>
     <div class="card certs reveal">
