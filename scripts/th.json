@@ -14,10 +14,13 @@
     "Open menu": "เปิดเมนู",
     "Key result": "ผลลัพธ์สำคัญ",
     "Social media dashboard: sentiment by airline and complaint reasons": "Dashboard โซเชียลมีเดีย: Sentiment แยกตามสายการบินและสาเหตุการร้องเรียน",
-    "Marine cargo dashboard: events per month and serious share by ship type": "Dashboard เรือสินค้า: จำนวนเหตุการณ์รายเดือนและสัดส่วนเหตุรุนแรงตามประเภทเรือ"
+    "Power BI report on cargo ships: events per month, serious rate by ship type and events by accident type": "รายงาน Power BI เรือสินค้า: จำนวนเหตุการณ์รายเดือน อัตราเหตุรุนแรงตามประเภทเรือ และเหตุการณ์ตามประเภทอุบัติเหตุ"
   },
   "text": {
     "Live dashboard →": "เปิด dashboard →",
+    "Power BI report ↗": "รายงาน Power BI ↗",
+    "Web version →": "เวอร์ชันเว็บ →",
+    "Python code ↗": "โค้ด Python ↗",
     "Dataset ↗": "ชุดข้อมูล ↗",
     "Send negative tweets to a fast-reply queue, starting with customer service issues, because complaints spread further.": "ส่งทวีตเชิงลบเข้าคิวตอบด่วน เริ่มจากเรื่องบริการลูกค้า เพราะข้อร้องเรียนถูกแชร์ต่อมากกว่า",
     "Live dashboard ↗": "เปิด Dashboard ↗",
@@ -147,7 +150,7 @@
     "South Australia": "เซาท์ออสเตรเลีย",
     "NSW and ACT": "NSW และ ACT",
     "Northern Territory": "นอร์เทิร์นเทร์ริทอรี",
-    "1,619 events reported in the UK, 2013–2021. Interactive dashboard.": "1,619 เหตุการณ์ในสหราชอาณาจักร 2013–2021 · Dashboard กดกรองได้",
+    "1,619 events reported in the UK, 2013–2021. Power BI, DAX.": "1,619 เหตุการณ์ในสหราชอาณาจักร 2013–2021 · Power BI, DAX",
     "as many serious outcomes on Ro-Ro ships as the cargo average": "เรือ Ro-Ro เกิดเหตุรุนแรงเทียบกับค่าเฉลี่ยเรือสินค้า",
     "abnormal months flagged in nine years": "เดือนที่ผิดปกติ จากข้อมูล 9 ปี",
     "Filter by year, ship type, accident type and light, and every chart updates": "กรองตามปี ประเภทเรือ ชนิดอุบัติเหตุ และสภาพแสงได้ กราฟเปลี่ยนตามทันที",
