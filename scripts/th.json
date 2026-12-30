@@ -152,7 +152,7 @@
     "abnormal months flagged in nine years": "เดือนที่ผิดปกติ จากข้อมูล 9 ปี",
     "Filter by year, ship type, accident type and light, and every chart updates": "กรองตามปี ประเภทเรือ ชนิดอุบัติเหตุ และสภาพแสงได้ กราฟเปลี่ยนตามทันที",
     "A control limit marks the months that are out of the ordinary": "มีเกณฑ์แจ้งเตือนบอกว่าเดือนไหนผิดปกติ",
-    "Accidents at night or twilight had 2.2× the odds of a serious outcome, rough seas 2.5×": "เหตุช่วงกลางคืนหรือโพล้เพล้มี Odds ที่จะรุนแรง 2.2 เท่า และคลื่นแรง 2.5 เท่า",
+    "Accidents at night or twilight had 2.5× the odds of a serious outcome; rough seas showed no clear effect": "เหตุช่วงกลางคืนหรือโพล้เพล้มี Odds ที่จะรุนแรง 2.5 เท่า ส่วนคลื่นแรงยังไม่พบผลชัดเจน",
     "Review cover terms for Ro-Ro cargo first, and look into a month only when it crosses the limit.": "ทบทวนเงื่อนไขของเรือ Ro-Ro ก่อน และตรวจสอบเฉพาะเดือนที่เกินเกณฑ์",
     "Scored every category on 99,002 orders with RFM in BigQuery: 20 are Star Products and 19 are Dead Stock.": "ให้คะแนนสินค้าทุกหมวดแบบ RFM ด้วย BigQuery จาก 99,002 คำสั่งซื้อ พบ Star Products 20 หมวด และ Dead Stock 19 หมวด"
   }
